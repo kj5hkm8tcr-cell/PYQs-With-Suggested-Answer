@@ -1,0 +1,28 @@
+{
+  "2024-05": {
+    "url": "https://resource.cdn.icai.org/80550bos64734.pdf",
+    "note": "marks read from ICAI question paper",
+    "marks": {
+      "1a": 5,
+      "1b": 5,
+      "1c": 5,
+      "2a": 6,
+      "2b": 4,
+      "3a": 7,
+      "3b": 3,
+      "4a": 4,
+      "4b": 4,
+      "4c": 2,
+      "4c-or": 2,
+      "5a": 5,
+      "5b": 5,
+      "5c": 5,
+      "6a": 5,
+      "6b": 5,
+      "7a": 5,
+      "7b": 5,
+      "8a": 5,
+      "8b": 5
+    }
+  }
+}

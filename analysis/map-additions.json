@@ -45,6 +45,13 @@
         "4a": 8,
         "4b": 6
       }
+    },
+    "2024-05": {
+      "map": {},
+      "marks": {
+        "6d": 0
+      },
+      "why": "6(d) is the OR alternative to 6(c) (idle time); not counted"
     }
   }
 }
