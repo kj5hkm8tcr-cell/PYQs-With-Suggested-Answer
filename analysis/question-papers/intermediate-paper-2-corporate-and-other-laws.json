@@ -1,0 +1,56 @@
+{
+  "2024-05": {
+    "url": "https://resource.cdn.icai.org/80143bos64255.pdf",
+    "note": "marks read from ICAI question paper",
+    "marks": {
+      "1a": 5,
+      "1b": 5,
+      "1c": 4,
+      "2a": 5,
+      "2b.i": 3,
+      "2b.ii": 2,
+      "2c": 4,
+      "3a": 5,
+      "3b": 5,
+      "3c": 4,
+      "4a": 5,
+      "4b": 5,
+      "4c": 4,
+      "5a": 5,
+      "5b": 5,
+      "5c": 4,
+      "6a": 5,
+      "6a-or": 5,
+      "6b.i": 3,
+      "6b.ii": 2,
+      "6c": 4
+    }
+  },
+  "2025-01": {
+    "url": "https://resource.cdn.icai.org/84075bos67789.pdf",
+    "note": "marks read from ICAI question paper",
+    "marks": {
+      "1a": 5,
+      "1b": 5,
+      "1c": 4,
+      "2a": 5,
+      "2b": 5,
+      "2c": 4,
+      "3a": 5,
+      "3b.i": 3,
+      "3b.ii": 2,
+      "3c": 4,
+      "4a": 5,
+      "4b": 5,
+      "4c": 4,
+      "5a": 5,
+      "5b": 5,
+      "5c": 4,
+      "6a.i": 2,
+      "6a.ii": 2,
+      "6a.iii": 1,
+      "6b": 5,
+      "6c": 4
+    }
+  }
+}

@@ -62,6 +62,9 @@ def page(p, level_attempts):
     top = sorted(names, key=lambda k: -sum(marks.get(k, {}).get(a, 0) for a in have))[:3]
     top_txt = ", ".join(f"{names[k]} ({100 * sum(marks.get(k, {}).get(a, 0) for a in have) / grand:.0f}%)" for k in top)
     note = NOTES.get(p["paper"], "")
+    if p["level"] == "CA Intermediate" and "2024-05" in p["totals"]:
+        note += (" May 2024 counts written questions only: ICAI did not publish that attempt's MCQ booklet (Part I),"
+                 " so its column totals 30 marks less.")
     return f'''<section>
 <div class="eyebrow">{e(p["level"])} · Chapter-wise weightage · {short(have[0])} to {short(have[-1])}</div>
 <h1>{e(p["paper"])}</h1>
@@ -105,9 +108,12 @@ tfoot td {{ background: #F1F4F6; }}
 const usable = 186 / 25.4 * 96;  // A4 landscape height minus margins, in CSS px
 function fit() {{
   for (const s of document.querySelectorAll("section")) {{
-    s.style.zoom = 1;
-    const h = s.getBoundingClientRect().height;
-    if (h > usable) s.style.zoom = (usable / h * 0.95).toFixed(3);
+    let z = 1;
+    s.style.zoom = z;
+    while (s.getBoundingClientRect().height > usable && z > 0.45) {{
+      z -= 0.02;
+      s.style.zoom = z.toFixed(2);
+    }}
   }}
 }}
 </script></body></html>'''

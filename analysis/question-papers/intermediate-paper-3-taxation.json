@@ -1,0 +1,73 @@
+{
+  "2024-05": {
+    "url": "https://resource.cdn.icai.org/80214bos64362.pdf",
+    "note": "marks read from ICAI question paper",
+    "marks": {
+      "1": 15,
+      "2a": 6,
+      "2b": 4,
+      "3a": 6,
+      "3b": 4,
+      "4a": 6,
+      "4b": 4,
+      "5a": 10,
+      "5b": 5,
+      "6a": 5,
+      "6b": 5,
+      "7a": 5,
+      "7b": 5,
+      "8a": 5,
+      "8a-or": 5,
+      "8b": 5
+    }
+  },
+  "2025-01": {
+    "url": "https://resource.cdn.icai.org/84221bos67894-p3.pdf",
+    "note": "marks read from ICAI question paper",
+    "marks": {
+      "1": 15,
+      "2a": 6,
+      "2b": 4,
+      "3a": 6,
+      "3b": 4,
+      "4a": 6,
+      "4b": 4,
+      "4b-or": 4,
+      "5a": 10,
+      "5b": 5,
+      "6a": 5,
+      "6b": 5,
+      "7a.i": 1.67,
+      "7a.ii": 1.67,
+      "7a.iii": 1.66,
+      "7b": 5,
+      "8a": 5,
+      "8a-or": 5,
+      "8b.i": 2,
+      "8b.ii": 3
+    }
+  },
+  "2025-09": {
+    "url": "https://resource.cdn.icai.org/88227bos-aps2271-int-p3-sep2025.pdf",
+    "note": "marks read from ICAI question paper",
+    "marks": {
+      "1": 15,
+      "2a": 6,
+      "2b": 4,
+      "3a": 6,
+      "3b": 4,
+      "4a": 6,
+      "4b": 4,
+      "4b-or": 4,
+      "5a": 10,
+      "5b": 5,
+      "6a": 5,
+      "6b": 5,
+      "7a": 5,
+      "7b": 5,
+      "8a": 5,
+      "8b": 5,
+      "8b-or": 5
+    }
+  }
+}
