@@ -24,6 +24,8 @@ from build_pyq import CACHE, attempt_name, fetch, sources  # noqa: E402
 from segment import segment, text_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+ADDITIONS = json.loads((ROOT / "analysis" / "map-additions.json").read_text())
+SPLIT = re.compile(r"(\d+(?:\.\d+)?(?:\s*\+\s*\d+(?:\.\d+)?)+)\s*=\s*(\d+(?:\.\d+)?)\s*Marks?", re.I)
 MARKS = re.compile(r"(\d+(?:\.\d+)?)\s*Marks?\s*[)\]]", re.I)  # "(5 Marks)", "(2 + 3 = 5 Marks)", "(6 x 2 = 12 Marks)"
 
 
@@ -73,7 +75,7 @@ STRUCTURE = {
 }
 
 
-def fit_to_structure(marks, paper_id):
+def fit_to_structure(marks, paper_id, texts=None):
     """Make each descriptive question add up to its set marks: a part with no printed marks
     takes the remainder; text that double-counts (an OR printed inside a part) is scaled down."""
     struct = STRUCTURE.get(paper_id)
@@ -84,6 +86,15 @@ def fit_to_structure(marks, paper_id):
         if not key.startswith("m") and "-or" not in key:
             by_q.setdefault(re.match(r"\d+", key).group(), []).append(key)
     for q, keys in by_q.items():
+        # "(4+5+5=14 Marks)" printed after the last part gives every part's marks in order
+        parts = [k for k in keys if "." not in k]
+        if len(parts) > 1 and len(parts) == len(keys) and texts is not None:
+            m = SPLIT.findall(texts.get(parts[-1], ""))
+            if m:
+                addends = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", m[-1][0])]
+                if len(addends) == len(parts) and sum(marks[k] > 0 for k in parts[:-1]) == 0:
+                    for k, v in zip(parts, addends):
+                        marks[k] = v
         target = struct if isinstance(struct, (int, float)) else struct.get(q)
         if not target:
             continue
@@ -111,6 +122,9 @@ def main():
             # suggested answers left out (Inter May 2024)
             qp_file = ROOT / "analysis" / "question-papers" / f"{level_dir}-{paper_file.stem}.json"
             qp = json.loads(qp_file.read_text()) if qp_file.exists() else {}
+            for at, add in ADDITIONS.get(f"{level_dir}/{paper_file.stem}", {}).items():
+                qp.setdefault(at, {}).setdefault("map", {}).update(add["map"])
+                qp[at].setdefault("marks", {}).update(add["marks"])
             attempts = sorted((a for a in spec["attempts"] if a["attempt"] >= first), key=lambda a: a["attempt"])
             table = {c: {} for c in names}
             totals, missing = {}, []
@@ -122,11 +136,11 @@ def main():
                     extra = qp.get(at, {})
                     mapping = dict(s["map"])
                     for key, ch in extra.get("map", {}).items():
-                        if key.startswith("m") and key not in mapping:
+                        if key not in mapping and (key.startswith("m") or key in extra.get("marks", {})):
                             mapping[key] = ch
                     mk = part_marks(texts, mapping, spec["level"])
-                    mk.update({k: float(v) for k, v in extra.get("marks", {}).items() if k in mk})
-                    mk = fit_to_structure(mk, f"{level_dir}/{paper_file.stem}")
+                    mk.update({k: float(v) for k, v in extra.get("marks", {}).items() if k in mapping})
+                    mk = fit_to_structure(mk, f"{level_dir}/{paper_file.stem}", texts)
                     for key, ch in mapping.items():
                         if key.split(".")[0].endswith("-or"):
                             continue

@@ -1,0 +1,50 @@
+{
+  "_note": "Corrections for the weightage: questions ICAI printed without a usable 'Question N' heading (the PDF splitter misses them), and marks the suggested answers print in a way the script cannot split. Read from the suggested answers.",
+  "foundation/paper-2-business-laws": {
+    "2026-05": {
+      "map": {
+        "6a": "7",
+        "6b": "2",
+        "6c": "3"
+      },
+      "marks": {
+        "6a": 7,
+        "6b": 6,
+        "6c": 7
+      }
+    }
+  },
+  "intermediate/paper-6-fm-and-sm": {
+    "2026-09": {
+      "map": {
+        "5a": "B-4",
+        "5b": "B-2",
+        "5c": "B-3"
+      },
+      "marks": {
+        "5a": 5,
+        "5b": 5,
+        "5c": 5
+      }
+    }
+  },
+  "foundation/paper-1-accounting": {
+    "2026-05": {
+      "map": {},
+      "marks": {
+        "5a.ii": 0,
+        "5b": 5
+      },
+      "why": "5(a)(i) and (ii) are either/or; count (i) only"
+    }
+  },
+  "intermediate/paper-4-cost-and-management-accounting": {
+    "2025-01": {
+      "map": {},
+      "marks": {
+        "4a": 8,
+        "4b": 6
+      }
+    }
+  }
+}
