@@ -12,6 +12,9 @@
   },
   "_note": "Map: question part -> chapter number (or list). 'X' = Business Correspondence & Reporting questions from the old-scheme paper (Q7-Q11), not in the current syllabus.",
   "attempts": [
+    {"attempt": "2026-09", "url": "https://resource.cdn.icai.org/95041bos-paper2-2061126.pdf",
+     "note": "chapter map first made from the question paper; suggested answers published later",
+     "map": {"1a": "2", "1b": "6", "1c": "4", "2a": "3", "2b": "6", "2c": "5", "3a": "4", "3b": "6", "3c": "2", "4a": "2", "4b": "7", "4c": "1", "5a": "3", "5b": "4", "5c": "2", "6a": "7", "6b": "2", "6b-or": "2", "6c": "3"}},
     {
       "attempt": "2026-05",
       "sources": [

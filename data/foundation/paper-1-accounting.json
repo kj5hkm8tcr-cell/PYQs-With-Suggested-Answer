@@ -16,6 +16,9 @@
   },
   "_note": "Map: question part -> chapter number (or list). 'X' = topic no longer in the current syllabus (Consignment, Joint Venture, Average Due Date, Account Current, Sale or Return); these are left out.",
   "attempts": [
+    {"attempt": "2026-09", "url": "https://resource.cdn.icai.org/95040bos-accounting061126.pdf",
+     "note": "chapter map first made from the question paper; suggested answers published later",
+     "map": {"1a.i": "1", "1a.ii": "2", "1a.iii": "2", "1a.iv": "11", "1a.v": "8", "1a.vi": "11", "1b": "1", "1c": "2", "2a": "5", "2b": "2", "3a": "9", "3b": "10", "4a": "10", "4b": "7", "5a.i": "3", "5a.ii": "4", "5b": "8", "5c": "11", "6a": "11", "6b": "2"}},
     {"attempt": "2026-05", "url": "https://resource.cdn.icai.org/93069bos-aps5734-fnd-may2026-p1.pdf", "map": {
       "1a.i": 4, "1a.ii": 10, "1a.iii": 1, "1a.iv": 11, "1a.v": 8, "1a.vi": 2, "1b": 1, "1c": 2,
       "2a": 5, "2b": 2, "3a": 10, "3b": 9, "4a": 10, "4b": 7,
