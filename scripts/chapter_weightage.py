@@ -47,18 +47,55 @@ def part_marks(texts, mapping, level):
             continue
         found = MARKS.findall(texts.get(key, ""))
         out[key] = sum(map(float, found))
-    # items whose marks are printed once for the whole part: share the part's marks
+    # items whose marks are printed once for the whole part ("(6 x 2 = 12 Marks)" after the
+    # last item): share the part's marks equally
+    groups = {}
     for key in mapping:
-        if "." in key and not out[key]:
-            part = key.split(".")[0]
-            siblings = [k for k in mapping if k.split(".")[0] == part]
-            total = sum(map(float, MARKS.findall(texts.get(part, ""))))
-            if total:
-                for k in siblings:
-                    if not out[k]:
-                        out[k] = total / len(siblings) if all(not out[s] for s in siblings) \
-                            else max(0.0, total - sum(out[s] for s in siblings)) / sum(1 for s in siblings if not out[s])
+        if "." in key:
+            groups.setdefault(key.split(".")[0], []).append(key)
+    for part, items in groups.items():
+        found = [k for k in items if out[k]]
+        total = sum(map(float, MARKS.findall(texts.get(part, "")))) or \
+            (out[found[0]] if len(found) == 1 and len(items) > 1 else 0)
+        if total and len(found) <= 1:
+            for k in items:
+                out[k] = total / len(items)
     return out
+
+
+# Marks of each question, as ICAI sets every paper (question number -> marks)
+STRUCTURE = {
+    "foundation/paper-1-accounting": 20, "foundation/paper-2-business-laws": 20,
+    "intermediate/paper-1-advanced-accounting": 14, "intermediate/paper-2-corporate-and-other-laws": 14,
+    "intermediate/paper-4-cost-and-management-accounting": 14, "intermediate/paper-5-auditing-and-ethics": 14,
+    "intermediate/paper-3-taxation": {"1": 15, "2": 10, "3": 10, "4": 10, "5": 15, "6": 10, "7": 10, "8": 10},
+    "intermediate/paper-6-fm-and-sm": {"1": 15, "2": 10, "3": 10, "4": 10, "5": 15, "6": 10, "7": 10, "8": 15},
+}
+
+
+def fit_to_structure(marks, paper_id):
+    """Make each descriptive question add up to its set marks: a part with no printed marks
+    takes the remainder; text that double-counts (an OR printed inside a part) is scaled down."""
+    struct = STRUCTURE.get(paper_id)
+    if not struct:
+        return marks
+    by_q = {}
+    for key in marks:
+        if not key.startswith("m") and "-or" not in key:
+            by_q.setdefault(re.match(r"\d+", key).group(), []).append(key)
+    for q, keys in by_q.items():
+        target = struct if isinstance(struct, (int, float)) else struct.get(q)
+        if not target:
+            continue
+        known = sum(marks[k] for k in keys)
+        empty = [k for k in keys if not marks[k]]
+        if empty and known < target:
+            for k in empty:
+                marks[k] = (target - known) / len(empty)
+        elif known and abs(known - target) > 0.01 and not empty:
+            for k in keys:
+                marks[k] *= target / known
+    return marks
 
 
 def main():
@@ -70,6 +107,10 @@ def main():
             names = {str(k): (v if isinstance(v, str) else v["name"]) for k, v in spec["chapters"].items()}
             cs_file = ROOT / "analysis" / "cs-chapters" / f"{level_dir}-{paper_file.stem}.json"
             cs = json.loads(cs_file.read_text()) if cs_file.exists() else {}
+            # question-paper extras: marks where the suggested answers print none, and MCQs the
+            # suggested answers left out (Inter May 2024)
+            qp_file = ROOT / "analysis" / "question-papers" / f"{level_dir}-{paper_file.stem}.json"
+            qp = json.loads(qp_file.read_text()) if qp_file.exists() else {}
             attempts = sorted((a for a in spec["attempts"] if a["attempt"] >= first), key=lambda a: a["attempt"])
             table = {c: {} for c in names}
             totals, missing = {}, []
@@ -78,8 +119,15 @@ def main():
                 for s in sources(a):
                     src = fetch(s["url"], CACHE / spec["level"] / spec["paper"] / Path(s["url"]).name)
                     texts = question_texts(src)
-                    mk = part_marks(texts, s["map"], spec["level"])
-                    for key, ch in s["map"].items():
+                    extra = qp.get(at, {})
+                    mapping = dict(s["map"])
+                    for key, ch in extra.get("map", {}).items():
+                        if key.startswith("m") and key not in mapping:
+                            mapping[key] = ch
+                    mk = part_marks(texts, mapping, spec["level"])
+                    mk.update({k: float(v) for k, v in extra.get("marks", {}).items() if k in mk})
+                    mk = fit_to_structure(mk, f"{level_dir}/{paper_file.stem}")
+                    for key, ch in mapping.items():
                         if key.split(".")[0].endswith("-or"):
                             continue
                         if not mk.get(key):
