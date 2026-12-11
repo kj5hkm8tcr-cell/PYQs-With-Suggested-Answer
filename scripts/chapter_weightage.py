@@ -24,7 +24,17 @@ from build_pyq import CACHE, attempt_name, fetch, sources  # noqa: E402
 from segment import segment, text_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-MARKS = re.compile(r"\(\s*(\d+(?:\.\d+)?)\s*Marks?\s*\)", re.I)
+MARKS = re.compile(r"(\d+(?:\.\d+)?)\s*Marks?\s*[)\]]", re.I)  # "(5 Marks)", "(2 + 3 = 5 Marks)", "(6 x 2 = 12 Marks)"
+
+
+def question_texts(src):
+    """Each part's question text, kept next to the cached PDF (segmenting is slow)."""
+    saved = Path(str(src) + ".questions.json")
+    if saved.exists():
+        return json.loads(saved.read_text())
+    texts = text_of(str(src), segment(str(src)), 100000)
+    saved.write_text(json.dumps(texts))
+    return texts
 
 
 def part_marks(texts, mapping, level):
@@ -67,8 +77,7 @@ def main():
                 at = a["attempt"]
                 for s in sources(a):
                     src = fetch(s["url"], CACHE / spec["level"] / spec["paper"] / Path(s["url"]).name)
-                    parts = segment(str(src))
-                    texts = text_of(str(src), parts, 100000)
+                    texts = question_texts(src)
                     mk = part_marks(texts, s["map"], spec["level"])
                     for key, ch in s["map"].items():
                         if key.split(".")[0].endswith("-or"):
