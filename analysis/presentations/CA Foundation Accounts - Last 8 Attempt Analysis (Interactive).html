@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accounts Attempt Trend</title>
+<style>
+/* Smartboard presenter: one slide fills the screen; a touch toolbar changes slide, text size and background */
+:root {
+  --scale: 1;
+  --bg: #0E2238; --fg: #F4F1E8; --muted: #A9B8C9; --head: #1E3A5F; --band: #15304D; --rule: #3B5878;
+  --new: #FFD54A; --new-fg: #14202E; --accent: #FFD54A;
+}
+:root[data-bg="light"] {
+  --bg: #FBFAF5; --fg: #17222E; --muted: #55636E; --head: #DCE6F2; --band: #EEF2F6; --rule: #B9C4CE;
+  --new: #FFE08A; --new-fg: #17222E; --accent: #1F5E8C;
+}
+html, body { height: 100%; margin: 0; }
+body { background: var(--bg); color: var(--fg); font-family: Arial, "Liberation Sans", sans-serif; overflow: hidden;
+  font-size: calc(clamp(14px, 1.55vw, 30px) * var(--scale)); transition: background .2s, color .2s; }
+section { display: none; position: absolute; inset: 0 0 5.2rem 0; padding: 2.2vh max(3vw, 16px) 1vh; box-sizing: border-box;
+  overflow: auto; flex-direction: column; gap: 1.6vh; }
+section.on { display: flex; }
+h1 { font-size: 3.6em; margin: 0; line-height: 1.05; }
+h2 { font-size: 1.9em; margin: 0; line-height: 1.15; }
+.eyebrow { color: var(--accent); font-weight: bold; letter-spacing: .06em; text-transform: uppercase; margin: 0; font-size: 1.1em; }
+.sub { color: var(--muted); font-size: 1.4em; margin: 0; }
+.src, .note { color: var(--muted); margin: 0; }
+section.title { justify-content: center; gap: 3vh; padding-left: 7vw; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 2px solid var(--rule); padding: .35em .5em; text-align: left; vertical-align: middle; line-height: 1.2; }
+tr:first-child th { background: var(--head); }
+tr:nth-child(odd):not(:first-child) td, tr:nth-child(odd):not(:first-child) th { background: var(--band); }
+tr.new td, tr.new th { background: var(--new) !important; color: var(--new-fg); font-weight: bold; }
+th small { font-weight: normal; color: var(--muted); }
+table.two { columns: 2; }
+.w { display: grid; grid-template-columns: minmax(10em, 40%) 1fr 4.5em; gap: .8em; align-items: center; }
+.w i { display: block; height: .9em; background: var(--accent); border-radius: 3px; }
+.w b { text-align: right; }
+.s { display: grid; grid-template-columns: 9em 1fr; gap: 1.2em; font-size: 1.35em; padding: .6em 0; border-bottom: 2px solid var(--rule); }
+.s b { color: var(--accent); }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; height: 5.2rem; display: flex; gap: .6rem; align-items: center;
+  justify-content: center; padding: 0 max(1rem, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(1rem, env(safe-area-inset-left, 0px));
+  background: var(--head); font-size: 20px; }
+.bar button { font: bold 1.15rem Arial, sans-serif; min-width: 4.2rem; height: 3.6rem; border-radius: .6rem; border: 2px solid var(--rule);
+  background: var(--bg); color: var(--fg); cursor: pointer; padding: 0 1rem; }
+.bar button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bar .count { min-width: 5.5rem; text-align: center; font-weight: bold; }
+.bar .gap { width: 2rem; }
+@media (max-width: 700px) { .bar .label { display: none; } .bar button { min-width: 3rem; padding: 0 .6rem; } }
+</style></head>
+<body>
+<section class="title"><p class="eyebrow">CA Foundation · Paper 1 Accounting</p><h1>Last 8 Attempt Analysis</h1><p class="sub">Which chapter came in which question: June 2024 to September 2026</p><p class="src">Source: ICAI question papers and suggested answers</p></section>
+<section><h2>Question 1: what came in each attempt</h2><table><tr><th>Attempt</th><th>1(a) <small>(12)</small></th><th>1(b) <small>(4)</small></th><th>1(c) <small>(4)</small></th></tr><tr class=new><th>Sep'26</th><td>True &amp; False</td><td>Fundamental Accounting Assumptions</td><td>Journal Entries (with GST)</td></tr><tr><th>May'26</th><td>True &amp; False</td><td>Accounting Policy and its characteristics – when it changes?</td><td>Return Outward Book</td></tr><tr><th>Jan'26</th><td>True &amp; False</td><td>Accounting Standards &amp; its Advantages</td><td>Journal Entries</td></tr><tr><th>Sep'25</th><td>True &amp; False</td><td>Generally Accepted Valuation Principles</td><td>Purchase Book</td></tr><tr><th>May'25</th><td>True &amp; False</td><td>Objective of AS, Liability vs Contingent Liability</td><td>Valuation of Inventories</td></tr><tr><th>Jan'25</th><td>True &amp; False</td><td>Main Functions of Accounting</td><td>Sales Return Book</td></tr><tr><th>Sep'24</th><td>True &amp; False</td><td>Book-Keeping vs Accounting</td><td>Rectification of Errors</td></tr><tr><th>Jun'24</th><td>True &amp; False</td><td>Accounting Policy – when it changes? – Cash Basis, Going Concern</td><td>Journal Entries</td></tr></table><p class="note">1(a) True &amp; False every time. 1(b) is always theory from Chapter 1; 1(c) is a book or journal entries.</p></section>
+<section><h2>Question 2: what came in each attempt</h2><table><tr><th>Attempt</th><th>2(a) <small>(8/10/12)</small></th><th>2(b) <small>(12/10/8)</small></th></tr><tr class=new><th>Sep'26</th><td>Depreciation (10)</td><td>Rectification of Errors (10)</td></tr><tr><th>May'26</th><td>Depreciation (10)</td><td>Rectification of Errors (10)</td></tr><tr><th>Jan'26</th><td>Rectification of Errors (12)</td><td>Depreciation (8)</td></tr><tr><th>Sep'25</th><td>Depreciation (8)</td><td>Rectification of Errors (12)</td></tr><tr><th>May'25</th><td>Rectification of Errors (10)</td><td>BRS (10)</td></tr><tr><th>Jan'25</th><td>Depreciation (10)</td><td>BRS (10)</td></tr><tr><th>Sep'24</th><td>BRS (10)</td><td>BOE (10)</td></tr><tr><th>Jun'24</th><td>Rectification of Errors (12)</td><td>Depreciation (8)</td></tr></table><p class="note">Depreciation and Rectification of Errors share Q2 in 6 of 8 attempts; BRS and BOE fill the rest.</p></section>
+<section><h2>Question 3: what came in each attempt</h2><table><tr><th>Attempt</th><th>3(a) <small>(12/15/10)</small></th><th>3(b) <small>(8/5/10)</small></th></tr><tr class=new><th>Sep'26</th><td>Incomplete Records (10)</td><td>Partnership – Change in Profit Sharing Ratio (10)</td></tr><tr><th>May'26</th><td>Partnership – Admission (10)</td><td>Incomplete Records (10)</td></tr><tr><th>Jan'26</th><td>NPO (10)</td><td>Partnership – Admission (10)</td></tr><tr><th>Sep'25</th><td>Incomplete Records (12)</td><td>Valuation &amp; Treatment of Goodwill (8)</td></tr><tr><th>May'25</th><td>NPO (12)</td><td>Partnership – Admission (8)</td></tr><tr><th>Jan'25</th><td>Final Accounts (15)</td><td>Partnership – P&amp;L Appropriation (5)</td></tr><tr><th>Sep'24</th><td>Final Accounts (10)</td><td>Partnership – Admission (10)</td></tr><tr><th>Jun'24</th><td>NPO (12)</td><td>Partnership – Dissolution (8)</td></tr></table><p class="note">Q3 rotates NPO, Incomplete Records and Final Accounts in (a), and Partnership in (b).</p></section>
+<section><h2>Question 4: what came in each attempt</h2><table><tr><th>Attempt</th><th>4(a) <small>(12/10/15)</small></th><th>4(b) <small>(8/10/5)</small></th></tr><tr class=new><th>Sep'26</th><td>Partnership – Dissolution (10)</td><td>Final A/c (10)</td></tr><tr><th>May'26</th><td>Partnership – Death (10)</td><td>Final A/c (10)</td></tr><tr><th>Jan'26</th><td>Partnership – Retirement (10)</td><td>Final A/c (10)</td></tr><tr><th>Sep'25</th><td>Partnership – Admission (12)</td><td>NPO (8)</td></tr><tr><th>May'25</th><td>Partnership – Retirement (10)</td><td>Final A/c (10)</td></tr><tr><th>Jan'25</th><td>Partnership – Death (15)</td><td>Incomplete Records (5)</td></tr><tr><th>Sep'24</th><td>Partnership – Retirement (10)</td><td>NPO (10)</td></tr><tr><th>Jun'24</th><td>Partnership – Admission (12)</td><td>Final Accounts (8)</td></tr></table><p class="note">4(a) is Partnership every single attempt; 4(b) is usually Final Accounts.</p></section>
+<section><h2>Question 5: what came in each attempt</h2><table><tr><th>Attempt</th><th>5(a) <small>(5/10)</small></th><th>5(b) <small>(5)</small></th><th>5(c) <small>(10/5)</small></th></tr><tr class=new><th>Sep'26</th><td>BRS or Valuation of Inventories (5)</td><td>NPO (5)</td><td>Company A/cs – Issue, Pro-rata, Calls in Arrears &amp; Advance, Forfeiture (10)</td></tr><tr><th>May'26</th><td>Valuation of Inventories or BRS (5)</td><td>NPO (5)</td><td>Company A/cs – Rights Issue, Bonus Issue, Redemption of Debentures (10)</td></tr><tr><th>Jan'26</th><td>BRS or BOE (5)</td><td>Incomplete Records</td><td>Company A/cs – Forfeiture &amp; Reissue (10)</td></tr><tr><th>Sep'25</th><td>BRS or BOE (5)</td><td>Manufacturing A/c</td><td>Company A/cs – Redemption of Pref. Shares (10)</td></tr><tr><th>May'25</th><td>Depreciation (5)</td><td>BOE or Sales Book</td><td>Company A/cs – Bonus &amp; Rights Issue (10)</td></tr><tr><th>Jan'25</th><td>NPO (10)</td><td>BOE or Inventory Valuation</td><td>Company A/cs – Redemption of Debentures (5)</td></tr><tr><th>Sep'24</th><td>Valuation of Inventories (5)</td><td>Depreciation or Incomplete Records</td><td>Company A/cs – Redemption of Debentures (10)</td></tr><tr><th>Jun'24</th><td>Valuation of Inventories (5)</td><td>Manufacturing or BRS</td><td>Company A/cs – Forfeiture, Reissue, Bonus Issue (10)</td></tr></table><p class="note">5(a) and 5(b) are short either/or problems; 5(c) is always Company Accounts.</p></section>
+<section><h2>Question 6: what came in each attempt</h2><table><tr><th>Attempt</th><th>6(a) <small>(15)</small></th><th>6(b) <small>(5)</small></th></tr><tr class=new><th>Sep'26</th><td>Company A/cs – Redemption of Pref. Shares</td><td>Double Entry System – Advantages</td></tr><tr><th>May'26</th><td>Company A/cs – Issue, Pro-rata, Forfeiture &amp; Reissue</td><td>Trial Balance? Errors even if Trial Balance agrees?</td></tr><tr><th>Jan'26</th><td>Company A/cs – Redemption of Pref. Shares + Rights Issue</td><td>Principal Books of A/cs + Rules of Posting</td></tr><tr><th>Sep'25</th><td>Company A/cs – Issue, Pro-rata, Forfeiture &amp; Reissue</td><td>Valuation of Inventories</td></tr><tr><th>May'25</th><td>Company A/cs – Issue, Pro-rata, Forfeiture &amp; Reissue</td><td>Measurement &amp; Valuation Principles</td></tr><tr><th>Jan'25</th><td>Company A/cs – Issue, Calls in Arrears &amp; Calls in Advance</td><td>Double Entry System</td></tr><tr><th>Sep'24</th><td>Company A/cs – Issue, Pro-rata, Forfeiture &amp; Re-issue</td><td>Periodic vs Perpetual Inventory System</td></tr><tr><th>Jun'24</th><td>Company A/cs – Redemption of Preference Shares</td><td>Advantages of Subsidiary Books</td></tr></table><p class="note">6(a) Company Accounts (15 marks) every time; 6(b) a 5-mark theory question.</p></section>
+<section><h2>September 2026 paper at a glance</h2><table class="two"><tr><th>Q</th><th>Sep'26</th></tr><tr><th>1(a)</th><td>True &amp; False</td></tr><tr><th>1(b)</th><td>Fundamental Accounting Assumptions</td></tr><tr><th>1(c)</th><td>Journal Entries (with GST)</td></tr><tr><th>2(a)</th><td>Depreciation (10)</td></tr><tr><th>2(b)</th><td>Rectification of Errors (10)</td></tr><tr><th>3(a)</th><td>Incomplete Records (10)</td></tr><tr><th>3(b)</th><td>Partnership – Change in Profit Sharing Ratio (10)</td></tr><tr><th>4(a)</th><td>Partnership – Dissolution (10)</td></tr><tr><th>4(b)</th><td>Final A/c (10)</td></tr><tr><th>5(a)</th><td>BRS or Valuation of Inventories (5)</td></tr><tr><th>5(b)</th><td>NPO (5)</td></tr><tr><th>5(c)</th><td>Company A/cs – Issue, Pro-rata, Calls in Arrears &amp; Advance, Forfeiture (10)</td></tr><tr><th>6(a)</th><td>Company A/cs – Redemption of Pref. Shares</td></tr><tr><th>6(b)</th><td>Double Entry System – Advantages</td></tr></table></section>
+<section><h2>Chapter weightage: last 8 attempts</h2><p class="note">Share of all marks set, June 2024 to September 2026</p><div class="w"><span>Company Accounts</span><i style="width:100%"></i><b>20.6%</b></div><div class="w"><span>Partnership and LLP Accounts</span><i style="width:87%"></i><b>17.9%</b></div><div class="w"><span>Accounting Process</span><i style="width:70%"></i><b>14.5%</b></div><div class="w"><span>NPO Financial Statements</span><i style="width:41%"></i><b>8.4%</b></div><div class="w"><span>Final Accounts (Sole Proprietors)</span><i style="width:33%"></i><b>6.8%</b></div><div class="w"><span>Depreciation and Amortisation</span><i style="width:32%"></i><b>6.6%</b></div><div class="w"><span>Accounts from Incomplete Records</span><i style="width:32%"></i><b>6.6%</b></div><div class="w"><span>Theoretical Framework</span><i style="width:32%"></i><b>6.6%</b></div><div class="w"><span>Bank Reconciliation Statement</span><i style="width:23%"></i><b>4.8%</b></div><div class="w"><span>Inventories</span><i style="width:20%"></i><b>4.2%</b></div><div class="w"><span>Bills of Exchange &amp; Promissory Notes</span><i style="width:14%"></i><b>3.0%</b></div></section>
+<section><h2>In the exam: which question first?</h2><div class="s"><b>Start with</b><span>Q1, then Q6, then Q5: True &amp; False, Company Accounts and the short 5-mark problems first.</span></div><div class="s"><b>Do not start with</b><span>the big problems: Final Accounts, Partnership, NPO / Incomplete Records.</span></div><div class="s"><b>Always prepare</b><span>Partnership (every attempt in Q3 or Q4) and Company Accounts (Q5(c) and Q6(a) every time).</span></div></section>
+<nav class="bar" aria-label="Presentation controls">
+  <button id="prev" aria-label="Previous slide">◀</button>
+  <span class="count" id="count">1 / 1</span>
+  <button id="next" aria-label="Next slide">▶</button>
+  <span class="gap"></span>
+  <button id="smaller" aria-label="Smaller text">A−</button>
+  <button id="bigger" aria-label="Bigger text">A+</button>
+  <span class="gap"></span>
+  <button id="bg" aria-label="Change background"><span class="label">Background</span> ◐</button>
+  <button id="full" aria-label="Full screen"><span class="label">Full screen</span> ⛶</button>
+</nav>
+<script>
+const slides = [...document.querySelectorAll("section")];
+let i = 0, scale = 1;
+const root = document.documentElement;
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const load = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+function show(n) {
+  i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, j) => s.classList.toggle("on", j === i));
+  document.getElementById("count").textContent = `${i + 1} / ${slides.length}`;
+}
+function setScale(s) { scale = Math.max(0.6, Math.min(2.2, s)); root.style.setProperty("--scale", scale.toFixed(2)); save("scale", scale); }
+function setBg(b) { root.dataset.bg = b; save("bg", b); }
+document.getElementById("prev").onclick = () => show(i - 1);
+document.getElementById("next").onclick = () => show(i + 1);
+document.getElementById("bigger").onclick = () => setScale(scale + 0.1);
+document.getElementById("smaller").onclick = () => setScale(scale - 0.1);
+document.getElementById("bg").onclick = () => setBg(root.dataset.bg === "light" ? "dark" : "light");
+document.getElementById("full").onclick = () => {
+  const d = document;
+  (d.fullscreenElement ? d.exitFullscreen() : d.documentElement.requestFullscreen()).catch(() => {});
+};
+document.addEventListener("keydown", e => {
+  if (["ArrowRight", "PageDown", " "].includes(e.key)) { e.preventDefault(); show(i + 1); }
+  if (["ArrowLeft", "PageUp"].includes(e.key)) show(i - 1);
+  if (e.key === "+" || e.key === "=") setScale(scale + 0.1);
+  if (e.key === "-") setScale(scale - 0.1);
+});
+let x0 = null;
+document.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+document.addEventListener("touchend", e => {
+  if (x0 === null) return;
+  const dx = e.changedTouches[0].clientX - x0;
+  if (Math.abs(dx) > 80) show(i + (dx < 0 ? 1 : -1));
+  x0 = null;
+});
+setScale(parseFloat(load("scale")) || 1);
+setBg(load("bg") || "dark");
+show(0);
+</script>
+</body></html>
