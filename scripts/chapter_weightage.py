@@ -75,7 +75,7 @@ STRUCTURE = {
 }
 
 
-def fit_to_structure(marks, paper_id, texts=None):
+def fit_to_structure(marks, paper_id, texts=None, rescale=True):
     """Make each descriptive question add up to its set marks: a part with no printed marks
     takes the remainder; text that double-counts (an OR printed inside a part) is scaled down."""
     struct = STRUCTURE.get(paper_id)
@@ -103,7 +103,7 @@ def fit_to_structure(marks, paper_id, texts=None):
         if empty and known < target:
             for k in empty:
                 marks[k] = (target - known) / len(empty)
-        elif known and abs(known - target) > 0.01 and not empty:
+        elif rescale and known and abs(known - target) > 0.01 and not empty:
             for k in keys:
                 marks[k] *= target / known
     return marks

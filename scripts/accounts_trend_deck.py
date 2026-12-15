@@ -12,6 +12,7 @@ Writes, from one set of data:
 """
 
 import html
+import re
 import json
 import subprocess
 import sys
@@ -113,15 +114,23 @@ def weightage():
     return sorted(rows, key=lambda r: -r[1])
 
 
+def part_group(key):
+    """Slide a table row belongs to: "1" for "1(a)"; MCQ rows 1-10 on "MCQ", later ones on "MCQ2"."""
+    head = key.split("(")[0].split(" ")[0]
+    if head == "MCQ":
+        return "MCQ2" if int(re.search(r"\d+", key).group()) > 10 else "MCQ"
+    return head
+
+
 def qtitle(q):
-    return "MCQs (Part I)" if q == "MCQ" else f"Question {q}"
+    return "MCQs (Part I)" if q.startswith("MCQ") else f"Question {q}"
 
 
 def slides():
     """Slide content shared by the PowerPoint and the interactive page."""
     out = [{"kind": "title"}]
     for q in QUESTIONS:
-        parts = [k for k in PARTS if k.split("(")[0].split(" ")[0] == q]
+        parts = [k for k in PARTS if part_group(k) == q]
         out.append({"kind": "question", "q": q, "parts": parts, "note": QUESTION_NOTES.get(q, "")})
     out.append({"kind": "sep26"})
     out.append({"kind": "weightage", "rows": weightage()})
@@ -211,11 +220,19 @@ def build_pptx(theme_name, out):
             first = 1.35
             need = [max(14, max(len(t) for t in PARTS[p][1])) ** 0.8 for p in parts]
             widths = [first] + [(12.3 - first) * n / sum(need) for n in need]
-            table(s, data, widths, 1.5, 5.8, th, (20, 18 if len(parts) < 3 else 17), highlight_row=1)
+            # long cells (several MCQ topics in one) need a smaller font to keep 8 rows on the slide
+            per_line = max(len(c) / w for row in data[1:] for c, w in zip(row[1:], widths[1:]))
+            body = 18 if len(parts) < 3 else 17
+            body = 15 if per_line > 18 else body
+            body = 14 if per_line > 22 else body
+            body = 12 if per_line > 24 or (len(parts) == 1 and per_line > 18) else body
+            table(s, data, widths, 1.5, 5.8, th, (20, body), highlight_row=1)
         elif sl["kind"] == "sep26":
-            heading(s, f"{LATEST} paper at a glance", "Highlighted row in every question slide")
-            keys = list(PARTS)
+            keys = [k for k in PARTS if not k.startswith("MCQ")]
+            heading(s, f"{LATEST} paper at a glance",
+                    "Highlighted row in every question slide" + ("; MCQs on their own slides" if len(keys) < len(PARTS) else ""))
             half = (len(keys) + 1) // 2
+            glance = 17 if half <= 7 else 15
             for col, chunk in enumerate((keys[:half], keys[half:])):
                 data = [["Q", ATTEMPTS[0]]] + [[k, PARTS[k][1][0]] for k in chunk]
                 shape_left = 0.5 + col * 6.25
@@ -229,21 +246,23 @@ def build_pptx(theme_name, out):
                         c.vertical_anchor = MSO_ANCHOR.MIDDLE
                         r = c.text_frame.paragraphs[0].add_run()
                         r.text = v
-                        r.font.size, r.font.name, r.font.bold = Pt(22 if i == 0 else 20), "Arial", i == 0 or j == 0
+                        r.font.size, r.font.name, r.font.bold = Pt(22 if i == 0 else glance + 3 if half <= 7 else glance), "Arial", i == 0 or j == 0
                         r.font.color.rgb = rgb(th["fg"])
         elif sl["kind"] == "weightage":
             heading(s, "Chapter weightage: last 8 attempts",
                     f"Share of all marks set, {PERIOD} (optional questions included)")
             y = 1.6
             top = sl["rows"][0][1]
+            step = min(0.48, 5.6 / len(sl["rows"]))
+            size = 20 if step >= 0.45 else 17
             for name, pct in sl["rows"]:
-                text(s, 0.5, y, 5.4, 0.42, name, 20, th["fg"])
+                text(s, 0.5, y, 5.4, 0.42, name, size, th["fg"])
                 bar = s.shapes.add_shape(1, Inches(6.0), Inches(y + 0.1), Inches(5.6 * pct / top), Inches(0.3))
                 bar.fill.solid()
                 bar.fill.fore_color.rgb = rgb(th["bar"])
                 bar.line.fill.background()
-                text(s, 11.75, y, 1.1, 0.42, f"{pct:.1f}%", 20, th["fg"], bold=True, align=PP_ALIGN.RIGHT)
-                y += 0.48
+                text(s, 11.75, y, 1.1, 0.42, f"{pct:.1f}%", size, th["fg"], bold=True, align=PP_ALIGN.RIGHT)
+                y += step
         elif sl["kind"] == "strategy":
             heading(s, "In the exam: which question first?")
             y = 1.6

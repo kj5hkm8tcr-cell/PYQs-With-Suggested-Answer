@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accounts Attempt Trend</title>
+<style>
+/* Smartboard presenter: one slide fills the screen; a touch toolbar changes slide, text size and background */
+:root {
+  --scale: 1;
+  --bg: #0E2238; --fg: #F4F1E8; --muted: #A9B8C9; --head: #1E3A5F; --band: #15304D; --rule: #3B5878;
+  --new: #FFD54A; --new-fg: #14202E; --accent: #FFD54A;
+}
+:root[data-bg="light"] {
+  --bg: #FBFAF5; --fg: #17222E; --muted: #55636E; --head: #DCE6F2; --band: #EEF2F6; --rule: #B9C4CE;
+  --new: #FFE08A; --new-fg: #17222E; --accent: #1F5E8C;
+}
+html, body { height: 100%; margin: 0; }
+body { background: var(--bg); color: var(--fg); font-family: Arial, "Liberation Sans", sans-serif; overflow: hidden;
+  font-size: calc(clamp(14px, 1.55vw, 30px) * var(--scale)); transition: background .2s, color .2s; }
+section { display: none; position: absolute; inset: 0 0 5.2rem 0; padding: 2.2vh max(3vw, 16px) 1vh; box-sizing: border-box;
+  overflow: auto; flex-direction: column; gap: 1.6vh; }
+section.on { display: flex; }
+h1 { font-size: 3.6em; margin: 0; line-height: 1.05; }
+h2 { font-size: 1.9em; margin: 0; line-height: 1.15; }
+.eyebrow { color: var(--accent); font-weight: bold; letter-spacing: .06em; text-transform: uppercase; margin: 0; font-size: 1.1em; }
+.sub { color: var(--muted); font-size: 1.4em; margin: 0; }
+.src, .note { color: var(--muted); margin: 0; }
+section.title { justify-content: center; gap: 3vh; padding-left: 7vw; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 2px solid var(--rule); padding: .35em .5em; text-align: left; vertical-align: middle; line-height: 1.2; }
+tr:first-child th { background: var(--head); }
+tr:nth-child(odd):not(:first-child) td, tr:nth-child(odd):not(:first-child) th { background: var(--band); }
+tr.new td, tr.new th { background: var(--new) !important; color: var(--new-fg); font-weight: bold; }
+th small { font-weight: normal; color: var(--muted); }
+table.two { columns: 2; }
+.w { display: grid; grid-template-columns: minmax(10em, 40%) 1fr 4.5em; gap: .8em; align-items: center; }
+.w i { display: block; height: .9em; background: var(--accent); border-radius: 3px; }
+.w b { text-align: right; }
+.s { display: grid; grid-template-columns: 9em 1fr; gap: 1.2em; font-size: 1.35em; padding: .6em 0; border-bottom: 2px solid var(--rule); }
+.s b { color: var(--accent); }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; height: 5.2rem; display: flex; gap: .6rem; align-items: center;
+  justify-content: center; padding: 0 max(1rem, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(1rem, env(safe-area-inset-left, 0px));
+  background: var(--head); font-size: 20px; }
+.bar button { font: bold 1.15rem Arial, sans-serif; min-width: 4.2rem; height: 3.6rem; border-radius: .6rem; border: 2px solid var(--rule);
+  background: var(--bg); color: var(--fg); cursor: pointer; padding: 0 1rem; }
+.bar button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bar .count { min-width: 5.5rem; text-align: center; font-weight: bold; }
+.bar .gap { width: 2rem; }
+@media (max-width: 700px) { .bar .label { display: none; } .bar button { min-width: 3rem; padding: 0 .6rem; } }
+</style></head>
+<body>
+<section class="title"><p class="eyebrow">CA Intermediate · Paper 6A Financial Management</p><h1>Last 8 Attempt Analysis</h1><p class="sub">Which chapter came in which question: May 2024 to September 2026</p><p class="src">Source: ICAI question papers and suggested answers</p></section>
+<section><h2>Question 1: what came in each attempt</h2><table><tr><th>Attempt</th><th>1(a) <small>(5)</small></th><th>1(b) <small>(5)</small></th><th>1(c) <small>(5)</small></th></tr><tr class=new><th>Sep'26</th><td>Leverages – DOL &amp; DFL Before/After Debt Expansion (5)</td><td>Ratio Analysis – Preparation of Balance Sheet (5)</td><td>Working Capital – Estimation (Cash Cost Basis) (5)</td></tr><tr><th>May'26</th><td>Leverages – Sales Level, DOL, DFL, DCL (5)</td><td>Cost of Capital – Convertible Debentures (PV Method) (5)</td><td>Ratio Analysis – Dividend Coverage, Yield, P/E (5)</td></tr><tr><th>Jan'26</th><td>Ratio Analysis – Working Capital &amp; Defense Interval (5)</td><td>Working Capital – Factoring Evaluation (5)</td><td>Dividend Decision – Gordon Model &amp; MM Hypothesis (5)</td></tr><tr><th>Sep'25</th><td>Cost of Capital – Ke (Gordon), Kp &amp; WACC (5)</td><td>Ratio Analysis – PAT, ROA, Asset Turnover, ROE (5)</td><td>Capital Budgeting – Replacement Decision (NPV) (5)</td></tr><tr><th>May'25</th><td>Ratio Analysis – Preparation of Balance Sheet (5)</td><td>Dividend Decision – Gordon: Retention for Target P/E (5)</td><td>Leverages – Income Statement &amp; % Change in EPS (5)</td></tr><tr><th>Jan'25</th><td>Working Capital – Cash Budget (5)</td><td>Leverages – EPS, DOL, DFL, DCL (5)</td><td>Dividend Decision – Walter&#x27;s Model (5)</td></tr><tr><th>Sep'24</th><td>Leverages – Contribution, Margin of Safety, Sales (5)</td><td>Working Capital – Operating Cycle Method (5)</td><td>Ratio Analysis – Preparation of Balance Sheet (5)</td></tr><tr><th>May'24</th><td>Ratio Analysis – Interest Coverage, GP, Current Assets (5)</td><td>Leverages – Fall in Sales: EPS, DOL, DFL (5)</td><td>Working Capital – Effective Cost of Factoring (5)</td></tr></table><p class="note">Most often: 1(a) Leverages (3/8) · 1(b) Ratio Analysis (2/8) · 1(c) Working Capital (2/8)</p></section>
+<section><h2>Question 2: what came in each attempt</h2><table><tr><th>Attempt</th><th>2(a) <small>(8/7/6/5)</small></th><th>2(b) <small>(5/4/3/2)</small></th></tr><tr class=new><th>Sep'26</th><td>Capital Structure – MM Approach with Tax (7)</td><td>Cost of Capital – CAPM (Rf &amp; Market Risk Premium) (3)</td></tr><tr><th>May'26</th><td>Capital Budgeting – NPV, PI &amp; Equivalent Annual NPV (7)</td><td>Working Capital – Cash Discount vs Overdraft (3)</td></tr><tr><th>Jan'26</th><td>Leverages – EBIT, DCL &amp; Sales for Zero EBT (5)</td><td>Capital Budgeting – ARR &amp; NPV using WACC (5)</td></tr><tr><th>Sep'25</th><td>Leverages – EBIT, Fixed Cost, EPS &amp; MPS (7)</td><td>Dividend Decision – Gordon&#x27;s Model (3)</td></tr><tr><th>May'25</th><td>Cost of Capital – Ke, Kp (YTM), Kd &amp; Bank Loan Rate (8)</td><td>Dividend Decision – Walter&#x27;s Model (Max/Min Price) (2)</td></tr><tr><th>Jan'25</th><td>Cost of Capital – Convertible Debentures &amp; WACC (7)</td><td>Working Capital – Operating Cycle (3)</td></tr><tr><th>Sep'24</th><td>Cost of Capital – Ke, Kd, Kp &amp; WACC (8)</td><td>Theory – Angel Financing (2)</td></tr><tr><th>May'24</th><td>Cost of Capital – Ke, Kp, Kr, Kd &amp; Convertible Debt (6)</td><td>Capital Structure – Arbitrage (MM Approach) (4)</td></tr></table><p class="note">Most often: 2(a) Cost of Capital (4/8) · 2(b) Working Capital (2/8)</p></section>
+<section><h2>Question 3: what came in each attempt</h2><table><tr><th>Attempt</th><th>3(a) <small>(8/7/6/5/4)</small></th><th>3(b) <small>(6/5/4/3/2)</small></th></tr><tr class=new><th>Sep'26</th><td>Capital Budgeting – Replacement Decision (NPV) (6)</td><td>Leverages – Sales for Zero EPS / Financial BEP (4)</td></tr><tr><th>May'26</th><td>Dividend Decision – Walter&#x27;s Model (4)</td><td>Working Capital – Cash Cycle &amp; Cash Discount Scheme (6)</td></tr><tr><th>Jan'26</th><td>Financial Planning – External Funds Required &amp; Sources (8)</td><td>Theory – Financial Leverage: Double-edged Sword (2)</td></tr><tr><th>Sep'25</th><td>Capital Structure – Debt-Equity Mix to Maximise EPS (7)</td><td>Cost of Capital – Kd of Redeemable Debentures (3)</td></tr><tr><th>May'25</th><td>Capital Budgeting – NPV, PI, Disc. Payback, MIRR (6)</td><td>Capital Structure – MM Approach (Debt for Equity) (4)</td></tr><tr><th>Jan'25</th><td>Capital Budgeting – NPV &amp; PI of New Plant (6)</td><td>Ratio Analysis – Preparation of Balance Sheet (4)</td></tr><tr><th>Sep'24</th><td>Working Capital – Credit Policy (Total Approach) (5)</td><td>Capital Structure – EBIT-EPS Financing Alternatives (5)</td></tr><tr><th>May'24</th><td>Capital Budgeting – Replacement: NPV, PI, Disc. Payback (7)</td><td>Dividend Decision – Dividend Discount Model (3)</td></tr></table><p class="note">Most often: 3(a) Capital Budgeting (4/8) · 3(b) Leverages (2/8)</p></section>
+<section><h2>Question 4: what came in each attempt</h2><table><tr><th>Attempt</th><th>4(a) <small>(4)</small></th><th>4(b) <small>(4)</small></th><th>4(c) <small>(2)</small></th></tr><tr class=new><th>Sep'26</th><td>Theory – Debentures: When Advantageous (4)</td><td>Theory – Miller-Orr Cash Management Model (4)</td><td>Theory – Role of Finance Executive or Theory – Green Bonds Features (2)</td></tr><tr><th>May'26</th><td>Theory – Assumptions of MM Dividend Hypothesis (4)</td><td>Theory – Post-shipment Export Finance (4)</td><td>Theory – Profit vs Wealth Maximisation or Theory – Junk Bonds (High Yield Bonds) (2)</td></tr><tr><th>Jan'26</th><td>Theory – Seed Capital Assistance (4)</td><td>Theory – Virtual Banking: Advantages (4)</td><td>Theory – Financial Distress &amp; Consequences or Ratio Analysis – Effect of Transactions on CR (2)</td></tr><tr><th>Sep'25</th><td>Theory – Stock Splits: Advantages &amp; Limitations (4)</td><td>Theory – Callable, Puttable, Masala, Drop Lock Bonds (4)</td><td>Theory – Functions of Financial Management or Theory – Limitations of Profit Maximisation (2)</td></tr><tr><th>May'25</th><td>Theory – Agency Cost: Types &amp; Minimisation (4)</td><td>Theory – Bridge Financing (4)</td><td>Theory – Pecking Order / Total Risk (DOL &amp; DFL) (2)</td></tr><tr><th>Jan'25</th><td>Theory – ESG-linked Bonds (4)</td><td>Theory – Wealth Maximisation: Objectives &amp; Merits (4)</td><td>Theory – Virtual Banking: Advantages or Theory – Exclusion of Financing Cost Principle (2)</td></tr><tr><th>Sep'24</th><td>Theory – Debentures: Advantages &amp; Disadvantages (4)</td><td>Theory – Assumptions of Gordon&#x27;s Model (4)</td><td>Theory – Leveraged Lease or Theory – Remedies for Over-capitalisation (2)</td></tr><tr><th>May'24</th><td>Theory – True/False: Objectives &amp; Financing (4)</td><td>Theory – Forms of Bank Credit (4)</td><td>Theory – Payback Reciprocal or Theory – Crowd Funding (2)</td></tr></table><p class="note">Most often: 4(a) Types of Financing (5/8) · 4(b) Working Capital (3/8) · 4(c) Scope &amp; Objectives of FM (4/8)</p></section>
+<section><h2>MCQs (Part I): what came in each attempt</h2><table><tr><th>Attempt</th><th>MCQ 1–5 <small>(10)</small></th><th>MCQ 6–8 <small>(6/5)</small></th></tr><tr class=new><th>Sep'26</th><td>Case Scenario – Capital Budgeting: Cash Flows &amp; NPV (5 MCQs)</td><td>Ratio Analysis – Current Ratio &amp; Working Capital; Cost of Capital – Ke &amp; No. of Equity Shares; Ratio Analysis – Total Asset Turnover</td></tr><tr><th>May'26</th><td>Case Scenario – Capital Structure: EPS, MPS, Kd (5 MCQs)</td><td>Working Capital – Receivables: Credit Policy; Cost of Capital – CAPM Required Return; Capital Budgeting – IRR (Interpolation)</td></tr><tr><th>Jan'26</th><td>Case Scenario – Cost of Capital: CAPM, Kd, WACC (5 MCQs)</td><td>Dividend Decision – Reinvestment of Dividend; Cash Management – Baumol Model; Dividend Decision – Lintner&#x27;s Model</td></tr><tr><th>Sep'25</th><td>Case Scenario – Working Capital: Operating Cycle (5 MCQs)</td><td>Capital Structure – MM Approach (Value of Equity); Capital Budgeting – Equivalent Annual Cost; Ratio Analysis – Current &amp; Quick Ratio (Stock)</td></tr><tr><th>May'25</th><td>Case Scenario – Working Capital: Cash Cost Basis (5 MCQs)</td><td>Leverages – Financial Leverage; Capital Budgeting – Equivalent Annual NPV; Cost of Capital – Ke with Flotation Cost</td></tr><tr><th>Jan'25</th><td>Case Scenario – EBIT-EPS: Financial BEP &amp; Indifference (5 MCQs)</td><td>Ratio Analysis – Inventory, Receivables, CA &amp; CL (2 MCQs); Working Capital – Requirement with Contingency</td></tr><tr><th>Sep'24</th><td>Case Scenario – Capital Budgeting: NPV &amp; Disc. Payback (5 MCQs)</td><td>Leverages – % Change in Sales to Double EBIT; Cost of Capital – Ke (Dividend Growth); Ratio Analysis – DuPont ROE</td></tr><tr><th>May'24</th><td>MCQs not published by ICAI</td><td>MCQs not published by ICAI</td></tr></table><p class="note">Part I: 2 marks each. May 2024 MCQs were never published by ICAI.</p></section>
+<section><h2>September 2026 paper at a glance</h2><table class="two"><tr><th>Q</th><th>Sep&#x27;26</th></tr><tr><th>1(a)</th><td>Leverages – DOL &amp; DFL Before/After Debt Expansion (5)</td></tr><tr><th>1(b)</th><td>Ratio Analysis – Preparation of Balance Sheet (5)</td></tr><tr><th>1(c)</th><td>Working Capital – Estimation (Cash Cost Basis) (5)</td></tr><tr><th>2(a)</th><td>Capital Structure – MM Approach with Tax (7)</td></tr><tr><th>2(b)</th><td>Cost of Capital – CAPM (Rf &amp; Market Risk Premium) (3)</td></tr><tr><th>3(a)</th><td>Capital Budgeting – Replacement Decision (NPV) (6)</td></tr><tr><th>3(b)</th><td>Leverages – Sales for Zero EPS / Financial BEP (4)</td></tr><tr><th>4(a)</th><td>Theory – Debentures: When Advantageous (4)</td></tr><tr><th>4(b)</th><td>Theory – Miller-Orr Cash Management Model (4)</td></tr><tr><th>4(c)</th><td>Theory – Role of Finance Executive or Theory – Green Bonds Features (2)</td></tr><tr><th>MCQ 1–5</th><td>Case Scenario – Capital Budgeting: Cash Flows &amp; NPV (5 MCQs)</td></tr><tr><th>MCQ 6–8</th><td>Ratio Analysis – Current Ratio &amp; Working Capital; Cost of Capital – Ke &amp; No. of Equity Shares; Ratio Analysis – Total Asset Turnover</td></tr></table></section>
+<section><h2>Chapter weightage: last 8 attempts</h2><p class="note">Share of all marks set, May 2024 to September 2026</p><div class="w"><span>Working Capital</span><i style="width:100%"></i><b>17.5%</b></div><div class="w"><span>Capital Budgeting</span><i style="width:82%"></i><b>14.3%</b></div><div class="w"><span>Cost of Capital</span><i style="width:80%"></i><b>14.1%</b></div><div class="w"><span>Ratio Analysis</span><i style="width:70%"></i><b>12.2%</b></div><div class="w"><span>Leverages</span><i style="width:65%"></i><b>11.3%</b></div><div class="w"><span>Capital Structure</span><i style="width:59%"></i><b>10.3%</b></div><div class="w"><span>Dividend Decision</span><i style="width:52%"></i><b>9.2%</b></div><div class="w"><span>Types of Financing</span><i style="width:41%"></i><b>7.3%</b></div><div class="w"><span>Scope &amp; Objectives of FM</span><i style="width:22%"></i><b>3.8%</b></div></section>
+<nav class="bar" aria-label="Presentation controls">
+  <button id="prev" aria-label="Previous slide">◀</button>
+  <span class="count" id="count">1 / 1</span>
+  <button id="next" aria-label="Next slide">▶</button>
+  <span class="gap"></span>
+  <button id="smaller" aria-label="Smaller text">A−</button>
+  <button id="bigger" aria-label="Bigger text">A+</button>
+  <span class="gap"></span>
+  <button id="bg" aria-label="Change background"><span class="label">Background</span> ◐</button>
+  <button id="full" aria-label="Full screen"><span class="label">Full screen</span> ⛶</button>
+</nav>
+<script>
+const slides = [...document.querySelectorAll("section")];
+let i = 0, scale = 1;
+const root = document.documentElement;
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const load = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+function show(n) {
+  i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, j) => s.classList.toggle("on", j === i));
+  document.getElementById("count").textContent = `${i + 1} / ${slides.length}`;
+}
+function setScale(s) { scale = Math.max(0.6, Math.min(2.2, s)); root.style.setProperty("--scale", scale.toFixed(2)); save("scale", scale); }
+function setBg(b) { root.dataset.bg = b; save("bg", b); }
+document.getElementById("prev").onclick = () => show(i - 1);
+document.getElementById("next").onclick = () => show(i + 1);
+document.getElementById("bigger").onclick = () => setScale(scale + 0.1);
+document.getElementById("smaller").onclick = () => setScale(scale - 0.1);
+document.getElementById("bg").onclick = () => setBg(root.dataset.bg === "light" ? "dark" : "light");
+document.getElementById("full").onclick = () => {
+  const d = document;
+  (d.fullscreenElement ? d.exitFullscreen() : d.documentElement.requestFullscreen()).catch(() => {});
+};
+document.addEventListener("keydown", e => {
+  if (["ArrowRight", "PageDown", " "].includes(e.key)) { e.preventDefault(); show(i + 1); }
+  if (["ArrowLeft", "PageUp"].includes(e.key)) show(i - 1);
+  if (e.key === "+" || e.key === "=") setScale(scale + 0.1);
+  if (e.key === "-") setScale(scale - 0.1);
+});
+let x0 = null;
+document.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+document.addEventListener("touchend", e => {
+  if (x0 === null) return;
+  const dx = e.changedTouches[0].clientX - x0;
+  if (Math.abs(dx) > 80) show(i + (dx < 0 ? 1 : -1));
+  x0 = null;
+});
+setScale(parseFloat(load("scale")) || 1);
+setBg(load("bg") || "dark");
+show(0);
+</script>
+</body></html>

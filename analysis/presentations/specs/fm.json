@@ -1,0 +1,213 @@
+{
+ "name": "CA Inter FM - Last 8 Attempt Analysis",
+ "title": "CA Inter FM – Last 8 Attempt Analysis",
+ "eyebrow": "CA Intermediate · Paper 6A Financial Management",
+ "attempts": [
+  "Sep'26",
+  "May'26",
+  "Jan'26",
+  "Sep'25",
+  "May'25",
+  "Jan'25",
+  "Sep'24",
+  "May'24"
+ ],
+ "period": "May 2024 to September 2026",
+ "latest": "September 2026",
+ "questions": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "MCQ"
+ ],
+ "question_notes": {
+  "1": "Most often: 1(a) Leverages (3/8) · 1(b) Ratio Analysis (2/8) · 1(c) Working Capital (2/8)",
+  "2": "Most often: 2(a) Cost of Capital (4/8) · 2(b) Working Capital (2/8)",
+  "3": "Most often: 3(a) Capital Budgeting (4/8) · 3(b) Leverages (2/8)",
+  "4": "Most often: 4(a) Types of Financing (5/8) · 4(b) Working Capital (3/8) · 4(c) Scope & Objectives of FM (4/8)",
+  "MCQ": "Part I: 2 marks each. May 2024 MCQs were never published by ICAI.",
+  "MCQ2": "Part I: 2 marks each. May 2024 MCQs were never published by ICAI."
+ },
+ "strategy": [],
+ "weight_paper": "Paper 6 - Financial Management and Strategic Management",
+ "weight_chapters": [
+  "A-1",
+  "A-2",
+  "A-3",
+  "A-4",
+  "A-5",
+  "A-6",
+  "A-7",
+  "A-8",
+  "A-9"
+ ],
+ "short": {
+  "Scope and Objectives of Financial Management": "Scope & Objectives of FM",
+  "Financial Analysis and Planning – Ratio Analysis": "Ratio Analysis",
+  "Financing Decisions – Capital Structure": "Capital Structure",
+  "Financing Decisions – Leverages": "Leverages",
+  "Investment Decisions": "Capital Budgeting",
+  "Management of Working Capital": "Working Capital"
+ },
+ "parts": {
+  "1(a)": {
+   "marks": "5",
+   "cells": [
+    "Leverages – DOL & DFL Before/After Debt Expansion (5)",
+    "Leverages – Sales Level, DOL, DFL, DCL (5)",
+    "Ratio Analysis – Working Capital & Defense Interval (5)",
+    "Cost of Capital – Ke (Gordon), Kp & WACC (5)",
+    "Ratio Analysis – Preparation of Balance Sheet (5)",
+    "Working Capital – Cash Budget (5)",
+    "Leverages – Contribution, Margin of Safety, Sales (5)",
+    "Ratio Analysis – Interest Coverage, GP, Current Assets (5)"
+   ]
+  },
+  "1(b)": {
+   "marks": "5",
+   "cells": [
+    "Ratio Analysis – Preparation of Balance Sheet (5)",
+    "Cost of Capital – Convertible Debentures (PV Method) (5)",
+    "Working Capital – Factoring Evaluation (5)",
+    "Ratio Analysis – PAT, ROA, Asset Turnover, ROE (5)",
+    "Dividend Decision – Gordon: Retention for Target P/E (5)",
+    "Leverages – EPS, DOL, DFL, DCL (5)",
+    "Working Capital – Operating Cycle Method (5)",
+    "Leverages – Fall in Sales: EPS, DOL, DFL (5)"
+   ]
+  },
+  "1(c)": {
+   "marks": "5",
+   "cells": [
+    "Working Capital – Estimation (Cash Cost Basis) (5)",
+    "Ratio Analysis – Dividend Coverage, Yield, P/E (5)",
+    "Dividend Decision – Gordon Model & MM Hypothesis (5)",
+    "Capital Budgeting – Replacement Decision (NPV) (5)",
+    "Leverages – Income Statement & % Change in EPS (5)",
+    "Dividend Decision – Walter's Model (5)",
+    "Ratio Analysis – Preparation of Balance Sheet (5)",
+    "Working Capital – Effective Cost of Factoring (5)"
+   ]
+  },
+  "2(a)": {
+   "marks": "8/7/6/5",
+   "cells": [
+    "Capital Structure – MM Approach with Tax (7)",
+    "Capital Budgeting – NPV, PI & Equivalent Annual NPV (7)",
+    "Leverages – EBIT, DCL & Sales for Zero EBT (5)",
+    "Leverages – EBIT, Fixed Cost, EPS & MPS (7)",
+    "Cost of Capital – Ke, Kp (YTM), Kd & Bank Loan Rate (8)",
+    "Cost of Capital – Convertible Debentures & WACC (7)",
+    "Cost of Capital – Ke, Kd, Kp & WACC (8)",
+    "Cost of Capital – Ke, Kp, Kr, Kd & Convertible Debt (6)"
+   ]
+  },
+  "2(b)": {
+   "marks": "5/4/3/2",
+   "cells": [
+    "Cost of Capital – CAPM (Rf & Market Risk Premium) (3)",
+    "Working Capital – Cash Discount vs Overdraft (3)",
+    "Capital Budgeting – ARR & NPV using WACC (5)",
+    "Dividend Decision – Gordon's Model (3)",
+    "Dividend Decision – Walter's Model (Max/Min Price) (2)",
+    "Working Capital – Operating Cycle (3)",
+    "Theory – Angel Financing (2)",
+    "Capital Structure – Arbitrage (MM Approach) (4)"
+   ]
+  },
+  "3(a)": {
+   "marks": "8/7/6/5/4",
+   "cells": [
+    "Capital Budgeting – Replacement Decision (NPV) (6)",
+    "Dividend Decision – Walter's Model (4)",
+    "Financial Planning – External Funds Required & Sources (8)",
+    "Capital Structure – Debt-Equity Mix to Maximise EPS (7)",
+    "Capital Budgeting – NPV, PI, Disc. Payback, MIRR (6)",
+    "Capital Budgeting – NPV & PI of New Plant (6)",
+    "Working Capital – Credit Policy (Total Approach) (5)",
+    "Capital Budgeting – Replacement: NPV, PI, Disc. Payback (7)"
+   ]
+  },
+  "3(b)": {
+   "marks": "6/5/4/3/2",
+   "cells": [
+    "Leverages – Sales for Zero EPS / Financial BEP (4)",
+    "Working Capital – Cash Cycle & Cash Discount Scheme (6)",
+    "Theory – Financial Leverage: Double-edged Sword (2)",
+    "Cost of Capital – Kd of Redeemable Debentures (3)",
+    "Capital Structure – MM Approach (Debt for Equity) (4)",
+    "Ratio Analysis – Preparation of Balance Sheet (4)",
+    "Capital Structure – EBIT-EPS Financing Alternatives (5)",
+    "Dividend Decision – Dividend Discount Model (3)"
+   ]
+  },
+  "4(a)": {
+   "marks": "4",
+   "cells": [
+    "Theory – Debentures: When Advantageous (4)",
+    "Theory – Assumptions of MM Dividend Hypothesis (4)",
+    "Theory – Seed Capital Assistance (4)",
+    "Theory – Stock Splits: Advantages & Limitations (4)",
+    "Theory – Agency Cost: Types & Minimisation (4)",
+    "Theory – ESG-linked Bonds (4)",
+    "Theory – Debentures: Advantages & Disadvantages (4)",
+    "Theory – True/False: Objectives & Financing (4)"
+   ]
+  },
+  "4(b)": {
+   "marks": "4",
+   "cells": [
+    "Theory – Miller-Orr Cash Management Model (4)",
+    "Theory – Post-shipment Export Finance (4)",
+    "Theory – Virtual Banking: Advantages (4)",
+    "Theory – Callable, Puttable, Masala, Drop Lock Bonds (4)",
+    "Theory – Bridge Financing (4)",
+    "Theory – Wealth Maximisation: Objectives & Merits (4)",
+    "Theory – Assumptions of Gordon's Model (4)",
+    "Theory – Forms of Bank Credit (4)"
+   ]
+  },
+  "4(c)": {
+   "marks": "2",
+   "cells": [
+    "Theory – Role of Finance Executive or Theory – Green Bonds Features (2)",
+    "Theory – Profit vs Wealth Maximisation or Theory – Junk Bonds (High Yield Bonds) (2)",
+    "Theory – Financial Distress & Consequences or Ratio Analysis – Effect of Transactions on CR (2)",
+    "Theory – Functions of Financial Management or Theory – Limitations of Profit Maximisation (2)",
+    "Theory – Pecking Order / Total Risk (DOL & DFL) (2)",
+    "Theory – Virtual Banking: Advantages or Theory – Exclusion of Financing Cost Principle (2)",
+    "Theory – Leveraged Lease or Theory – Remedies for Over-capitalisation (2)",
+    "Theory – Payback Reciprocal or Theory – Crowd Funding (2)"
+   ]
+  },
+  "MCQ 1–5": {
+   "marks": "10",
+   "cells": [
+    "Case Scenario – Capital Budgeting: Cash Flows & NPV (5 MCQs)",
+    "Case Scenario – Capital Structure: EPS, MPS, Kd (5 MCQs)",
+    "Case Scenario – Cost of Capital: CAPM, Kd, WACC (5 MCQs)",
+    "Case Scenario – Working Capital: Operating Cycle (5 MCQs)",
+    "Case Scenario – Working Capital: Cash Cost Basis (5 MCQs)",
+    "Case Scenario – EBIT-EPS: Financial BEP & Indifference (5 MCQs)",
+    "Case Scenario – Capital Budgeting: NPV & Disc. Payback (5 MCQs)",
+    "MCQs not published by ICAI"
+   ]
+  },
+  "MCQ 6–8": {
+   "marks": "6/5",
+   "cells": [
+    "Ratio Analysis – Current Ratio & Working Capital; Cost of Capital – Ke & No. of Equity Shares; Ratio Analysis – Total Asset Turnover",
+    "Working Capital – Receivables: Credit Policy; Cost of Capital – CAPM Required Return; Capital Budgeting – IRR (Interpolation)",
+    "Dividend Decision – Reinvestment of Dividend; Cash Management – Baumol Model; Dividend Decision – Lintner's Model",
+    "Capital Structure – MM Approach (Value of Equity); Capital Budgeting – Equivalent Annual Cost; Ratio Analysis – Current & Quick Ratio (Stock)",
+    "Leverages – Financial Leverage; Capital Budgeting – Equivalent Annual NPV; Cost of Capital – Ke with Flotation Cost",
+    "Ratio Analysis – Inventory, Receivables, CA & CL (2 MCQs); Working Capital – Requirement with Contingency",
+    "Leverages – % Change in Sales to Double EBIT; Cost of Capital – Ke (Dividend Growth); Ratio Analysis – DuPont ROE",
+    "MCQs not published by ICAI"
+   ]
+  }
+ },
+ "footnote": "Marks in brackets. MCQs are 2 marks each; May 2024 MCQs were not published by ICAI. “or” = an alternative (OR) question.",
+ "_latest_attempt": "2026-09"
+}

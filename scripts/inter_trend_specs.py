@@ -53,7 +53,7 @@ def part_data(stem):
                 mapping[k] = ch
         mk = cw.part_marks(texts, mapping, spec["level"])
         mk.update({k: float(v) for k, v in extra.get("marks", {}).items() if k in mapping})
-        mk = cw.fit_to_structure(mk, f"intermediate/{stem}", texts)
+        mk = cw.fit_to_structure(mk, f"intermediate/{stem}", texts, rescale=False)  # show marks as printed
         rows = {}
         for k, ch in mapping.items():
             if ch == "CS":
@@ -105,7 +105,7 @@ def build(stem, labels, questions, mcq_filter, title, eyebrow, weight_chapters, 
             rows.setdefault(row, {})[at] = (f"{txt} ({fmt(en['marks'])})", en["marks"])
             chapters.setdefault(row, Counter()).update(en["ch"].keys())
     # MCQs: one row per block of numbers (1-5, 6-10, 11-15, ...), a cell lists the groups in it
-    mcq_rows = {}
+    mcq_rows, mcq_nums = {}, {}
     for at in attempts:
         groups = labels[at].get("mcq_groups", [])
         for g in groups:
@@ -115,8 +115,10 @@ def build(stem, labels, questions, mcq_filter, title, eyebrow, weight_chapters, 
             first = int(keys[0][1:])
             block = (first - 1) // 5
             marks = sum(data[at][k][1] for k in keys)
-            lab = f"{g['label']} ({len(keys)} MCQ{'s' if len(keys) > 1 else ''}, {fmt(marks)})"
+            lab = f"{g['label']} ({len(keys)} MCQs)" if len(keys) > 1 else g["label"]
             mcq_rows.setdefault(block, {}).setdefault(at, []).append((lab, marks))
+            nums = mcq_nums.setdefault(block, set())
+            nums.update(int(k[1:]) for k in keys)
     parts = {}
     for row in sorted(rows, key=lambda r: (int(re.match(r"\d+", r).group()), r)):
         by = rows[row]
@@ -124,7 +126,7 @@ def build(stem, labels, questions, mcq_filter, title, eyebrow, weight_chapters, 
         parts[row] = {"marks": "/".join(marks), "cells": [by[a][0] if a in by else "–" for a in attempts]}
     for block in sorted(mcq_rows):
         by = mcq_rows[block]
-        lo, hi = block * 5 + 1, block * 5 + 5
+        lo, hi = min(mcq_nums[block]), max(mcq_nums[block])
         cells = []
         for a in attempts:
             if a in by:
@@ -140,15 +142,16 @@ def build(stem, labels, questions, mcq_filter, title, eyebrow, weight_chapters, 
         bits = []
         for row in [r for r in rows if int(re.match(r"\d+", r).group()) == q]:
             top, n = chapters[row].most_common(1)[0]
-            bits.append(f"{row} most often {short.get(top, top)} ({n} of {len(rows[row])})")
-        notes[str(q)] = "; ".join(bits) + "."
-    notes["MCQ"] = "Part I: 2 marks each. May 2024 MCQs were never published by ICAI."
+            bits.append(f"{row} {short.get(top, top)} ({n}/{len(rows[row])})")
+        notes[str(q)] = "Most often: " + " · ".join(bits)
+    notes["MCQ"] = notes["MCQ2"] = "Part I: 2 marks each. May 2024 MCQs were never published by ICAI."
     latest = attempts[0]
     return {
         "name": title, "title": title.replace(" - ", " – "), "eyebrow": eyebrow,
         "attempts": [SHORT_ATTEMPT[a] for a in attempts],
         "period": "May 2024 to September 2026", "latest": "September 2026",
-        "questions": [str(q) for q in questions] + (["MCQ"] if mcq_rows else []),
+        "questions": [str(q) for q in questions] + [g for g in ("MCQ", "MCQ2") if any(
+            k.split(" ")[0] == "MCQ" and (int(re.search(r"\d+", k).group()) > 10) == (g == "MCQ2") for k in parts)],
         "question_notes": notes, "strategy": [],
         "weight_paper": spec["paper"], "weight_chapters": weight_chapters, "short": short,
         "parts": parts,
@@ -164,21 +167,22 @@ def main():
     lab_dir = ROOT / "analysis" / "trend-labels"
     cost = json.loads((lab_dir / "labels-paper-4-cost-and-management-accounting.json").read_text())
     fm = json.loads((lab_dir / "labels-paper-6-fm-and-sm.json").read_text())
-    cost_short = {"Material Cost": "Material Cost", "Employee Cost and Direct Expenses": "Employee Cost",
+    cost_short = {"Introduction to Cost and Management Accounting": "Intro to Cost & Mgmt Accounting",
+                  "Employee Cost and Direct Expenses": "Employee Cost",
                   "Overheads – Absorption Costing Method": "Overheads",
-                  "Overheads - Absorption Costing Method": "Overheads",
-                  "Cost Accounting Records": "Cost Accounting Records",
-                  "Budgets and Budgetary Control": "Budgets", "Unit & Batch Costing": "Unit & Batch Costing",
-                  "Process & Operation Costing": "Process Costing", "Joint Products and By Products": "Joint & By-products"}
+                  "Process & Operation Costing": "Process Costing",
+                  "Joint Products and By Products": "Joint & By-products",
+                  "Budgets and Budgetary Control": "Budgets"}
     spec = build("paper-4-cost-and-management-accounting", cost, range(1, 7), lambda chs: True,
                  "CA Inter Cost - Last 8 Attempt Analysis", "CA Intermediate · Paper 4 Cost and Management Accounting",
                  None, cost_short,
                  or_keys={"2024-05": {"6d": "6c"}})
     (out / "cost.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False))
-    fm_short = {"Scope and Objectives of Financial Management": "Scope of FM",
+    fm_short = {"Scope and Objectives of Financial Management": "Scope & Objectives of FM",
                 "Financial Analysis and Planning – Ratio Analysis": "Ratio Analysis",
                 "Financing Decisions – Capital Structure": "Capital Structure",
-                "Financing Decisions – Leverages": "Leverages", "Management of Working Capital": "Working Capital"}
+                "Financing Decisions – Leverages": "Leverages", "Investment Decisions": "Capital Budgeting",
+                "Management of Working Capital": "Working Capital"}
     spec = build("paper-6-fm-and-sm", fm, range(1, 5), lambda chs: any(c.startswith("A-") for c in chs),
                  "CA Inter FM - Last 8 Attempt Analysis", "CA Intermediate · Paper 6A Financial Management",
                  [f"A-{i}" for i in range(1, 10)], fm_short,

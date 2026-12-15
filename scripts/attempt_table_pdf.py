@@ -5,7 +5,8 @@
 
 Uses the same spec as accounts_trend_deck.py: "title", "attempts" (newest first), and "parts"
 {row label: {"marks": "5/10", "cells": [one text per attempt]}}. The newest attempt is
-highlighted. The table is scaled down until it fits one A4 landscape page.
+highlighted. The table is scaled down to fit one A4 landscape page while it stays readable;
+a longer table runs over two pages with the header repeated.
 """
 
 import html
@@ -38,20 +39,22 @@ th {{ background: #DCE6F2; font-weight: bold; }}
 td.new {{ background: #FFF3CC; font-weight: bold; }}
 th.new {{ background: #FFD966; }}
 col.q {{ width: 5.5%; }} col.m {{ width: 6.5%; }}
+tr {{ page-break-inside: avoid; }}
 .foot {{ font-size: 7.5pt; margin: 4pt 0 0; }}
 </style></head><body>
 <table><colgroup><col class="q"><col class="m">{"<col>" * len(cols)}</colgroup>
-<tr class="title"><td colspan="{len(cols) + 2}">{e(spec["title"])}</td></tr>
-<tr><th>Q. No.</th><th>Marks</th>{head}</tr>
-{body}</table>{foot}</body></html>'''
+<thead><tr class="title"><td colspan="{len(cols) + 2}">{e(spec["title"])}</td></tr>
+<tr><th>Q. No.</th><th>Marks</th>{head}</tr></thead>
+<tbody>{body}</tbody></table>{foot}</body></html>'''
     html_path = out.with_suffix(".table.html")
     html_path.write_text(doc)
-    for scale in (1, 0.92, 0.85, 0.78, 0.72, 0.66, 0.6, 0.55, 0.5):
+    # one page if it stays readable; otherwise a readable size over more pages (header repeats)
+    for scale in (1, 0.92, 0.85, 0.78, 0.72, 0.66, 0.7):
         js = (f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();"
               f"await p.goto('file://{html_path.resolve()}');await p.pdf({{path:{json.dumps(str(out.resolve()))},"
               f"preferCSSPageSize:true,printBackground:true,scale:{scale}}});await b.close();}})();")
         subprocess.run(["node", "-e", js], check=True)
-        if len(pypdf.PdfReader(out).pages) == 1:
+        if len(pypdf.PdfReader(out).pages) == 1 or scale == 0.7:
             break
     html_path.unlink()
     print(f"wrote {out} (scale {scale})")
