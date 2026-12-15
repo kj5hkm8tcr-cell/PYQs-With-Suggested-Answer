@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """CA Foundation Accounts: question-wise trend of the last 8 attempts, as a smartboard deck.
 
-    python scripts/accounts_trend_deck.py <out dir>
+    python scripts/accounts_trend_deck.py <out dir> [spec.json]
+
+With a spec, the same deck is built for another paper (see load_spec).
 
 Writes, from one set of data:
   - "<name> (Dark).pptx" / "(Light).pptx"  PowerPoint, 16:9
@@ -23,6 +25,12 @@ from pptx.util import Inches, Pt
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "CA Foundation Accounts - Last 8 Attempt Analysis"
 ATTEMPTS = ["Sep'26", "May'26", "Jan'26", "Sep'25", "May'25", "Jan'25", "Sep'24", "Jun'24"]
+EYEBROW = "CA Foundation · Paper 1 Accounting"
+PERIOD = "June 2024 to September 2026"
+LATEST = "September 2026"
+QUESTIONS = list("123456")       # slide per question; a key "MCQ" groups the MCQ rows
+WEIGHT_PAPER = "Paper 1 - Accounting"
+WEIGHT_CHAPTERS = None          # None = every chapter, else the chapter keys to show
 
 # question part -> (marks, topic in each attempt, newest first)
 PARTS = {
@@ -98,21 +106,27 @@ SHORT = {"Financial Statements of Not-for-Profit Organisations": "NPO Financial 
 
 def weightage():
     papers = json.loads((ROOT / "analysis" / "chapter-weightage.json").read_text())
-    p = next(x for x in papers if x["paper"] == "Paper 1 - Accounting")
-    grand = sum(p["totals"].values())
-    rows = [(SHORT.get(n, n), 100 * sum(p["marks"][k].values()) / grand) for k, n in p["chapters"].items()]
+    p = next(x for x in papers if x["paper"] == WEIGHT_PAPER)
+    keys = [k for k in p["chapters"] if WEIGHT_CHAPTERS is None or k in WEIGHT_CHAPTERS]
+    grand = sum(sum(p["marks"][k].values()) for k in keys)
+    rows = [(SHORT.get(p["chapters"][k], p["chapters"][k]), 100 * sum(p["marks"][k].values()) / grand) for k in keys]
     return sorted(rows, key=lambda r: -r[1])
+
+
+def qtitle(q):
+    return "MCQs (Part I)" if q == "MCQ" else f"Question {q}"
 
 
 def slides():
     """Slide content shared by the PowerPoint and the interactive page."""
     out = [{"kind": "title"}]
-    for q in "123456":
-        parts = [k for k in PARTS if k.startswith(q)]
-        out.append({"kind": "question", "q": q, "parts": parts, "note": QUESTION_NOTES[q]})
+    for q in QUESTIONS:
+        parts = [k for k in PARTS if k.split("(")[0].split(" ")[0] == q]
+        out.append({"kind": "question", "q": q, "parts": parts, "note": QUESTION_NOTES.get(q, "")})
     out.append({"kind": "sep26"})
     out.append({"kind": "weightage", "rows": weightage()})
-    out.append({"kind": "strategy"})
+    if STRATEGY:
+        out.append({"kind": "strategy"})
     return out
 
 
@@ -184,14 +198,14 @@ def build_pptx(theme_name, out):
     for sl in slides():
         s = new()
         if sl["kind"] == "title":
-            text(s, 0.8, 1.6, 11.7, 0.6, "CA FOUNDATION · PAPER 1 ACCOUNTING", 18, th["bar"], bold=True)
-            text(s, 0.8, 2.2, 11.7, 2.0, "Last 8 Attempt Analysis", 60, th["fg"], bold=True)
-            text(s, 0.8, 3.6, 11.7, 1.2, "Which chapter came in which question: June 2024 to September 2026",
+            text(s, 0.8, 1.6, 11.7, 0.6, EYEBROW.upper(), 18, th["bar"], bold=True)
+            text(s, 0.8, 2.2, 11.7, 2.0, f"Last {len(ATTEMPTS)} Attempt Analysis", 60, th["fg"], bold=True)
+            text(s, 0.8, 3.6, 11.7, 1.2, f"Which chapter came in which question: {PERIOD}",
                  24, th["muted"])
             text(s, 0.8, 6.4, 11.7, 0.5, "Source: ICAI question papers and suggested answers", 14, th["muted"])
         elif sl["kind"] == "question":
             parts = sl["parts"]
-            heading(s, f"Question {sl['q']}: what came in each attempt", sl["note"])
+            heading(s, f"{qtitle(sl['q'])}: what came in each attempt", sl["note"])
             data = [["Attempt"] + [f"{p}  ({PARTS[p][0]} marks)" for p in parts]] + \
                 [[a] + [PARTS[p][1][i] for p in parts] for i, a in enumerate(ATTEMPTS)]
             first = 1.35
@@ -199,11 +213,11 @@ def build_pptx(theme_name, out):
             widths = [first] + [(12.3 - first) * n / sum(need) for n in need]
             table(s, data, widths, 1.5, 5.8, th, (20, 18 if len(parts) < 3 else 17), highlight_row=1)
         elif sl["kind"] == "sep26":
-            heading(s, "September 2026 paper at a glance", "Highlighted row in every question slide")
+            heading(s, f"{LATEST} paper at a glance", "Highlighted row in every question slide")
             keys = list(PARTS)
             half = (len(keys) + 1) // 2
             for col, chunk in enumerate((keys[:half], keys[half:])):
-                data = [["Q", "Sep'26"]] + [[k, PARTS[k][1][0]] for k in chunk]
+                data = [["Q", ATTEMPTS[0]]] + [[k, PARTS[k][1][0]] for k in chunk]
                 shape_left = 0.5 + col * 6.25
                 tbl = s.shapes.add_table(len(data), 2, Inches(shape_left), Inches(1.6), Inches(6.0), Inches(5.2)).table
                 tbl.columns[0].width, tbl.columns[1].width = Inches(1.0), Inches(5.0)
@@ -219,7 +233,7 @@ def build_pptx(theme_name, out):
                         r.font.color.rgb = rgb(th["fg"])
         elif sl["kind"] == "weightage":
             heading(s, "Chapter weightage: last 8 attempts",
-                    "Share of all marks set, June 2024 to September 2026 (optional questions included)")
+                    f"Share of all marks set, {PERIOD} (optional questions included)")
             y = 1.6
             top = sl["rows"][0][1]
             for name, pct in sl["rows"]:
@@ -246,27 +260,27 @@ def build_html(out):
     secs = []
     for sl in slides():
         if sl["kind"] == "title":
-            secs.append('<section class="title"><p class="eyebrow">CA Foundation · Paper 1 Accounting</p>'
-                        '<h1>Last 8 Attempt Analysis</h1><p class="sub">Which chapter came in which question: '
-                        'June 2024 to September 2026</p><p class="src">Source: ICAI question papers and suggested answers</p></section>')
+            secs.append(f'<section class="title"><p class="eyebrow">{e(EYEBROW)}</p>'
+                        f'<h1>Last {len(ATTEMPTS)} Attempt Analysis</h1><p class="sub">Which chapter came in which question: '
+                        f'{PERIOD}</p><p class="src">Source: ICAI question papers and suggested answers</p></section>')
         elif sl["kind"] == "question":
             parts = sl["parts"]
             head = "".join(f"<th>{p} <small>({PARTS[p][0]})</small></th>" for p in parts)
             body = "".join(f'<tr{" class=new" if i == 0 else ""}><th>{a}</th>' +
                            "".join(f"<td>{e(PARTS[p][1][i])}</td>" for p in parts) + "</tr>"
                            for i, a in enumerate(ATTEMPTS))
-            secs.append(f'<section><h2>Question {sl["q"]}: what came in each attempt</h2>'
+            secs.append(f'<section><h2>{e(qtitle(sl["q"]))}: what came in each attempt</h2>'
                         f'<table><tr><th>Attempt</th>{head}</tr>{body}</table><p class="note">{e(sl["note"])}</p></section>')
         elif sl["kind"] == "sep26":
             body = "".join(f"<tr><th>{k}</th><td>{e(v[1][0])}</td></tr>" for k, v in PARTS.items())
-            secs.append(f'<section><h2>September 2026 paper at a glance</h2><table class="two">'
-                        f'<tr><th>Q</th><th>Sep\'26</th></tr>{body}</table></section>')
+            secs.append(f'<section><h2>{e(LATEST)} paper at a glance</h2><table class="two">'
+                        f'<tr><th>Q</th><th>{e(ATTEMPTS[0])}</th></tr>{body}</table></section>')
         elif sl["kind"] == "weightage":
             top = sl["rows"][0][1]
             body = "".join(f'<div class="w"><span>{e(n)}</span><i style="width:{100 * p / top:.0f}%"></i><b>{p:.1f}%</b></div>'
                            for n, p in sl["rows"])
             secs.append(f'<section><h2>Chapter weightage: last 8 attempts</h2>'
-                        f'<p class="note">Share of all marks set, June 2024 to September 2026</p>{body}</section>')
+                        f'<p class="note">Share of all marks set, {PERIOD}</p>{body}</section>')
         elif sl["kind"] == "strategy":
             body = "".join(f'<div class="s"><b>{e(a)}</b><span>{e(b)}</span></div>' for a, b in STRATEGY)
             secs.append(f'<section><h2>In the exam: which question first?</h2>{body}</section>')
@@ -275,8 +289,22 @@ def build_html(out):
     out.write_text(doc)
 
 
+def load_spec(path):
+    """Replace the Accounts data with another paper's (JSON with the same names, lower case)."""
+    spec = json.loads(Path(path).read_text())
+    g = globals()
+    for key in ("name", "attempts", "eyebrow", "period", "questions", "question_notes", "strategy",
+                "weight_paper", "weight_chapters", "short", "latest"):
+        if key in spec:
+            g[key.upper()] = spec[key]
+    if "parts" in spec:
+        g["PARTS"] = {k: (v["marks"], v["cells"]) for k, v in spec["parts"].items()}
+
+
 def main():
     out = Path(sys.argv[1])
+    if len(sys.argv) > 2:
+        load_spec(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
     for t in THEMES:
         pptx = out / f"{NAME} ({t}).pptx"
