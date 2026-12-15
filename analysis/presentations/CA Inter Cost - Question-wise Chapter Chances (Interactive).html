@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CA Inter Cost Chapter Chances</title>
+<style>
+/* Smartboard presenter: one slide fills the screen; a touch toolbar changes slide, text size and background */
+:root {
+  --scale: 1;
+  --bg: #0E2238; --fg: #F4F1E8; --muted: #A9B8C9; --head: #1E3A5F; --band: #15304D; --rule: #3B5878;
+  --new: #FFD54A; --new-fg: #14202E; --accent: #FFD54A;
+}
+:root[data-bg="light"] {
+  --bg: #FBFAF5; --fg: #17222E; --muted: #55636E; --head: #DCE6F2; --band: #EEF2F6; --rule: #B9C4CE;
+  --new: #FFE08A; --new-fg: #17222E; --accent: #1F5E8C;
+}
+html, body { height: 100%; margin: 0; }
+body { background: var(--bg); color: var(--fg); font-family: Arial, "Liberation Sans", sans-serif; overflow: hidden;
+  font-size: calc(clamp(14px, 1.55vw, 30px) * var(--scale)); transition: background .2s, color .2s; }
+section { display: none; position: absolute; inset: 0 0 5.2rem 0; padding: 2.2vh max(3vw, 16px) 1vh; box-sizing: border-box;
+  overflow: auto; flex-direction: column; gap: 1.6vh; }
+section.on { display: flex; }
+h1 { font-size: 3.6em; margin: 0; line-height: 1.05; }
+h2 { font-size: 1.9em; margin: 0; line-height: 1.15; }
+.eyebrow { color: var(--accent); font-weight: bold; letter-spacing: .06em; text-transform: uppercase; margin: 0; font-size: 1.1em; }
+.sub { color: var(--muted); font-size: 1.4em; margin: 0; }
+.src, .note { color: var(--muted); margin: 0; }
+section.title { justify-content: center; gap: 3vh; padding-left: 7vw; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 2px solid var(--rule); padding: .35em .5em; text-align: left; vertical-align: middle; line-height: 1.2; }
+tr:first-child th { background: var(--head); }
+tr:nth-child(odd):not(:first-child) td, tr:nth-child(odd):not(:first-child) th { background: var(--band); }
+tr.new td, tr.new th { background: var(--new) !important; color: var(--new-fg); font-weight: bold; }
+th small { font-weight: normal; color: var(--muted); }
+table.two { columns: 2; }
+.w { display: grid; grid-template-columns: minmax(10em, 40%) 1fr 4.5em; gap: .8em; align-items: center; }
+.w i { display: block; height: .9em; background: var(--accent); border-radius: 3px; }
+.w b { text-align: right; }
+.s { display: grid; grid-template-columns: 9em 1fr; gap: 1.2em; font-size: 1.35em; padding: .6em 0; border-bottom: 2px solid var(--rule); }
+.s b { color: var(--accent); }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; height: 5.2rem; display: flex; gap: .6rem; align-items: center;
+  justify-content: center; padding: 0 max(1rem, env(safe-area-inset-right, 0px)) env(safe-area-inset-bottom, 0px) max(1rem, env(safe-area-inset-left, 0px));
+  background: var(--head); font-size: 20px; }
+.bar button { font: bold 1.15rem Arial, sans-serif; min-width: 4.2rem; height: 3.6rem; border-radius: .6rem; border: 2px solid var(--rule);
+  background: var(--bg); color: var(--fg); cursor: pointer; padding: 0 1rem; }
+.bar button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bar .count { min-width: 5.5rem; text-align: center; font-weight: bold; }
+.bar .gap { width: 2rem; }
+@media (max-width: 700px) { .bar .label { display: none; } .bar button { min-width: 3rem; padding: 0 .6rem; } }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 2.5vw; align-items: start; }
+.col { display: flex; flex-direction: column; gap: .5em; }
+.col h3, .card h3 { margin: 0 0 .3em; font-size: 1.05em; color: var(--accent); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14em, 1fr)); gap: 1em; }
+.card { border: 2px solid var(--rule); border-radius: .5em; padding: .6em .8em; background: var(--band); }
+.card ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .25em; }
+.card li { display: flex; justify-content: space-between; gap: .8em; }
+.card li b { white-space: nowrap; }
+.w { grid-template-columns: minmax(8em, 42%) 1fr 6.5em; }
+table.finder td { text-align: center; white-space: nowrap; }
+table.finder td.hot { background: var(--new) !important; color: var(--new-fg); font-weight: bold; }
+table.finder td.warm { font-weight: bold; }
+table.finder td.zero { color: var(--muted); }
+@media print {
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { overflow: visible; font-size: 21px; }
+  table.finder { font-size: .78em; }
+  table.finder th, table.finder td { padding: .22em .4em; }
+  .card { padding: .4em .6em; } .cards { gap: .6em; }
+  .bar { display: none; }
+  section { display: flex !important; position: relative; inset: auto; height: 7.5in; overflow: hidden; break-after: page; }
+}
+</style></head>
+<body>
+<section class="title"><p class="eyebrow">CA Intermediate · Paper 4 Cost and Management Accounting</p><h1>Which chapter comes in which question?</h1><p class="sub">Chances from the last 8 attempts, May 2024 to September 2026</p><p class="src">“3/8” = that chapter came in that question in 3 of the 8 attempts (38%). Q6 (theory) left out. OR alternatives not counted. Past frequency, not a guarantee.</p></section>
+<section><h2>At a glance: most likely chapters in each question</h2><table><tr><th>Question</th><th>Most likely chapters (attempts out of 8)</th></tr><tr><th>Q1</th><td><b>Marginal Costing</b> 4/8 <small>(50%)</small> · <b>Employee Cost</b> 3/8 <small>(38%)</small> · <b>Joint &amp; By-products</b> 3/8 <small>(38%)</small> · <b>Material Cost</b> 3/8 <small>(38%)</small></td></tr><tr><th>Q2</th><td><b>Cost Sheet</b> 5/8 <small>(62%)</small> · <b>Employee Cost</b> 3/8 <small>(38%)</small> · <b>Service Costing</b> 2/8 <small>(25%)</small> · <b>Activity Based Costing</b> 1/8 <small>(12%)</small></td></tr><tr><th>Q3</th><td><b>Activity Based Costing</b> 3/8 <small>(38%)</small> · <b>Service Costing</b> 3/8 <small>(38%)</small> · <b>Budgets</b> 2/8 <small>(25%)</small> · <b>Cost Accounting Systems</b> 2/8 <small>(25%)</small></td></tr><tr><th>Q4</th><td><b>Standard Costing</b> 4/8 <small>(50%)</small> · <b>Cost Accounting Systems</b> 3/8 <small>(38%)</small> · <b>Budgets</b> 2/8 <small>(25%)</small> · <b>Process Costing</b> 2/8 <small>(25%)</small></td></tr><tr><th>Q5</th><td><b>Marginal Costing</b> 4/8 <small>(50%)</small> · <b>Overheads</b> 4/8 <small>(50%)</small> · <b>Budgets</b> 2/8 <small>(25%)</small> · <b>Activity Based Costing</b> 1/8 <small>(12%)</small></td></tr></table><p class="note">Start with the question whose likely chapters are your strongest.</p></section>
+<section><h2>Question 1: chance of each chapter</h2><div class="split"><div class="col"><h3>Whole question (any part)</h3><div class="w"><span>Marginal Costing</span><i style="width:50%"></i><b>4/8 · 50%</b></div><div class="w"><span>Employee Cost</span><i style="width:38%"></i><b>3/8 · 38%</b></div><div class="w"><span>Joint &amp; By-products</span><i style="width:38%"></i><b>3/8 · 38%</b></div><div class="w"><span>Material Cost</span><i style="width:38%"></i><b>3/8 · 38%</b></div><div class="w"><span>Cost Accounting Systems</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Overheads</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Standard Costing</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Unit &amp; Batch Costing</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Budgets</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Cost Sheet</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Service Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div></div><div class="cards"><div class="card"><h3>1(a)</h3><ul><li><span>Marginal Costing</span><b>3/8 · 38%</b></li><li><span>Cost Sheet</span><b>1/8 · 12%</b></li><li><span>Material Cost</span><b>1/8 · 12%</b></li><li><span>Overheads</span><b>1/8 · 12%</b></li><li><span>Service Costing</span><b>1/8 · 12%</b></li><li><span>Unit &amp; Batch Costing</span><b>1/8 · 12%</b></li></ul></div><div class="card"><h3>1(b)</h3><ul><li><span>Joint &amp; By-products</span><b>3/8 · 38%</b></li><li><span>Cost Accounting Systems</span><b>1/8 · 12%</b></li><li><span>Employee Cost</span><b>1/8 · 12%</b></li><li><span>Material Cost</span><b>1/8 · 12%</b></li><li><span>Standard Costing</span><b>1/8 · 12%</b></li><li><span>Unit &amp; Batch Costing</span><b>1/8 · 12%</b></li></ul></div><div class="card"><h3>1(c)</h3><ul><li><span>Employee Cost</span><b>2/8 · 25%</b></li><li><span>Budgets</span><b>1/8 · 12%</b></li><li><span>Cost Accounting Systems</span><b>1/8 · 12%</b></li><li><span>Marginal Costing</span><b>1/8 · 12%</b></li><li><span>Material Cost</span><b>1/8 · 12%</b></li><li><span>Overheads</span><b>1/8 · 12%</b></li><li><span>Standard Costing</span><b>1/8 · 12%</b></li></ul></div></div></div></section>
+<section><h2>Question 2: chance of each chapter</h2><div class="split"><div class="col"><h3>Whole question (any part)</h3><div class="w"><span>Cost Sheet</span><i style="width:62%"></i><b>5/8 · 62%</b></div><div class="w"><span>Employee Cost</span><i style="width:38%"></i><b>3/8 · 38%</b></div><div class="w"><span>Service Costing</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Activity Based Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Budgets</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Job Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Marginal Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Overheads</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Process Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div></div><div class="cards"><div class="card"><h3>2(a)</h3><ul><li><span>Cost Sheet</span><b>5/8 · 62%</b></li><li><span>Activity Based Costing</span><b>1/8 · 12%</b></li><li><span>Budgets</span><b>1/8 · 12%</b></li><li><span>Service Costing</span><b>1/8 · 12%</b></li></ul></div><div class="card"><h3>2(b)</h3><ul><li><span>Employee Cost</span><b>3/8 · 38%</b></li><li><span>Job Costing</span><b>1/8 · 12%</b></li><li><span>Marginal Costing</span><b>1/8 · 12%</b></li><li><span>Overheads</span><b>1/8 · 12%</b></li><li><span>Process Costing</span><b>1/8 · 12%</b></li><li><span>Service Costing</span><b>1/8 · 12%</b></li></ul></div></div></div></section>
+<section><h2>Question 3: chance of each chapter</h2><div class="split"><div class="col"><h3>Whole question (any part)</h3><div class="w"><span>Activity Based Costing</span><i style="width:38%"></i><b>3/8 · 38%</b></div><div class="w"><span>Service Costing</span><i style="width:38%"></i><b>3/8 · 38%</b></div><div class="w"><span>Budgets</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Cost Accounting Systems</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Marginal Costing</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Joint &amp; By-products</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Process Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Standard Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div></div><div class="cards"><div class="card"><h3>3(a)</h3><ul><li><span>Activity Based Costing</span><b>3/8 · 38%</b></li><li><span>Budgets</span><b>1/8 · 12%</b></li><li><span>Cost Accounting Systems</span><b>1/8 · 12%</b></li><li><span>Joint &amp; By-products</span><b>1/8 · 12%</b></li><li><span>Process Costing</span><b>1/8 · 12%</b></li><li><span>Service Costing</span><b>1/8 · 12%</b></li></ul></div><div class="card"><h3>3(b)</h3><ul><li><span>Service Costing</span><b>3/8 · 38%</b></li><li><span>Marginal Costing</span><b>2/8 · 25%</b></li><li><span>Budgets</span><b>1/8 · 12%</b></li><li><span>Cost Accounting Systems</span><b>1/8 · 12%</b></li><li><span>Standard Costing</span><b>1/8 · 12%</b></li></ul></div></div></div></section>
+<section><h2>Question 4: chance of each chapter</h2><div class="split"><div class="col"><h3>Whole question (any part)</h3><div class="w"><span>Standard Costing</span><i style="width:50%"></i><b>4/8 · 50%</b></div><div class="w"><span>Cost Accounting Systems</span><i style="width:38%"></i><b>3/8 · 38%</b></div><div class="w"><span>Budgets</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Process Costing</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Service Costing</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Cost Sheet</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Employee Cost</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Overheads</span><i style="width:12%"></i><b>1/8 · 12%</b></div></div><div class="cards"><div class="card"><h3>4(a)</h3><ul><li><span>Standard Costing</span><b>3/8 · 38%</b></li><li><span>Budgets</span><b>2/8 · 25%</b></li><li><span>Cost Accounting Systems</span><b>1/8 · 12%</b></li><li><span>Process Costing</span><b>1/8 · 12%</b></li><li><span>Service Costing</span><b>1/8 · 12%</b></li></ul></div><div class="card"><h3>4(b)</h3><ul><li><span>Cost Accounting Systems</span><b>2/8 · 25%</b></li><li><span>Cost Sheet</span><b>1/8 · 12%</b></li><li><span>Employee Cost</span><b>1/8 · 12%</b></li><li><span>Overheads</span><b>1/8 · 12%</b></li><li><span>Process Costing</span><b>1/8 · 12%</b></li><li><span>Service Costing</span><b>1/8 · 12%</b></li><li><span>Standard Costing</span><b>1/8 · 12%</b></li></ul></div></div></div></section>
+<section><h2>Question 5: chance of each chapter</h2><div class="split"><div class="col"><h3>Whole question (any part)</h3><div class="w"><span>Marginal Costing</span><i style="width:50%"></i><b>4/8 · 50%</b></div><div class="w"><span>Overheads</span><i style="width:50%"></i><b>4/8 · 50%</b></div><div class="w"><span>Budgets</span><i style="width:25%"></i><b>2/8 · 25%</b></div><div class="w"><span>Activity Based Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Cost Accounting Systems</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Cost Sheet</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Employee Cost</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Job Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Material Cost</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Process Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Service Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Standard Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div><div class="w"><span>Unit &amp; Batch Costing</span><i style="width:12%"></i><b>1/8 · 12%</b></div></div><div class="cards"><div class="card"><h3>5(a)</h3><ul><li><span>Overheads</span><b>2/8 · 25%</b></li><li><span>Activity Based Costing</span><b>1/8 · 12%</b></li><li><span>Cost Sheet</span><b>1/8 · 12%</b></li><li><span>Employee Cost</span><b>1/8 · 12%</b></li><li><span>Material Cost</span><b>1/8 · 12%</b></li><li><span>Process Costing</span><b>1/8 · 12%</b></li><li><span>Standard Costing</span><b>1/8 · 12%</b></li></ul></div><div class="card"><h3>5(b)</h3><ul><li><span>Marginal Costing</span><b>3/8 · 38%</b></li><li><span>Budgets</span><b>1/8 · 12%</b></li><li><span>Cost Accounting Systems</span><b>1/8 · 12%</b></li><li><span>Material Cost</span><b>1/8 · 12%</b></li><li><span>Overheads</span><b>1/8 · 12%</b></li><li><span>Unit &amp; Batch Costing</span><b>1/8 · 12%</b></li></ul></div><div class="card"><h3>5(c) <small>(asked in 5 of 8)</small></h3><ul><li><span>Budgets</span><b>1/5 · 20%</b></li><li><span>Job Costing</span><b>1/5 · 20%</b></li><li><span>Marginal Costing</span><b>1/5 · 20%</b></li><li><span>Overheads</span><b>1/5 · 20%</b></li><li><span>Service Costing</span><b>1/5 · 20%</b></li></ul></div></div></div></section>
+<section><h2>Chapter finder: where does my strong chapter come?</h2><table class="finder"><tr><th>Chapter</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Q5</th></tr><tr><th>Cost Sheet</th><td>1/8 <small>· 1(a)</small></td><td class=hot>5/8 <small>· 2(a)</small></td><td class=zero>–</td><td>1/8 <small>· 4(b)</small></td><td>1/8 <small>· 5(a)</small></td></tr><tr><th>Marginal Costing</th><td class=hot>4/8 <small>· 1(a), 1(c)</small></td><td>1/8 <small>· 2(b)</small></td><td class=warm>2/8 <small>· 3(b)</small></td><td class=zero>–</td><td class=hot>4/8 <small>· 5(b), 5(c)</small></td></tr><tr><th>Overheads</th><td class=warm>2/8 <small>· 1(a), 1(c)</small></td><td>1/8 <small>· 2(b)</small></td><td class=zero>–</td><td>1/8 <small>· 4(b)</small></td><td class=hot>4/8 <small>· 5(a), 5(b), 5(c)</small></td></tr><tr><th>Standard Costing</th><td class=warm>2/8 <small>· 1(b), 1(c)</small></td><td class=zero>–</td><td>1/8 <small>· 3(b)</small></td><td class=hot>4/8 <small>· 4(a), 4(b)</small></td><td>1/8 <small>· 5(a)</small></td></tr><tr><th>Activity Based Costing</th><td class=zero>–</td><td>1/8 <small>· 2(a)</small></td><td class=hot>3/8 <small>· 3(a)</small></td><td class=zero>–</td><td>1/8 <small>· 5(a)</small></td></tr><tr><th>Cost Accounting Systems</th><td class=warm>2/8 <small>· 1(b), 1(c)</small></td><td class=zero>–</td><td class=warm>2/8 <small>· 3(a), 3(b)</small></td><td class=hot>3/8 <small>· 4(a), 4(b)</small></td><td>1/8 <small>· 5(b)</small></td></tr><tr><th>Employee Cost</th><td class=hot>3/8 <small>· 1(b), 1(c)</small></td><td class=hot>3/8 <small>· 2(b)</small></td><td class=zero>–</td><td>1/8 <small>· 4(b)</small></td><td>1/8 <small>· 5(a)</small></td></tr><tr><th>Joint &amp; By-products</th><td class=hot>3/8 <small>· 1(b)</small></td><td class=zero>–</td><td>1/8 <small>· 3(a)</small></td><td class=zero>–</td><td class=zero>–</td></tr><tr><th>Material Cost</th><td class=hot>3/8 <small>· 1(a), 1(b), 1(c)</small></td><td class=zero>–</td><td class=zero>–</td><td class=zero>–</td><td>1/8 <small>· 5(a), 5(b)</small></td></tr><tr><th>Service Costing</th><td>1/8 <small>· 1(a)</small></td><td class=warm>2/8 <small>· 2(a), 2(b)</small></td><td class=hot>3/8 <small>· 3(a), 3(b)</small></td><td class=warm>2/8 <small>· 4(a), 4(b)</small></td><td>1/8 <small>· 5(c)</small></td></tr><tr><th>Budgets</th><td>1/8 <small>· 1(c)</small></td><td>1/8 <small>· 2(a)</small></td><td class=warm>2/8 <small>· 3(a), 3(b)</small></td><td class=warm>2/8 <small>· 4(a)</small></td><td class=warm>2/8 <small>· 5(b), 5(c)</small></td></tr><tr><th>Process Costing</th><td class=zero>–</td><td>1/8 <small>· 2(b)</small></td><td>1/8 <small>· 3(a)</small></td><td class=warm>2/8 <small>· 4(a), 4(b)</small></td><td>1/8 <small>· 5(a)</small></td></tr><tr><th>Unit &amp; Batch Costing</th><td class=warm>2/8 <small>· 1(a), 1(b)</small></td><td class=zero>–</td><td class=zero>–</td><td class=zero>–</td><td>1/8 <small>· 5(b)</small></td></tr><tr><th>Job Costing</th><td class=zero>–</td><td>1/8 <small>· 2(b)</small></td><td class=zero>–</td><td class=zero>–</td><td>1/8 <small>· 5(c)</small></td></tr></table><p class="note">Darker = came in 3 or more of 8 attempts. Small print = the parts it came in.</p></section>
+<nav class="bar" aria-label="Presentation controls">
+  <button id="prev" aria-label="Previous slide">◀</button>
+  <span class="count" id="count">1 / 1</span>
+  <button id="next" aria-label="Next slide">▶</button>
+  <span class="gap"></span>
+  <button id="smaller" aria-label="Smaller text">A−</button>
+  <button id="bigger" aria-label="Bigger text">A+</button>
+  <span class="gap"></span>
+  <button id="bg" aria-label="Change background"><span class="label">Background</span> ◐</button>
+  <button id="full" aria-label="Full screen"><span class="label">Full screen</span> ⛶</button>
+</nav>
+<script>
+const slides = [...document.querySelectorAll("section")];
+let i = 0, scale = 1;
+const root = document.documentElement;
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const load = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+function show(n) {
+  i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, j) => s.classList.toggle("on", j === i));
+  document.getElementById("count").textContent = `${i + 1} / ${slides.length}`;
+}
+function setScale(s) { scale = Math.max(0.6, Math.min(2.2, s)); root.style.setProperty("--scale", scale.toFixed(2)); save("scale", scale); }
+function setBg(b) { root.dataset.bg = b; save("bg", b); }
+document.getElementById("prev").onclick = () => show(i - 1);
+document.getElementById("next").onclick = () => show(i + 1);
+document.getElementById("bigger").onclick = () => setScale(scale + 0.1);
+document.getElementById("smaller").onclick = () => setScale(scale - 0.1);
+document.getElementById("bg").onclick = () => setBg(root.dataset.bg === "light" ? "dark" : "light");
+document.getElementById("full").onclick = () => {
+  const d = document;
+  (d.fullscreenElement ? d.exitFullscreen() : d.documentElement.requestFullscreen()).catch(() => {});
+};
+document.addEventListener("keydown", e => {
+  if (["ArrowRight", "PageDown", " "].includes(e.key)) { e.preventDefault(); show(i + 1); }
+  if (["ArrowLeft", "PageUp"].includes(e.key)) show(i - 1);
+  if (e.key === "+" || e.key === "=") setScale(scale + 0.1);
+  if (e.key === "-") setScale(scale - 0.1);
+});
+let x0 = null;
+document.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+document.addEventListener("touchend", e => {
+  if (x0 === null) return;
+  const dx = e.changedTouches[0].clientX - x0;
+  if (Math.abs(dx) > 80) show(i + (dx < 0 ? 1 : -1));
+  x0 = null;
+});
+setScale(parseFloat(load("scale")) || 1);
+setBg(load("bg") || "dark");
+show(0);
+</script>
+</body></html>
