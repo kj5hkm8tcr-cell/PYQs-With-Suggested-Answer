@@ -1,0 +1,586 @@
+{
+ "2026-09": {
+  "parts": {
+   "1a": "Leverages – DOL, DFL & EPS after Debenture Issue",
+   "1b": "Ratio Analysis – Preparation of Balance Sheet",
+   "1c": "Working Capital – Estimation (Cash Cost Basis)",
+   "2a": "Capital Structure – MM Approach with Tax",
+   "2b": "Cost of Capital – CAPM (Rf & Market Risk Premium)",
+   "3a": "Capital Budgeting – Replacement Decision (NPV)",
+   "3b": "Leverages – Sales for Zero EPS / Financial BEP",
+   "4a": "Theory – Debentures: When Advantageous",
+   "4b": "Theory – Miller-Orr Cash Management Model",
+   "4c": "Theory – Role of Finance Executive",
+   "4c-or": "Theory – Green Bonds Features",
+   "5a": "Strategic Choices – Case Study (text not available)",
+   "5b": "External Environment – Case Study (text not available)",
+   "5c": "Internal Environment – Case Study (text not available)",
+   "6a": "Theory – Mission: Need & Drucker's 'What Business?'",
+   "6b": "Theory – BCG Matrix: Investment Allocation",
+   "7a": "Theory – Value Chain Analysis",
+   "7b": "Theory – Strategic Leadership: Frame of Reference",
+   "8a": "Theory – Core Competency: Concept & Conditions",
+   "8b": "Theory – Digital Change Management / SPM & Silos"
+  },
+  "mcq_groups": [
+   {
+    "keys": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "label": "Case Scenario – Capital Budgeting: Cash Flows & NPV"
+   },
+   {
+    "keys": [
+     "m6"
+    ],
+    "label": "Ratio Analysis – Current Ratio & Working Capital"
+   },
+   {
+    "keys": [
+     "m7"
+    ],
+    "label": "Cost of Capital – Ke & No. of Equity Shares"
+   },
+   {
+    "keys": [
+     "m8"
+    ],
+    "label": "Ratio Analysis – Total Asset Turnover"
+   },
+   {
+    "keys": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13"
+    ],
+    "label": "Case Scenario – Local Store: Growth & Focus Strategy"
+   },
+   {
+    "keys": [
+     "m14"
+    ],
+    "label": "Strategic Control – Premise Control"
+   },
+   {
+    "keys": [
+     "m15"
+    ],
+    "label": "Strategic Intent – Vision Statement"
+   },
+   {
+    "keys": [
+     "m16"
+    ],
+    "label": "Ansoff Matrix – Market Development"
+   }
+  ]
+ },
+ "2026-05": {
+  "parts": {
+   "1a": "Leverages – Sales Level, DOL, DFL, DCL",
+   "1b": "Cost of Capital – Convertible Debentures (Kd)",
+   "1c": "Ratio Analysis – Dividend Coverage, Yield, P/E",
+   "2a": "Capital Budgeting – Unequal Lives (Equivalent Annual)",
+   "2b": "Working Capital – Cash Discount vs Overdraft",
+   "3a": "Dividend Decision – Walter's Model",
+   "3b": "Working Capital – Cash Cycle & Minimum Cash",
+   "4a": "Theory – Assumptions of MM Dividend Hypothesis",
+   "4b": "Theory – Post-shipment Export Finance",
+   "4c": "Theory – Profit vs Wealth Maximisation",
+   "4c-or": "Theory – Junk Bonds (High Yield Bonds)",
+   "5a": "Theory – Change Management (Lewin's Model)",
+   "5b": "Theory – Porter's Generic Strategy: Differentiation",
+   "5c": "Theory – Stability Strategy: Reasons",
+   "6a": "Theory – Characteristics of Business Products",
+   "6b": "Theory – Corporate Level Strategies: Features",
+   "7a": "Theory – Reasons for Globalisation",
+   "7b": "Theory – Channel Analysis: Types of Channels",
+   "8a": "Theory – Managing Strategic Uncertainty",
+   "8b": "Theory – SM Limitations / Proactive vs Reactive"
+  },
+  "mcq_groups": [
+   {
+    "keys": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "label": "Case Scenario – Capital Structure: EPS, MPS, Kd"
+   },
+   {
+    "keys": [
+     "m6"
+    ],
+    "label": "Working Capital – Receivables: Credit Policy"
+   },
+   {
+    "keys": [
+     "m7"
+    ],
+    "label": "Cost of Capital – CAPM Required Return"
+   },
+   {
+    "keys": [
+     "m8"
+    ],
+    "label": "Capital Budgeting – IRR (Interpolation)"
+   },
+   {
+    "keys": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13"
+    ],
+    "label": "Case Scenario – Auto Co.: Focus, 7S, Turnaround"
+   },
+   {
+    "keys": [
+     "m14"
+    ],
+    "label": "Generic Strategies – Best Cost Provider"
+   },
+   {
+    "keys": [
+     "m15"
+    ],
+    "label": "Customer Analysis – Psychological Factors"
+   },
+   {
+    "keys": [
+     "m16"
+    ],
+    "label": "Portfolio Analysis – GE Nine-Cell Matrix"
+   }
+  ]
+ },
+ "2026-01": {
+  "parts": {
+   "1a": "Ratio Analysis – Working Capital & Defense Interval",
+   "1b": "Working Capital – Factoring Evaluation",
+   "1c": "Dividend Decision – Gordon Model & MM Hypothesis",
+   "2a": "Leverages – EBIT, DCL & Sales for Zero EBT",
+   "2b": "Capital Budgeting – WACC & NPV",
+   "3a": "Financial Planning – Additional Funds Required",
+   "3b": "Theory – Financial Leverage: Double-edged Sword",
+   "4a": "Theory – Seed Capital Assistance",
+   "4b": "Theory – Virtual Banking: Advantages",
+   "4c": "Theory – Financial Distress & Consequences",
+   "4c-or": "Ratio Analysis – Effect of Transactions on CR",
+   "5a": "Theory – Strategic Group Mapping",
+   "5b": "Theory – Turnaround Strategy",
+   "5c": "Theory – Competitor Analysis: Steps",
+   "6a": "Theory – Corporate Culture",
+   "6b": "Theory – Cost Leadership: Conditions & Pitfalls",
+   "7a": "Theory – Strategic Performance Measures: Factors",
+   "7b": "Theory – Innovation: Benefits & Risks",
+   "8a": "Theory – Porter's Five Forces",
+   "8b": "Theory – Characteristics of Objectives / Strategy"
+  },
+  "mcq_groups": [
+   {
+    "keys": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "label": "Case Scenario – Cost of Capital: CAPM, Kd, WACC"
+   },
+   {
+    "keys": [
+     "m6"
+    ],
+    "label": "Dividend Decision – Reinvestment of Dividend"
+   },
+   {
+    "keys": [
+     "m7"
+    ],
+    "label": "Cash Management – Baumol Model"
+   },
+   {
+    "keys": [
+     "m8"
+    ],
+    "label": "Dividend Decision – Lintner's Model"
+   },
+   {
+    "keys": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13"
+    ],
+    "label": "Case Scenario – Dairy Co.: Intent, Diversification"
+   },
+   {
+    "keys": [
+     "m14"
+    ],
+    "label": "Strategic Management – Importance"
+   },
+   {
+    "keys": [
+     "m15"
+    ],
+    "label": "Strategic Management Process – Implementation"
+   },
+   {
+    "keys": [
+     "m16"
+    ],
+    "label": "Marketing Strategy – Synchro-marketing"
+   }
+  ]
+ },
+ "2025-09": {
+  "parts": {
+   "1a": "Cost of Capital – Ke (Gordon), Kp & WACC",
+   "1b": "Ratio Analysis – PAT, ROA, Asset Turnover, ROE",
+   "1c": "Capital Budgeting – Replacement Decision (NPV)",
+   "2a": "Leverages – EBIT, Fixed Cost, EPS & MPS",
+   "2b": "Dividend Decision – Gordon's Model",
+   "3a": "Capital Structure – EBIT-EPS Financing Options",
+   "3b": "Cost of Capital – Kd of Redeemable Debentures",
+   "4a": "Theory – Stock Splits: Advantages & Limitations",
+   "4b": "Theory – Callable, Puttable, Masala, Drop Lock Bonds",
+   "4c": "Theory – Functions of Financial Management",
+   "4c-or": "Theory – Limitations of Profit Maximisation",
+   "5a": "Theory – Best-Cost Provider Strategy",
+   "5b": "Theory – Divestment Strategy",
+   "5c": "Theory – Strategic Control: Elements",
+   "6a": "Theory – Vision & Mission: Significance",
+   "6b": "Theory – Experience Curve",
+   "7a": "Theory – SWOT Analysis: Need",
+   "7b": "Theory – Mergers: Types & Impact",
+   "8a": "Theory – Business Environment Interaction",
+   "8b": "Theory – Formulation vs Implementation / Hourglass"
+  },
+  "mcq_groups": [
+   {
+    "keys": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "label": "Case Scenario – Working Capital: Operating Cycle"
+   },
+   {
+    "keys": [
+     "m6"
+    ],
+    "label": "Capital Structure – MM Approach (Value of Equity)"
+   },
+   {
+    "keys": [
+     "m7"
+    ],
+    "label": "Capital Budgeting – Equivalent Annual Cost"
+   },
+   {
+    "keys": [
+     "m8"
+    ],
+    "label": "Ratio Analysis – Current & Quick Ratio (Stock)"
+   },
+   {
+    "keys": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13"
+    ],
+    "label": "Case Scenario – Solar Co.: Values, Value Chain, PESTLE"
+   },
+   {
+    "keys": [
+     "m14"
+    ],
+    "label": "Portfolio Analysis – ADL Matrix"
+   },
+   {
+    "keys": [
+     "m15"
+    ],
+    "label": "McKinsey 7S – Systems"
+   },
+   {
+    "keys": [
+     "m16"
+    ],
+    "label": "Portfolio Analysis – GE Matrix (Invest/Expand)"
+   }
+  ]
+ },
+ "2025-05": {
+  "parts": {
+   "1a": "Ratio Analysis – Preparation of Balance Sheet",
+   "1b": "Dividend Decision – Gordon's Model (P/E Target)",
+   "1c": "Leverages – Income Statement & % Change in EPS",
+   "2a": "Cost of Capital – Ke, Kp, Kd & WACC",
+   "2b": "Dividend Decision – Walter's Model (Max/Min Price)",
+   "3a": "Capital Budgeting – NPV, PI, Disc. Payback, MIRR",
+   "3b": "Capital Structure – MM Approach (Debt for Equity)",
+   "4a": "Theory – Agency Cost: Types & Minimisation",
+   "4b": "Theory – Bridge Financing",
+   "4c": "Theory – Pecking Order / Total Risk (DOL & DFL)"
+  },
+  "mcq_groups": [
+   {
+    "keys": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "label": "Case Scenario – Working Capital: Cash Cost Basis"
+   },
+   {
+    "keys": [
+     "m6"
+    ],
+    "label": "Leverages – Financial Leverage"
+   },
+   {
+    "keys": [
+     "m7"
+    ],
+    "label": "Capital Budgeting – Equivalent Annual NPV"
+   },
+   {
+    "keys": [
+     "m8"
+    ],
+    "label": "Cost of Capital – Ke with Flotation Cost"
+   },
+   {
+    "keys": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13"
+    ],
+    "label": "Case Scenario – Intent, Competitor Analysis, Mendelow"
+   },
+   {
+    "keys": [
+     "m14"
+    ],
+    "label": "Strategic Management – Limitations"
+   },
+   {
+    "keys": [
+     "m15"
+    ],
+    "label": "Strategic Control – Special Alert Control"
+   },
+   {
+    "keys": [
+     "m16"
+    ],
+    "label": "Organisation Structure – SBU"
+   }
+  ]
+ },
+ "2025-01": {
+  "parts": {
+   "1a": "Working Capital – Cash Budget",
+   "1b": "Leverages – EPS, DOL, DFL, DCL",
+   "1c": "Dividend Decision – Walter's Model",
+   "2a": "Cost of Capital – Convertible Debentures & WACC",
+   "2b": "Working Capital – Operating Cycle",
+   "3a": "Capital Budgeting – NPV of New Plant",
+   "3b": "Ratio Analysis – Preparation of Balance Sheet",
+   "4a": "Theory – ESG-linked Bonds",
+   "4b": "Theory – Wealth Maximisation: Objectives & Merits",
+   "4c": "Theory – Virtual Banking: Advantages",
+   "4c-or": "Theory – Exclusion of Financing Cost Principle",
+   "5a": "Theory – Matrix Organisation Structure",
+   "5b": "Theory – Proactive & Reactive Strategy",
+   "5c": "Theory – BCG Matrix: Star",
+   "6a": "Theory – Internationalisation: Planning Steps",
+   "6b": "Theory – Mendelow's Matrix",
+   "7a": "Theory – Levels of Management & Networks",
+   "7b": "Theory – Strategic Performance Measures",
+   "8a": "Theory – Five Forces: Rivalry Among Competitors",
+   "8b": "Theory – Ansoff Matrix / Strategic Drivers"
+  },
+  "mcq_groups": [
+   {
+    "keys": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "label": "Case Scenario – EBIT-EPS: Financial BEP & Indifference"
+   },
+   {
+    "keys": [
+     "m6",
+     "m7"
+    ],
+    "label": "Ratio Analysis – Inventory, Receivables, CA & CL"
+   },
+   {
+    "keys": [
+     "m8"
+    ],
+    "label": "Working Capital – Requirement with Contingency"
+   },
+   {
+    "keys": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13"
+    ],
+    "label": "Case Scenario – Airline: PLC, Alliance, Marketing"
+   },
+   {
+    "keys": [
+     "m14"
+    ],
+    "label": "Stability Strategy – Supporting Initiatives"
+   },
+   {
+    "keys": [
+     "m15"
+    ],
+    "label": "Organisation Structure – Hourglass"
+   },
+   {
+    "keys": [
+     "m16"
+    ],
+    "label": "Strategic Analysis – Internal Analysis"
+   }
+  ]
+ },
+ "2024-09": {
+  "parts": {
+   "1a": "Leverages – Contribution, Margin of Safety, Sales",
+   "1b": "Working Capital – Operating Cycle Method",
+   "1c": "Ratio Analysis – Preparation of Balance Sheet",
+   "2a": "Cost of Capital – Ke, Kd, Kp & WACC",
+   "2b": "Theory – Angel Financing",
+   "3a": "Working Capital – Receivables: Credit Policy",
+   "3b": "Capital Structure – EBIT-EPS Financing Alternatives",
+   "4a": "Theory – Debentures: Advantages & Disadvantages",
+   "4b": "Theory – Assumptions of Gordon's Model",
+   "4c": "Theory – Leveraged Lease",
+   "4d": "Theory – Remedies for Over-capitalisation",
+   "5a": "Theory – Network Structure",
+   "5b": "Theory – Turnaround Strategy",
+   "5c": "Theory – Focus Strategy",
+   "6a": "Theory – Objectives: Characteristics",
+   "6b": "Theory – Value Chain: Primary Activities",
+   "7a": "Theory – Core Competencies: Four Criteria",
+   "7b": "Theory – Stability Strategy",
+   "8a": "Theory – Five Forces: Barriers to Entry",
+   "8b": "Theory – SPM Types / Digital Change Pointers"
+  },
+  "mcq_groups": [
+   {
+    "keys": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "label": "Case Scenario – Capital Budgeting: NPV & Disc. Payback"
+   },
+   {
+    "keys": [
+     "m6"
+    ],
+    "label": "Leverages – % Change in Sales to Double EBIT"
+   },
+   {
+    "keys": [
+     "m7"
+    ],
+    "label": "Cost of Capital – Ke (Dividend Growth)"
+   },
+   {
+    "keys": [
+     "m8"
+    ],
+    "label": "Ratio Analysis – DuPont ROE"
+   },
+   {
+    "keys": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13"
+    ],
+    "label": "Case Scenario – Transport Co.: PLC, Experience Curve"
+   },
+   {
+    "keys": [
+     "m14"
+    ],
+    "label": "Organisation Structure – SBU"
+   },
+   {
+    "keys": [
+     "m15"
+    ],
+    "label": "Portfolio Analysis – Divest Strategy"
+   },
+   {
+    "keys": [
+     "m16"
+    ],
+    "label": "Change Management – Kurt Lewin's Model"
+   }
+  ]
+ },
+ "2024-05": {
+  "parts": {
+   "1a": "Ratio Analysis – Interest Coverage, GP, Current Assets",
+   "1b": "Leverages – Fall in Sales: EPS, DOL, DFL",
+   "1c": "Working Capital – Effective Cost of Factoring",
+   "2a": "Cost of Capital – Convertible Debentures & WACC",
+   "2b": "Capital Structure – Arbitrage (MM Approach)",
+   "3a": "Capital Budgeting – Replacement Decision (NPV)",
+   "3b": "Dividend Decision – Dividend Discount Model",
+   "4a": "Theory – True/False: Objectives & Financing",
+   "4b": "Theory – Forms of Bank Credit",
+   "4c": "Theory – Payback Reciprocal",
+   "4c-or": "Theory – Crowd Funding",
+   "5a": "Theory – McKinsey 7S Framework",
+   "5b": "Theory – Strategic Levels & Benefits of SM",
+   "5c": "Theory – Business Environment Interaction",
+   "6a": "Theory – Innovation: Worth the Expense?",
+   "6b": "Theory – Managing Strategic Uncertainty",
+   "7a": "Theory – Characteristics of Business Products",
+   "7b": "Theory – Mission Statement: Significance",
+   "8a": "Theory – Channel Analysis: Types of Channels",
+   "8b": "Theory – Vertical Integration / Strategic Group Map"
+  },
+  "mcq_groups": []
+ }
+}

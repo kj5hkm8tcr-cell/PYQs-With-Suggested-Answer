@@ -26,6 +26,22 @@
         "5b": 5,
         "5c": 5
       }
+    },
+    "2024-09": {
+      "map": {},
+      "marks": {
+        "4d": 0
+      },
+      "why": "4(d) is the OR alternative to 4(c); not counted"
+    },
+    "2025-05": {
+      "map": {},
+      "marks": {
+        "4a": 4,
+        "4b": 4,
+        "4c": 2
+      },
+      "why": "Q4 marks not printed; ICAI's Q4 is 4 + 4 + 2 in every other attempt"
     }
   },
   "foundation/paper-1-accounting": {

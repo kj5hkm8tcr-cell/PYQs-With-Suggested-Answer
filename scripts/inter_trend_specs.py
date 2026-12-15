@@ -181,7 +181,8 @@ def main():
                 "Financing Decisions – Leverages": "Leverages", "Management of Working Capital": "Working Capital"}
     spec = build("paper-6-fm-and-sm", fm, range(1, 5), lambda chs: any(c.startswith("A-") for c in chs),
                  "CA Inter FM - Last 8 Attempt Analysis", "CA Intermediate · Paper 6A Financial Management",
-                 [f"A-{i}" for i in range(1, 10)], fm_short)
+                 [f"A-{i}" for i in range(1, 10)], fm_short,
+                 or_keys={"2024-09": {"4d": "4c"}})
     (out / "fm.json").write_text(json.dumps(spec, indent=1, ensure_ascii=False))
     print("wrote", out / "cost.json", out / "fm.json")
 
