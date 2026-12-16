@@ -1,0 +1,1537 @@
+{
+ "chapter": "Chapter 11: Company Accounts (CA Foundation Paper 1 Accounting, SM May 2027 edition)",
+ "units": [
+  {
+   "unit": "Unit 1: Introduction",
+   "selected": [],
+   "dropped": [],
+   "untested_concepts": [
+    "Statement of Profit and Loss format (Part II Schedule III) and Divisions II/III of Schedule III - no practical question",
+    "Cash flow statement exemption for OPC/small/dormant companies - SM TYK MCQ only"
+   ],
+   "theory_only": [
+    "Meaning and salient features of a company; perpetual succession despite death/insolvency of members (RTP Sep 2026 Q1(viii), MTP Model 7 Q1(a)(vi), SM TYK T/F)",
+    "Types of companies (private, public, OPC, small, listed, government, foreign, holding/subsidiary) - SM TYK only",
+    "Books of account u/s 128 and financial statements u/s 2(40)/129; Schedule III Division I format (practised only inside Unit 2/4/5 answers that draft BS extracts/notes, e.g. PYQ 2026-01 Q5c, PYQ 2025-05 Q5c, PYQ 2026-09 Q6a)"
+   ],
+   "pool_size": 0
+  },
+  {
+   "unit": "Unit 2: Issue, Forfeiture and Re-issue of Shares",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2025-09 Q6a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/89266bos-aps3012-fnd-p1.pdf",
+     "pages": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+     ],
+     "marks": 15,
+     "covers": [
+      "Shares issued at premium (premium due with allotment/application)",
+      "Over-subscription - letters of regret / rejected applications refunded",
+      "Pro-rata allotment - excess application money adjusted towards allotment",
+      "Forfeiture of pro-rata allottee (application surplus adjusted)",
+      "Forfeiture - premium not received (Securities Premium debited)",
+      "Forfeiture at different stages (after allotment / first call / final call)",
+      "Re-issue at discount - surplus to Capital Reserve",
+      "Partial re-issue - balance left in Forfeited Shares A/c",
+      "Re-issue from lots with different forfeited amounts",
+      "Cash book / bank account for share issue",
+      "Calls-in-arrears account"
+     ],
+     "unique": [
+      "Shares issued at premium (premium due with allotment/application)",
+      "Over-subscription - letters of regret / rejected applications refunded",
+      "Pro-rata allotment - excess application money adjusted towards allotment",
+      "Forfeiture of pro-rata allottee (application surplus adjusted)",
+      "Forfeiture - premium not received (Securities Premium debited)",
+      "Forfeiture at different stages (after allotment / first call / final call)",
+      "Re-issue at discount - surplus to Capital Reserve",
+      "Partial re-issue - balance left in Forfeited Shares A/c",
+      "Re-issue from lots with different forfeited amounts",
+      "Cash book / bank account for share issue",
+      "Calls-in-arrears account"
+     ],
+     "why": "ABC Ltd: pro-rata, forfeiture after first call (T) and after final call (N), partial re-issue at Rs 8, cash book"
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2026-09 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/95040bos-accounting061126.pdf",
+     "pages": [
+      33,
+      36,
+      37,
+      38
+     ],
+     "marks": 10,
+     "covers": [
+      "Shares issued at premium (premium due with allotment/application)",
+      "Over-subscription - letters of regret / rejected applications refunded",
+      "Calls-in-advance",
+      "Calls-in-arrears account",
+      "Interest on calls-in-arrears (Table F, 10% p.a.)",
+      "Interest on calls-in-advance (Table F, 12% p.a.)",
+      "Cash book / bank account for share issue",
+      "Forfeiture - premium already received (Securities Premium not reversed)"
+     ],
+     "unique": [
+      "Calls-in-advance",
+      "Interest on calls-in-arrears (Table F, 10% p.a.)",
+      "Interest on calls-in-advance (Table F, 12% p.a.)",
+      "Forfeiture - premium already received (Securities Premium not reversed)"
+     ],
+     "why": "Sapna Ltd: premium issue, regret letters, calls-in-advance & arrears with interest, forfeiture after final call, cash book"
+    },
+    {
+     "order": 3,
+     "id": "PYQ 2025-05 Q6a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/86849bos-acc-sugg-ans-may2025-p1.pdf",
+     "pages": [
+      29,
+      30,
+      31,
+      32
+     ],
+     "marks": 15,
+     "covers": [
+      "Shares issued at premium (premium due with allotment/application)",
+      "Application & allotment money payable together",
+      "Over-subscription - letters of regret / rejected applications refunded",
+      "Excess application money adjusted towards calls",
+      "Forfeiture of pro-rata allottee (application surplus adjusted)",
+      "Forfeiture - premium already received (Securities Premium not reversed)",
+      "Re-issue at discount - surplus to Capital Reserve",
+      "Calls-in-arrears account"
+     ],
+     "unique": [
+      "Application & allotment money payable together",
+      "Excess application money adjusted towards calls"
+     ],
+     "why": "R Ltd: application+allotment together, pro-rata surplus adjusted to call, forfeiture, re-issue at Rs 8"
+    },
+    {
+     "order": 4,
+     "id": "PYQ 2023-06 Q6a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/76141bos61530-p1.pdf",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "marks": 15,
+     "covers": [
+      "Shares issued at premium (premium due with allotment/application)",
+      "Over-subscription - letters of regret / rejected applications refunded",
+      "Pro-rata allotment - excess application money adjusted towards allotment",
+      "Pro-rata by categories - surplus beyond allotment refunded (working table)",
+      "Calls-in-arrears account",
+      "Forfeiture of pro-rata allottee (application surplus adjusted)",
+      "Forfeiture - premium already received (Securities Premium not reversed)",
+      "Re-issue above face value - Securities Premium"
+     ],
+     "unique": [
+      "Pro-rata by categories - surplus beyond allotment refunded (working table)",
+      "Re-issue above face value - Securities Premium"
+     ],
+     "why": "BP Ltd: category pro-rata, forfeiture, re-issue at Rs 13 (above par)"
+    },
+    {
+     "order": 5,
+     "id": "PYQ 2026-01 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/91195bos-aps4356-sa-fnd-p1.pdf",
+     "pages": [
+      27,
+      30,
+      31,
+      32,
+      33
+     ],
+     "marks": 10,
+     "covers": [
+      "Shares issued at premium (premium due with allotment/application)",
+      "Forfeiture - premium not received (Securities Premium debited)",
+      "Forfeiture - premium already received (Securities Premium not reversed)",
+      "Re-issue at discount - surplus to Capital Reserve",
+      "Partial re-issue - balance left in Forfeited Shares A/c",
+      "Re-issue from lots with different forfeited amounts",
+      "Balance Sheet/Notes - forfeited shares under Share Capital"
+     ],
+     "unique": [
+      "Balance Sheet/Notes - forfeited shares under Share Capital"
+     ],
+     "why": "Ajanta Ltd: forfeiture of two holders (premium unpaid/paid), partial re-issue at discount, BS & notes"
+    },
+    {
+     "order": 6,
+     "id": "PYQ 2024-06 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/81784bos65969-p1.pdf",
+     "pages": [
+      31,
+      32,
+      35,
+      36,
+      37
+     ],
+     "marks": 10,
+     "covers": [
+      "Forfeiture - shares issued at par",
+      "Calls-in-arrears account",
+      "Re-issue above face value - Securities Premium"
+     ],
+     "unique": [
+      "Forfeiture - shares issued at par"
+     ],
+     "why": "Happy Ltd: final call, forfeiture & re-issue at Rs 11, bonus 1:2 using capital reserve, authorised capital working (main topic Unit 4; kept here for its Unit 2 adjustments)"
+    },
+    {
+     "order": 7,
+     "id": "RTP May 2026 Q14(a)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2026-05-p1.pdf",
+     "pages": [
+      12,
+      13,
+      35,
+      36,
+      37,
+      38
+     ],
+     "marks": null,
+     "covers": [
+      "Forfeiture - shares issued at par",
+      "Forfeiture of partly called-up shares",
+      "Forfeiture of shares originally issued at discount",
+      "Re-issue at discount - surplus to Capital Reserve",
+      "Partial re-issue - balance left in Forfeited Shares A/c",
+      "Re-issue as partly paid-up shares"
+     ],
+     "unique": [
+      "Forfeiture of partly called-up shares",
+      "Forfeiture of shares originally issued at discount",
+      "Re-issue as partly paid-up shares"
+     ],
+     "why": "Forfeiture & re-issue: fully called, partly called (Rs 7), issued at discount, re-issued partly paid"
+    },
+    {
+     "order": 8,
+     "id": "MTP Model Test Paper 6 Q6(a)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      51,
+      52,
+      577,
+      578
+     ],
+     "marks": 10,
+     "covers": [
+      "Forfeiture - shares issued at par",
+      "Re-issue at discount - surplus to Capital Reserve",
+      "Forfeiture & re-issue of preference shares",
+      "Re-issue as partly paid-up shares",
+      "Partial re-issue - balance left in Forfeited Shares A/c"
+     ],
+     "unique": [
+      "Forfeiture & re-issue of preference shares"
+     ],
+     "why": "Gama Ltd + preference shares forfeited and re-issued partly paid"
+    },
+    {
+     "order": 9,
+     "id": "SM Unit 2 Illustration 1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u2.pdf",
+     "pages": [
+      5,
+      6
+     ],
+     "marks": null,
+     "covers": [
+      "Balance Sheet/Notes - subscribed not fully paid, calls-in-arrears deducted"
+     ],
+     "unique": [
+      "Balance Sheet/Notes - subscribed not fully paid, calls-in-arrears deducted"
+     ],
+     "why": "BS/notes with calls-in-arrears deducted from called-up capital"
+    },
+    {
+     "order": 10,
+     "id": "SM Unit 2 Illustration 3",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u2.pdf",
+     "pages": [
+      13,
+      14,
+      15
+     ],
+     "marks": null,
+     "covers": [
+      "Under-subscription"
+     ],
+     "unique": [
+      "Under-subscription"
+     ],
+     "why": "Under-subscription (43,000 offered, 40,000 applied)"
+    },
+    {
+     "order": 11,
+     "id": "SM Unit 2 Illustration 18",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u2.pdf",
+     "pages": [
+      44,
+      45,
+      46
+     ],
+     "marks": null,
+     "covers": [
+      "Shares issued for consideration other than cash (vendor)"
+     ],
+     "unique": [
+      "Shares issued for consideration other than cash (vendor)"
+     ],
+     "why": "Shares issued to vendor for land & buildings + public issue, BS"
+    }
+   ],
+   "dropped": [
+    {
+     "id": "PYQ 2026-05 Q6a",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c",
+      "PYQ 2023-06 Q6a"
+     ]
+    },
+    {
+     "id": "PYQ 2025-01 Q6a",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    },
+    {
+     "id": "PYQ 2024-09 Q6a",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    },
+    {
+     "id": "PYQ 2023-12 Q6a",
+     "covered_by": [
+      "PYQ 2025-09 Q6a"
+     ]
+    },
+    {
+     "id": "PYQ 2022-11 Q6a",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c",
+      "PYQ 2026-01 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Jan 2027 Q15",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Sep 2026 Q15",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c",
+      "PYQ 2025-05 Q6a"
+     ]
+    },
+    {
+     "id": "RTP Jan 2026 Q14",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2023-06 Q6a"
+     ]
+    },
+    {
+     "id": "RTP Jan 2026 Q15",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2024-06 Q5c",
+      "RTP May 2026 Q14(a)"
+     ]
+    },
+    {
+     "id": "RTP Sep 2025 Q14",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2023-06 Q6a"
+     ]
+    },
+    {
+     "id": "RTP May 2025 Q15",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c",
+      "PYQ 2025-05 Q6a"
+     ]
+    },
+    {
+     "id": "RTP Jan 2025 Q15",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Sep 2024 Q14",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Jun 2024 Q14",
+     "covered_by": [
+      "PYQ 2025-09 Q6a"
+     ]
+    },
+    {
+     "id": "RTP Dec 2023 Q17",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Jun 2023 Q17",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2023-06 Q6a"
+     ]
+    },
+    {
+     "id": "RTP Jun 2023 Q18",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2024-06 Q5c",
+      "RTP May 2026 Q14(a)"
+     ]
+    },
+    {
+     "id": "RTP Nov 2022 Q17",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Jun 2023 Series I Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 1 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2023-06 Q6a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 2 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 3 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 4 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 5 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c",
+      "PYQ 2025-05 Q6a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 7 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 8 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c",
+      "PYQ 2023-06 Q6a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 10 Q6(a)",
+     "covered_by": [
+      "PYQ 2025-09 Q6a",
+      "PYQ 2026-09 Q5c"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Forfeiture of fully paid-up shares for realisation of shareholder debts (para 2.11.3)",
+    "Shares issued to promoters/lawyers for services (para 2.13; Illustration 18 covers only purchase of assets)",
+    "Reserve share capital - definition only"
+   ],
+   "theory_only": [
+    "Sec 52 utilisation of securities premium (PYQ 2026-01 Q1a.vi, MTP Model 3 Q1(a)(ii))",
+    "Sec 53 prohibition of issue at discount / sweat equity (PYQ 2025-09 Q1a.vi, RTP May 2025 Q1(k))",
+    "Minimum application money (Sec 39 / SEBI 25%) (PYQ 2026-05 Q1a.iv)",
+    "Types of shares - equity/preference, a holder can hold both (RTP May 2025 Q1(j), MTP Model 4 Q1(a)(vi))",
+    "Forfeiture entry wording and re-issue is a sale not allotment (RTP Dec 2023 Q1(x), MTP Model 5 Q1(a)4, MTP Model 7 Q1(a)(iv))"
+   ],
+   "pool_size": 38
+  },
+  {
+   "unit": "Unit 3: Issue of Debentures",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2024-09 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/83377bos67402-cp1.pdf",
+     "pages": [
+      22,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "marks": 10,
+     "covers": [
+      "Debentures issued at discount",
+      "Redeemable at premium - premium on redemption liability / loss on issue",
+      "Entire loss on issue written off in year of issue"
+     ],
+     "unique": [
+      "Debentures issued at discount",
+      "Redeemable at premium - premium on redemption liability / loss on issue",
+      "Entire loss on issue written off in year of issue"
+     ],
+     "why": "XYZ Ltd: issue at discount, redeemable at premium in 3 annual instalments, DRR/DRRI yearly (main topic Unit 6; kept here for its Unit 3 adjustments)"
+    },
+    {
+     "order": 2,
+     "id": "RTP Sep 2025 Q15",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-09-p1.pdf",
+     "pages": [
+      13,
+      33,
+      34,
+      35
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued at discount",
+      "Over-subscription of debentures - refund",
+      "Discount/loss written off equally (lump-sum redemption)",
+      "Debenture interest with TDS",
+      "Ledger - Discount on issue, Interest and Debentureholders accounts"
+     ],
+     "unique": [
+      "Over-subscription of debentures - refund",
+      "Discount/loss written off equally (lump-sum redemption)",
+      "Debenture interest with TDS",
+      "Ledger - Discount on issue, Interest and Debentureholders accounts"
+     ],
+     "why": "Weavers Ltd: discount issue, oversubscription refund, discount/interest/debentureholders accounts with TDS"
+    },
+    {
+     "order": 3,
+     "id": "RTP Sep 2026 Q17",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2026-09-p1.pdf",
+     "pages": [
+      15,
+      41,
+      42
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued for consideration other than cash / business purchase",
+      "Debentures issued at premium",
+      "Debentures issued at discount",
+      "Redeemable at premium - premium on redemption liability / loss on issue",
+      "Debentures payable in instalments (application & allotment)",
+      "Entire loss on issue written off in year of issue"
+     ],
+     "unique": [
+      "Debentures issued for consideration other than cash / business purchase",
+      "Debentures issued at premium",
+      "Debentures payable in instalments (application & allotment)"
+     ],
+     "why": "Vertex: business purchase paid by debentures at premium + issue at discount redeemable at premium, loss written off"
+    },
+    {
+     "order": 4,
+     "id": "MTP Model Test Paper 4 Q6(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      36,
+      550,
+      551
+     ],
+     "marks": 5,
+     "covers": [
+      "Debentures issued at discount",
+      "Redeemable at premium - premium on redemption liability / loss on issue",
+      "Debenture interest with TDS",
+      "Half-yearly debenture interest",
+      "Discount/loss written off equally (lump-sum redemption)"
+     ],
+     "unique": [
+      "Half-yearly debenture interest"
+     ],
+     "why": "Universe Ltd: discount, premium on redemption, half-yearly interest with TDS"
+    },
+    {
+     "order": 5,
+     "id": "RTP May 2025 Q16",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-05-p1.pdf",
+     "pages": [
+      13,
+      37,
+      38,
+      39
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued at discount",
+      "Debentures payable in instalments (application & allotment)",
+      "Redeemable at premium - premium on redemption liability / loss on issue",
+      "Redeemable at discount"
+     ],
+     "unique": [
+      "Redeemable at discount"
+     ],
+     "why": "Strawberry Farms: issue at discount, redeemable (i) at premium (ii) at discount"
+    },
+    {
+     "order": 6,
+     "id": "RTP Jun 2023 Q19",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2023-06-oldscheme-p1.pdf",
+     "pages": [
+      10,
+      11,
+      30,
+      31
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued at discount",
+      "Debentures issued as collateral security (note method)",
+      "Debentures issued for consideration other than cash / business purchase"
+     ],
+     "unique": [
+      "Debentures issued as collateral security (note method)"
+     ],
+     "why": "Somya Ltd: cash at discount, vendor, collateral"
+    },
+    {
+     "order": 7,
+     "id": "RTP Sep 2024 Q15",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2024-09-p1.pdf",
+     "pages": [
+      11,
+      29,
+      30
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued at par",
+      "Over-subscription of debentures - refund"
+     ],
+     "unique": [
+      "Debentures issued at par"
+     ],
+     "why": "Well Done Ltd: issue at par, oversubscription refund"
+    },
+    {
+     "order": 8,
+     "id": "SM Unit 3 TYK Practical Q1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u3.pdf",
+     "pages": [
+      36,
+      38
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued at premium",
+      "Redeemable at premium - premium on redemption liability / loss on issue",
+      "Issued at premium and redeemable at premium"
+     ],
+     "unique": [
+      "Issued at premium and redeemable at premium"
+     ],
+     "why": "Country Crafts: issued at 5% premium, redeemable at premium"
+    },
+    {
+     "order": 9,
+     "id": "SM Unit 3 Illustration 9",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u3.pdf",
+     "pages": [
+      25,
+      26
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued as collateral security (note method)",
+      "Collateral security - Debenture Suspense A/c method"
+     ],
+     "unique": [
+      "Collateral security - Debenture Suspense A/c method"
+     ],
+     "why": "Collateral debentures - Debenture Suspense method (uses Illustration 8 data, p.25)"
+    },
+    {
+     "order": 10,
+     "id": "SM Unit 3 Illustration 12",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u3.pdf",
+     "pages": [
+      30
+     ],
+     "marks": null,
+     "covers": [
+      "Debentures issued at discount",
+      "Discount written off in ratio of outstanding debentures (annual drawings)"
+     ],
+     "unique": [
+      "Discount written off in ratio of outstanding debentures (annual drawings)"
+     ],
+     "why": "HDC Ltd: discount written off in ratio of outstanding debentures (annual drawings)"
+    }
+   ],
+   "dropped": [
+    {
+     "id": "RTP May 2026 Q17",
+     "covered_by": [
+      "PYQ 2024-09 Q5c",
+      "RTP Sep 2025 Q15"
+     ]
+    },
+    {
+     "id": "RTP Jan 2025 Q17",
+     "covered_by": [
+      "PYQ 2024-09 Q5c",
+      "RTP Sep 2026 Q17"
+     ]
+    },
+    {
+     "id": "RTP Jun 2024 Q15",
+     "covered_by": [
+      "PYQ 2024-09 Q5c",
+      "RTP Sep 2026 Q17"
+     ]
+    },
+    {
+     "id": "RTP Dec 2023 Q18",
+     "covered_by": [
+      "PYQ 2024-09 Q5c",
+      "RTP Sep 2025 Q15",
+      "MTP Model Test Paper 4 Q6(b)"
+     ]
+    },
+    {
+     "id": "RTP Nov 2022 Q18",
+     "covered_by": [
+      "PYQ 2024-09 Q5c",
+      "RTP Sep 2025 Q15"
+     ]
+    },
+    {
+     "id": "MTP Jun 2023 Series I Q6(b)",
+     "covered_by": [
+      "PYQ 2024-09 Q5c",
+      "RTP Sep 2025 Q15"
+     ]
+    }
+   ],
+   "untested_concepts": [],
+   "theory_only": [
+    "Fixed vs floating charge (PYQ 2022-11 Q1a.vi, PYQ 2023-06 Q1b.iv)",
+    "Perpetual (irredeemable) debentures (PYQ 2023-06 Q1a.v)",
+    "Debentureholders - no voting rights; interest payable even in loss and before any dividend (MTP Model 3 Q1(a)(vi), MTP Model 6 Q1(a)(vi), RTP Nov 2022 Q1(k), RTP Jan 2025 Q1(x), RTP Sep 2026 Q1(ix), MTP Jun 2023 Q1(a))",
+    "Debenture Suspense A/c shown as deduction, not a liability (RTP Sep 2025 Q1(h), MTP Model 8 Q1(a)(vi))",
+    "Types/features of debentures and debentures vs shares - SM theory"
+   ],
+   "pool_size": 16
+  },
+  {
+   "unit": "Unit 4: Bonus Issue and Right Issue",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2025-05 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/86849bos-acc-sugg-ans-may2025-p1.pdf",
+     "pages": [
+      23,
+      27,
+      28,
+      29
+     ],
+     "marks": 10,
+     "covers": [
+      "Bonus - sources: CRR, securities premium (cash), free reserves",
+      "Bonus - minimum use of free reserves / P&L",
+      "Final call on partly paid shares before bonus",
+      "Revaluation reserve not available for bonus",
+      "Notes/BS extract after bonus (and rights)",
+      "Rights issue - journal entries",
+      "Rights entitlement on post-bonus holding"
+     ],
+     "unique": [
+      "Bonus - sources: CRR, securities premium (cash), free reserves",
+      "Bonus - minimum use of free reserves / P&L",
+      "Final call on partly paid shares before bonus",
+      "Revaluation reserve not available for bonus",
+      "Notes/BS extract after bonus (and rights)",
+      "Rights issue - journal entries",
+      "Rights entitlement on post-bonus holding"
+     ],
+     "why": "PQR Co: final call, bonus 3:5 with minimum P&L (revaluation reserve excluded), rights at premium, notes"
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2024-06 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/81784bos65969-p1.pdf",
+     "pages": [
+      31,
+      32,
+      35,
+      36,
+      37
+     ],
+     "marks": 10,
+     "covers": [
+      "Bonus - sources: CRR, securities premium (cash), free reserves",
+      "Bonus - minimum use of free reserves / P&L",
+      "Final call on partly paid shares before bonus",
+      "Capital reserve realised in cash used for bonus",
+      "Increase in authorised capital for bonus"
+     ],
+     "unique": [
+      "Capital reserve realised in cash used for bonus",
+      "Increase in authorised capital for bonus"
+     ],
+     "why": "Happy Ltd: final call, forfeiture & re-issue at Rs 11, bonus 1:2 using capital reserve, authorised capital working"
+    },
+    {
+     "order": 3,
+     "id": "PYQ 2026-05 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/93069bos-aps5734-fnd-may2026-p1.pdf",
+     "pages": [
+      29,
+      30,
+      34,
+      35
+     ],
+     "marks": 10,
+     "covers": [
+      "Rights issue - journal entries",
+      "Rights on pre-bonus holding; bonus on post-rights holding (premium from rights used)",
+      "Bonus - sources: CRR, securities premium (cash), free reserves"
+     ],
+     "unique": [
+      "Rights on pre-bonus holding; bonus on post-rights holding (premium from rights used)"
+     ],
+     "why": "Star Ltd: rights 2:5 on pre-bonus holding, bonus 1:6, debentures repaid at 10% premium (main topic Unit 6; kept here for its Unit 4 adjustments)"
+    },
+    {
+     "order": 4,
+     "id": "SM Unit 4 Illustration 2",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u4.pdf",
+     "pages": [
+      7,
+      8
+     ],
+     "marks": null,
+     "covers": [
+      "Bonus applied to make partly paid shares fully paid"
+     ],
+     "unique": [
+      "Bonus applied to make partly paid shares fully paid"
+     ],
+     "why": "Bonus out of General Reserve to make Rs 7.50 paid shares fully paid"
+    },
+    {
+     "order": 5,
+     "id": "SM Unit 4 Illustration 5",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u4.pdf",
+     "pages": [
+      18,
+      19
+     ],
+     "marks": null,
+     "covers": [
+      "Value of right and ex-right price"
+     ],
+     "unique": [
+      "Value of right and ex-right price"
+     ],
+     "why": "Value of right and ex-right price"
+    }
+   ],
+   "dropped": [
+    {
+     "id": "RTP Jan 2027 Q17",
+     "covered_by": [
+      "PYQ 2025-05 Q5c"
+     ]
+    },
+    {
+     "id": "RTP May 2026 Q14(b)",
+     "covered_by": [
+      "PYQ 2025-05 Q5c",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Sep 2025 Q17",
+     "covered_by": [
+      "PYQ 2025-05 Q5c",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Sep 2024 Q17",
+     "covered_by": [
+      "PYQ 2025-05 Q5c",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Jun 2024 Q16",
+     "covered_by": [
+      "PYQ 2025-05 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 2 Q5(c)",
+     "covered_by": [
+      "PYQ 2025-05 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 4 Q5(c)",
+     "covered_by": [
+      "PYQ 2025-05 Q5c",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 6 Q5(b)",
+     "covered_by": [
+      "PYQ 2025-05 Q5c",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 7 Q5(c)",
+     "covered_by": [
+      "PYQ 2025-05 Q5c",
+      "PYQ 2024-06 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 9 Q5(c)",
+     "covered_by": [
+      "PYQ 2025-05 Q5c",
+      "PYQ 2024-06 Q5c"
+     ]
+    }
+   ],
+   "untested_concepts": [],
+   "theory_only": [
+    "Revaluation reserve cannot be used for bonus (PYQ 2026-09 Q1a.vi; also applied practically in PYQ 2025-05 Q5c)",
+    "Advantages and disadvantages of rights issue (RTP Jan 2027 Q18(v), RTP May 2025 Q18(v))",
+    "Sec 63 conditions for bonus issue; renunciation of rights - SM theory only"
+   ],
+   "pool_size": 15
+  },
+  {
+   "unit": "Unit 5: Redemption of Preference Shares",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2026-09 Q6a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/95040bos-accounting061126.pdf",
+     "pages": [
+      38,
+      39,
+      40,
+      41
+     ],
+     "marks": 15,
+     "covers": [
+      "Partly called-up preference shares - final call before redemption",
+      "Rights issue partly called-up to finance redemption",
+      "Sale of investments to fund redemption (profit/loss on sale)",
+      "Redemption out of profits - transfer to CRR",
+      "Premium on redemption provided out of profits (not securities premium)",
+      "Notes to accounts after redemption"
+     ],
+     "unique": [
+      "Partly called-up preference shares - final call before redemption",
+      "Rights issue partly called-up to finance redemption",
+      "Sale of investments to fund redemption (profit/loss on sale)",
+      "Redemption out of profits - transfer to CRR",
+      "Premium on redemption provided out of profits (not securities premium)",
+      "Notes to accounts after redemption"
+     ],
+     "why": "Prashant Ltd: Rs 80 paid pref shares, rights issue partly called, investments sold, notes after redemption"
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2025-09 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/89266bos-aps3012-fnd-p1.pdf",
+     "pages": [
+      24,
+      25,
+      28,
+      29
+     ],
+     "marks": 10,
+     "covers": [
+      "Fresh issue at premium - premium excluded from proceeds",
+      "Sale of investments to fund redemption (profit/loss on sale)",
+      "Untraceable preference shareholders - amount remains payable",
+      "Redemption out of profits - transfer to CRR",
+      "Premium on redemption provided out of profits (not securities premium)"
+     ],
+     "unique": [
+      "Fresh issue at premium - premium excluded from proceeds",
+      "Untraceable preference shareholders - amount remains payable"
+     ],
+     "why": "Alpha Ltd: fresh issue at premium, investments sold, 500 shares unpaid"
+    },
+    {
+     "order": 3,
+     "id": "PYQ 2026-01 Q6a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/91195bos-aps4356-sa-fnd-p1.pdf",
+     "pages": [
+      33,
+      34,
+      35,
+      36
+     ],
+     "marks": 15,
+     "covers": [
+      "Partly called-up preference shares - final call before redemption",
+      "Forfeiture of preference shares in default before redemption",
+      "Rights issue partly called-up to finance redemption",
+      "Redemption out of profits - transfer to CRR",
+      "Premium on redemption provided out of profits (not securities premium)"
+     ],
+     "unique": [
+      "Forfeiture of preference shares in default before redemption"
+     ],
+     "why": "Dynamic Ltd: final call on pref shares, defaulters forfeited, rights issue to finance"
+    },
+    {
+     "order": 4,
+     "id": "MTP Model Test Paper 8 Q5(c)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      67,
+      604,
+      605,
+      606
+     ],
+     "marks": 10,
+     "covers": [
+      "Fresh issue at premium - premium excluded from proceeds",
+      "Untraceable preference shareholders - amount remains payable",
+      "Partly paid preference shares not redeemed",
+      "Bonus issue out of CRR after redemption (new shares excluded)",
+      "Capital reserve / securities premium not usable for CRR",
+      "Redemption out of profits - transfer to CRR",
+      "Premium on redemption provided out of profits (not securities premium)"
+     ],
+     "unique": [
+      "Partly paid preference shares not redeemed",
+      "Bonus issue out of CRR after redemption (new shares excluded)",
+      "Capital reserve / securities premium not usable for CRR"
+     ],
+     "why": "Rishab Ltd: partly paid pref left, untraceable holders, bonus out of CRR"
+    },
+    {
+     "order": 5,
+     "id": "MTP Model Test Paper 6 Q6(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      52,
+      578,
+      579
+     ],
+     "marks": 5,
+     "covers": [
+      "Fully called but partly paid preference shares (calls-in-arrears)",
+      "Forfeiture of preference shares in default before redemption",
+      "Minimum fresh issue to comply with Sec 55",
+      "Fresh issue of shares at par for redemption",
+      "Redemption out of profits - transfer to CRR"
+     ],
+     "unique": [
+      "Fully called but partly paid preference shares (calls-in-arrears)",
+      "Minimum fresh issue to comply with Sec 55",
+      "Fresh issue of shares at par for redemption"
+     ],
+     "why": "Shell Chemicals: calls-in-arrears on pref shares forfeited, shortfall by minimum fresh issue at par"
+    },
+    {
+     "order": 6,
+     "id": "RTP Jun 2024 Q17",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2024-06-p1.pdf",
+     "pages": [
+      14,
+      38,
+      39,
+      40
+     ],
+     "marks": null,
+     "covers": [
+      "Fresh issue of shares at par for redemption",
+      "Debenture issue proceeds not counted for redemption",
+      "Redemption out of profits - transfer to CRR",
+      "Premium on redemption provided out of profits (not securities premium)"
+     ],
+     "unique": [
+      "Debenture issue proceeds not counted for redemption"
+     ],
+     "why": "Sushil Ltd: equity at par + debentures (debenture proceeds ignored for CRR)"
+    },
+    {
+     "order": 7,
+     "id": "SM Unit 5 Illustration 5",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u5.pdf",
+     "pages": [
+      13,
+      14,
+      15
+     ],
+     "marks": null,
+     "covers": [
+      "Minimum fresh issue to provide funds (bank balance to be retained)",
+      "Sale of investments to fund redemption (profit/loss on sale)",
+      "Minimum fresh issue to comply with Sec 55"
+     ],
+     "unique": [
+      "Minimum fresh issue to provide funds (bank balance to be retained)"
+     ],
+     "why": "X Ltd: minimum equity issue to raise funds while retaining Rs 12,000 bank balance"
+    },
+    {
+     "order": 8,
+     "id": "SM Unit 5 Illustration 8",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u5.pdf",
+     "pages": [
+      20,
+      21
+     ],
+     "marks": null,
+     "covers": [
+      "Reserve restrictions - part of reserve not free / minimum GR to retain",
+      "Fresh issue of shares at par for redemption",
+      "Redemption out of profits - transfer to CRR"
+     ],
+     "unique": [
+      "Reserve restrictions - part of reserve not free / minimum GR to retain"
+     ],
+     "why": "Investment allowance reserve partly not free; Rs 20,000 to be retained in General Reserve"
+    }
+   ],
+   "dropped": [
+    {
+     "id": "PYQ 2024-06 Q6a",
+     "covered_by": [
+      "PYQ 2026-09 Q6a"
+     ]
+    },
+    {
+     "id": "RTP Sep 2026 Q16",
+     "covered_by": [
+      "PYQ 2026-09 Q6a",
+      "MTP Model Test Paper 8 Q5(c)"
+     ]
+    },
+    {
+     "id": "RTP May 2026 Q15",
+     "covered_by": [
+      "PYQ 2026-09 Q6a"
+     ]
+    },
+    {
+     "id": "RTP Jan 2026 Q17",
+     "covered_by": [
+      "PYQ 2026-09 Q6a"
+     ]
+    },
+    {
+     "id": "RTP May 2025 Q17",
+     "covered_by": [
+      "PYQ 2026-09 Q6a",
+      "PYQ 2025-09 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Jan 2025 Q16",
+     "covered_by": [
+      "PYQ 2026-09 Q6a",
+      "MTP Model Test Paper 8 Q5(c)"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 9 Q6(a)",
+     "covered_by": [
+      "PYQ 2026-09 Q6a"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Fresh issue at premium where profits are also needed for premium on redemption - equation method (para 5.4.4) - no question",
+    "Premium on redemption of pre-2013 preference shares out of securities premium (proviso to Sec 55) - no question"
+   ],
+   "theory_only": [
+    "Forfeited shares balance not usable for CRR; CRR usable only for fully paid bonus - SM TYK T/F",
+    "Sec 55 conditions / purpose of redeemable preference shares - SM theory"
+   ],
+   "pool_size": 15
+  },
+  {
+   "unit": "Unit 6: Redemption of Debentures",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2025-01 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/84881bos68361-p1.pdf",
+     "pages": [
+      26,
+      27,
+      32,
+      33,
+      34
+     ],
+     "marks": 5,
+     "covers": [
+      "Partly convertible debentures - conversion + redemption entries",
+      "Conversion option - number of shares and cash payable",
+      "DRR only on non-convertible portion",
+      "DRR creation - 10% of outstanding debentures (unlisted company)",
+      "DRR investment - 15% of debentures maturing",
+      "Redemption at premium (lump sum)",
+      "Premium on redemption of debentures charged to P&L",
+      "DRR transferred to General Reserve after redemption",
+      "Encashment of DRR investment"
+     ],
+     "unique": [
+      "Partly convertible debentures - conversion + redemption entries",
+      "Conversion option - number of shares and cash payable",
+      "DRR only on non-convertible portion",
+      "DRR creation - 10% of outstanding debentures (unlisted company)",
+      "DRR investment - 15% of debentures maturing",
+      "Redemption at premium (lump sum)",
+      "Premium on redemption of debentures charged to P&L",
+      "DRR transferred to General Reserve after redemption",
+      "Encashment of DRR investment"
+     ],
+     "why": "Partly convertible debentures: 30% converted at Rs 20, rest redeemed at 5% premium, DRR on non-convertible part"
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2024-09 Q5c",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/83377bos67402-cp1.pdf",
+     "pages": [
+      22,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "marks": 10,
+     "covers": [
+      "Redemption in annual instalments (DRR/DRRI each year)",
+      "DRR creation - 10% of outstanding debentures (unlisted company)",
+      "DRR investment - 15% of debentures maturing",
+      "DRR transferred to General Reserve after redemption",
+      "Encashment of DRR investment",
+      "Redemption at premium (lump sum)"
+     ],
+     "unique": [
+      "Redemption in annual instalments (DRR/DRRI each year)"
+     ],
+     "why": "XYZ Ltd: issue at discount, redeemable at premium in 3 annual instalments, DRR/DRRI yearly"
+    },
+    {
+     "order": 3,
+     "id": "RTP May 2026 Q16",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2026-05-p1.pdf",
+     "pages": [
+      14,
+      15,
+      42,
+      43
+     ],
+     "marks": null,
+     "covers": [
+      "Redemption at par",
+      "Top-up of DRR investment to 15% before redemption",
+      "Ledger - Debentures, DRR, DRRI, Bank, Debentureholders, Interest accounts",
+      "DRR transferred to General Reserve after redemption",
+      "Encashment of DRR investment"
+     ],
+     "unique": [
+      "Redemption at par",
+      "Top-up of DRR investment to 15% before redemption",
+      "Ledger - Debentures, DRR, DRRI, Bank, Debentureholders, Interest accounts"
+     ],
+     "why": "Globe Ltd: redemption at par, DRR investment topped up to 15%, ledger incl. interest account"
+    },
+    {
+     "order": 4,
+     "id": "SM Unit 6 Illustration 2",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u6.pdf",
+     "pages": [
+      10,
+      11,
+      12
+     ],
+     "marks": null,
+     "covers": [
+      "Top-up of DRR to required 10% before redemption",
+      "Interest on DRR investment",
+      "Ledger - Debentures, DRR, DRRI, Bank, Debentureholders, Interest accounts",
+      "Redemption at premium (lump sum)",
+      "DRR transferred to General Reserve after redemption",
+      "Encashment of DRR investment"
+     ],
+     "unique": [
+      "Top-up of DRR to required 10% before redemption",
+      "Interest on DRR investment"
+     ],
+     "why": "Paradise Ltd: DRR topped up to 10%, interest on DRR investment, ledger accounts"
+    },
+    {
+     "order": 5,
+     "id": "SM Unit 6 Illustration 1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u6.pdf",
+     "pages": [
+      9,
+      10
+     ],
+     "marks": null,
+     "covers": [
+      "Accrued debenture interest paid on mid-year redemption",
+      "Interest on DRR investment",
+      "Redemption at premium (lump sum)",
+      "Encashment of DRR investment"
+     ],
+     "unique": [
+      "Accrued debenture interest paid on mid-year redemption"
+     ],
+     "why": "Redemption on 28 Feb at 101 with accrued interest; investment interest"
+    },
+    {
+     "order": 6,
+     "id": "SM Unit 6 TYK Practical Q2",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch11-u6.pdf",
+     "pages": [
+      18,
+      21,
+      22
+     ],
+     "marks": null,
+     "covers": [
+      "Partly convertible debentures - issue, interest from allotment, conversion (listed co.)"
+     ],
+     "unique": [
+      "Partly convertible debentures - issue, interest from allotment, conversion (listed co.)"
+     ],
+     "why": "Libra Ltd (listed): partly convertible debentures - issue, half-yearly interest from allotment, conversion"
+    }
+   ],
+   "dropped": [
+    {
+     "id": "PYQ 2026-05 Q5c",
+     "covered_by": [
+      "PYQ 2025-01 Q5c"
+     ],
+     "note": "not needed for this unit, but selected under another unit for its own tags"
+    },
+    {
+     "id": "RTP Jan 2027 Q16",
+     "covered_by": [
+      "PYQ 2025-01 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Jan 2026 Q16",
+     "covered_by": [
+      "PYQ 2025-01 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Sep 2025 Q16",
+     "covered_by": [
+      "PYQ 2025-01 Q5c"
+     ]
+    },
+    {
+     "id": "RTP Sep 2024 Q16",
+     "covered_by": [
+      "PYQ 2025-01 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 1 Q5(c)",
+     "covered_by": [
+      "PYQ 2025-01 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 5 Q5(c)",
+     "covered_by": [
+      "PYQ 2025-01 Q5c"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 10 Q5(c)",
+     "covered_by": [
+      "PYQ 2025-01 Q5c",
+      "PYQ 2024-09 Q5c"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Purchase of own debentures in open market (para 6.4.3) - excluded from Foundation syllabus, no question",
+    "DRR/DRRI for listed companies and NBFC/HFC categories - no numerical (only unlisted ordinary companies are tested)"
+   ],
+   "theory_only": [
+    "DRR exemptions for AIFIs, banks, listed companies, NBFCs/HFCs; permitted DRR investment avenues (Rule 18(7)) - only RTP Jun 2024 Q18(v) short note and SM theory",
+    "Methods of redemption (lump sum, instalments, open market) - SM theory"
+   ],
+   "pool_size": 14
+  }
+ ],
+ "tags": [
+  "Shares issued at premium (premium due with allotment/application)",
+  "Application & allotment money payable together",
+  "Over-subscription - letters of regret / rejected applications refunded",
+  "Pro-rata allotment - excess application money adjusted towards allotment",
+  "Pro-rata by categories - surplus beyond allotment refunded (working table)",
+  "Excess application money adjusted towards calls",
+  "Calls-in-arrears account",
+  "Calls-in-advance",
+  "Interest on calls-in-arrears (Table F, 10% p.a.)",
+  "Interest on calls-in-advance (Table F, 12% p.a.)",
+  "Cash book / bank account for share issue",
+  "Forfeiture - shares issued at par",
+  "Forfeiture - premium not received (Securities Premium debited)",
+  "Forfeiture - premium already received (Securities Premium not reversed)",
+  "Forfeiture of pro-rata allottee (application surplus adjusted)",
+  "Forfeiture at different stages (after allotment / first call / final call)",
+  "Forfeiture of partly called-up shares",
+  "Forfeiture of shares originally issued at discount",
+  "Forfeiture & re-issue of preference shares",
+  "Re-issue at discount - surplus to Capital Reserve",
+  "Re-issue above face value - Securities Premium",
+  "Partial re-issue - balance left in Forfeited Shares A/c",
+  "Re-issue from lots with different forfeited amounts",
+  "Re-issue as partly paid-up shares",
+  "Balance Sheet/Notes - forfeited shares under Share Capital",
+  "Balance Sheet/Notes - subscribed not fully paid, calls-in-arrears deducted",
+  "Under-subscription",
+  "Shares issued for consideration other than cash (vendor)",
+  "Debentures issued at par",
+  "Debentures issued at discount",
+  "Debentures issued at premium",
+  "Redeemable at premium - premium on redemption liability / loss on issue",
+  "Redeemable at discount",
+  "Issued at premium and redeemable at premium",
+  "Debentures payable in instalments (application & allotment)",
+  "Over-subscription of debentures - refund",
+  "Debentures issued as collateral security (note method)",
+  "Collateral security - Debenture Suspense A/c method",
+  "Debentures issued for consideration other than cash / business purchase",
+  "Discount/loss written off equally (lump-sum redemption)",
+  "Discount written off in ratio of outstanding debentures (annual drawings)",
+  "Entire loss on issue written off in year of issue",
+  "Debenture interest with TDS",
+  "Half-yearly debenture interest",
+  "Ledger - Discount on issue, Interest and Debentureholders accounts",
+  "Bonus - sources: CRR, securities premium (cash), free reserves",
+  "Bonus - minimum use of free reserves / P&L",
+  "Final call on partly paid shares before bonus",
+  "Revaluation reserve not available for bonus",
+  "Capital reserve realised in cash used for bonus",
+  "Increase in authorised capital for bonus",
+  "Notes/BS extract after bonus (and rights)",
+  "Bonus applied to make partly paid shares fully paid",
+  "Rights issue - journal entries",
+  "Rights entitlement on post-bonus holding",
+  "Rights on pre-bonus holding; bonus on post-rights holding (premium from rights used)",
+  "Value of right and ex-right price",
+  "Redemption out of profits - transfer to CRR",
+  "Premium on redemption provided out of profits (not securities premium)",
+  "Fresh issue of shares at par for redemption",
+  "Fresh issue at premium - premium excluded from proceeds",
+  "Minimum fresh issue to comply with Sec 55",
+  "Minimum fresh issue to provide funds (bank balance to be retained)",
+  "Debenture issue proceeds not counted for redemption",
+  "Sale of investments to fund redemption (profit/loss on sale)",
+  "Untraceable preference shareholders - amount remains payable",
+  "Partly called-up preference shares - final call before redemption",
+  "Forfeiture of preference shares in default before redemption",
+  "Fully called but partly paid preference shares (calls-in-arrears)",
+  "Partly paid preference shares not redeemed",
+  "Rights issue partly called-up to finance redemption",
+  "Bonus issue out of CRR after redemption (new shares excluded)",
+  "Capital reserve / securities premium not usable for CRR",
+  "Reserve restrictions - part of reserve not free / minimum GR to retain",
+  "Notes to accounts after redemption",
+  "DRR creation - 10% of outstanding debentures (unlisted company)",
+  "DRR investment - 15% of debentures maturing",
+  "DRR only on non-convertible portion",
+  "Redemption at premium (lump sum)",
+  "Redemption at par",
+  "Redemption in annual instalments (DRR/DRRI each year)",
+  "DRR transferred to General Reserve after redemption",
+  "Encashment of DRR investment",
+  "Premium on redemption of debentures charged to P&L",
+  "Top-up of DRR investment to 15% before redemption",
+  "Top-up of DRR to required 10% before redemption",
+  "Interest on DRR investment",
+  "Accrued debenture interest paid on mid-year redemption",
+  "Ledger - Debentures, DRR, DRRI, Bank, Debentureholders, Interest accounts",
+  "Conversion option - number of shares and cash payable",
+  "Partly convertible debentures - conversion + redemption entries",
+  "Partly convertible debentures - issue, interest from allotment, conversion (listed co.)"
+ ],
+ "notes": [
+  "pages = [first,last] 1-based PDF pages. For PYQ items the range spans question and ICAI answer (page_list gives the exact pages from pyq.json; intervening pages belong to other questions). For RTP, Model Test Paper and SM 'TYK' items the answer is printed elsewhere in the same PDF, so 'pages' is the question and 'answer_pages' the ICAI answer; MTP Jun 2023 answers are in a separate PDF (answer_pdf).",
+  "A question whose main topic is another unit may be listed in more than one unit (e.g. PYQ 2024-06 Q5c, PYQ 2024-09 Q5c, PYQ 2026-05 Q5c); solve it once.",
+  "Pool = every practical PYQ, RTP and MTP question on the chapter plus only those SM Illustrations/TYK questions that carry a tag no PYQ/RTP/MTP has. MTP ids 'MTP Model Test Paper n' refer to the BoS Model Test Papers compilation (model-test-papers-fnd-84774.pdf, Accounting papers 1-10)."
+ ]
+}

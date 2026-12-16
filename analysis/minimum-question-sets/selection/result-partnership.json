@@ -1,0 +1,1964 @@
+{
+ "chapter": "Chapter 10: Partnership and LLP Accounts (May 2027 SM edition)",
+ "units": [
+  {
+   "unit": "Unit 1: Introduction to Partnership Accounts",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2026-09 Q3b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/95040bos-accounting061126.pdf",
+     "pages": [
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+     ],
+     "marks": 10,
+     "covers": [
+      "Change in PSR - reserves & revaluation by single adjusting entry",
+      "Memorandum revaluation (book values unchanged)",
+      "Revaluation - provision for doubtful debts",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Interest on capital",
+      "Transfer to reserve after charging such reserve",
+      "Interest on partner's loan @6% (no deed)"
+     ],
+     "unique": [
+      "Change in PSR - reserves & revaluation by single adjusting entry",
+      "Memorandum revaluation (book values unchanged)",
+      "Interest on capital",
+      "Transfer to reserve after charging such reserve",
+      "Interest on partner's loan @6% (no deed)"
+     ],
+     "why": "Change in PSR without altering book values + appropriation with reserve after charging and 6% loan interest."
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2025-01 Q3b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/84881bos68361-p1.pdf",
+     "pages": [
+      11,
+      12,
+      14,
+      15
+     ],
+     "marks": 5,
+     "covers": [
+      "Effective (weighted) capital ratio",
+      "Interest on capital - additions/withdrawals during year",
+      "Interest on drawings - even withdrawals (month/quarter, beginning/end)"
+     ],
+     "unique": [
+      "Effective (weighted) capital ratio",
+      "Interest on capital - additions/withdrawals during year",
+      "Interest on drawings - even withdrawals (month/quarter, beginning/end)"
+     ],
+     "why": "Effective capital ratio, IoC on changing capital, IoD on quarterly/monthly drawings."
+    },
+    {
+     "order": 3,
+     "id": "PYQ 2023-12 Q4b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/79518bos63498.pdf",
+     "pages": [
+      15,
+      17,
+      18
+     ],
+     "marks": 5,
+     "covers": [
+      "Partner's salary",
+      "Interest on capital",
+      "Commission on profits - sequential appropriation"
+     ],
+     "unique": [
+      "Partner's salary",
+      "Commission on profits - sequential appropriation"
+     ],
+     "why": "Sequential appropriation: salary, IoC, commission on excess profit, then % of remainder."
+    },
+    {
+     "order": 4,
+     "id": "PYQ 2023-06 Q4b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/76141bos61530-p1.pdf",
+     "pages": [
+      14,
+      17,
+      18
+     ],
+     "marks": 5,
+     "covers": [
+      "Guarantee of minimum profit - by firm",
+      "Guarantee of minimum profit - by some partners in agreed ratio"
+     ],
+     "unique": [
+      "Guarantee of minimum profit - by firm",
+      "Guarantee of minimum profit - by some partners in agreed ratio"
+     ],
+     "why": "Guarantee borne by firm vs by two partners equally."
+    },
+    {
+     "order": 5,
+     "id": "PYQ 2023-06 Q3c.i",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/76141bos61530-p1.pdf",
+     "pages": [
+      8,
+      9,
+      11,
+      12
+     ],
+     "marks": 5,
+     "covers": [
+      "Interest on drawings - unequal amounts on different dates"
+     ],
+     "unique": [
+      "Interest on drawings - unequal amounts on different dates"
+     ],
+     "why": "Interest on drawings for unequal amounts on different dates."
+    },
+    {
+     "order": 6,
+     "id": "RTP June 2023 Q13",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2023-06-oldscheme-p1.pdf",
+     "pages": [
+      8,
+      23,
+      24
+     ],
+     "marks": null,
+     "covers": [
+      "Past adjustments - single adjusting entry",
+      "Past adjustments - opening capital derived from closing capital",
+      "Interest on capital"
+     ],
+     "unique": [
+      "Past adjustments - single adjusting entry",
+      "Past adjustments - opening capital derived from closing capital"
+     ],
+     "why": "Omitted interest on capital rectified by one entry; opening capitals must be worked back from closing capitals."
+    },
+    {
+     "order": 7,
+     "id": "RTP Jan 2025 Q12(a)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-01-p1.pdf",
+     "pages": [
+      10,
+      35,
+      36
+     ],
+     "marks": null,
+     "covers": [
+      "Fixed capitals with current accounts",
+      "Interest on capital",
+      "Partner's salary",
+      "Transfer to reserve - % of divisible profit"
+     ],
+     "unique": [
+      "Transfer to reserve - % of divisible profit"
+     ],
+     "why": "Fixed capital + current accounts with reserve at 10% of divisible profit."
+    },
+    {
+     "order": 8,
+     "id": "RTP Nov 2022 Q14(a)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2022-11-oldscheme-p1.pdf",
+     "pages": [
+      7,
+      21
+     ],
+     "marks": null,
+     "covers": [
+      "Guarantee of minimum profit - personally by one partner",
+      "Interest on capital"
+     ],
+     "unique": [
+      "Guarantee of minimum profit - personally by one partner"
+     ],
+     "why": "Minimum profit guaranteed personally by one partner (after interest on capital)."
+    },
+    {
+     "order": 9,
+     "id": "SM Unit 1 TYK Q2",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u1.pdf",
+     "pages": [
+      35,
+      36,
+      40,
+      41
+     ],
+     "marks": null,
+     "covers": [
+      "Rectification of draft profit before appropriation (partner's private expenses as drawings)",
+      "Fixed capitals with current accounts",
+      "Interest on capital",
+      "Interest on drawings - dates not given (6 months)"
+     ],
+     "unique": [
+      "Rectification of draft profit before appropriation (partner's private expenses as drawings)",
+      "Interest on drawings - dates not given (6 months)"
+     ],
+     "why": "Draft profit rectified first (partner's private expenses = drawings); IoD with no dates (6 months)."
+    },
+    {
+     "order": 10,
+     "id": "SM Unit 1 Illustration 2",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u1.pdf",
+     "pages": [
+      16,
+      17
+     ],
+     "marks": null,
+     "covers": [
+      "No partnership deed - Sec 13 rules (equal share, no salary/IoC)",
+      "Interest on partner's loan @6% (no deed)",
+      "Transfer to reserve - % of divisible profit"
+     ],
+     "unique": [
+      "No partnership deed - Sec 13 rules (equal share, no salary/IoC)"
+     ],
+     "why": "Only practical on the no-deed rules (equal sharing, no salary/IoC, 6% on loan)."
+    },
+    {
+     "order": 11,
+     "id": "SM Unit 1 TYK Q3",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u1.pdf",
+     "pages": [
+      36,
+      41
+     ],
+     "marks": null,
+     "covers": [
+      "Guarantee - new partner's share in excess of former salary/commission borne by one partner"
+     ],
+     "unique": [
+      "Guarantee - new partner's share in excess of former salary/commission borne by one partner"
+     ],
+     "why": "New partner's excess over former salary+commission borne by one partner."
+    }
+   ],
+   "dropped": [
+    {
+     "id": "RTP May 2025 Q13",
+     "covered_by": [
+      "RTP June 2023 Q13",
+      "PYQ 2023-12 Q4b",
+      "PYQ 2026-09 Q3b"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 3 Q3(b)",
+     "covered_by": [
+      "RTP June 2023 Q13",
+      "PYQ 2023-12 Q4b",
+      "PYQ 2026-09 Q3b"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 6 Q3(b)",
+     "covered_by": [
+      "PYQ 2023-06 Q4b"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 3",
+     "covered_by": [
+      "PYQ 2023-12 Q4b",
+      "PYQ 2026-09 Q3b"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 5",
+     "covered_by": [
+      "PYQ 2025-01 Q3b",
+      "PYQ 2023-06 Q3c.i"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 6",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "PYQ 2023-12 Q4b",
+      "PYQ 2026-09 Q3b",
+      "SM Unit 1 TYK Q2"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 8",
+     "covered_by": [
+      "PYQ 2023-06 Q4b",
+      "RTP Nov 2022 Q14(a)"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 9",
+     "covered_by": [
+      "PYQ 2023-12 Q4b",
+      "PYQ 2026-09 Q3b"
+     ]
+    },
+    {
+     "id": "SM Unit 1 TYK Q1",
+     "covered_by": [
+      "RTP Nov 2022 Q14(a)",
+      "PYQ 2026-09 Q3b"
+     ]
+    },
+    {
+     "id": "SM Unit 1 TYK Q4",
+     "covered_by": [
+      "PYQ 2025-01 Q3b",
+      "PYQ 2026-09 Q3b",
+      "PYQ 2023-12 Q4b"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Interest on capital when profit is insufficient (profit shared in capital ratio) or there is a net loss (no interest) - SM 1.9.1 text only"
+   ],
+   "theory_only": [
+    "Profits shared equally absent agreement (PYQ 2025-05 Q1a.iv T/F)",
+    "PSR need not equal capital ratio (PYQ 2025-09 Q1a.iii T/F)",
+    "LLP designated partners - at least two, one resident (PYQ 2025-05 Q1a.v T/F); features of partnership, powers of partners, fixed vs fluctuating capital (SM theory)"
+   ]
+  },
+  {
+   "unit": "Unit 2: Treatment of Goodwill in Partnership Accounts",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2025-09 Q3b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/89266bos-aps3012-fnd-p1.pdf",
+     "pages": [
+      11,
+      14,
+      15,
+      16
+     ],
+     "marks": 8,
+     "covers": [
+      "Goodwill - successive reconstitutions not recorded, single net entry",
+      "Goodwill adjusted through capital accounts (no goodwill A/c)"
+     ],
+     "unique": [
+      "Goodwill - successive reconstitutions not recorded, single net entry"
+     ],
+     "why": "Chain of admissions/retirement with unrecorded goodwill settled by one net entry."
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2022-11 Q5b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/73384bos59172-p1.pdf",
+     "pages": [
+      18,
+      19
+     ],
+     "marks": 5,
+     "covers": [
+      "Goodwill - capitalisation of average profit",
+      "Goodwill - super profit x years' purchase"
+     ],
+     "unique": [
+      "Goodwill - capitalisation of average profit"
+     ],
+     "why": "Capitalisation method vs super profit method."
+    },
+    {
+     "order": 3,
+     "id": "MTP Model Test Paper 8 Q3(c)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      64,
+      600
+     ],
+     "marks": 5,
+     "covers": [
+      "Goodwill - super profit x years' purchase",
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Goodwill - loss year in average",
+      "Goodwill - normal rate = market rate + risk premium"
+     ],
+     "unique": [
+      "Goodwill - normal rate = market rate + risk premium"
+     ],
+     "why": "Super profit with NRR = market rate + risk premium, proprietor's remuneration and a loss year."
+    },
+    {
+     "order": 4,
+     "id": "RTP Jan 2025 Q12(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-01-p1.pdf",
+     "pages": [
+      10,
+      36
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill - capitalisation of average profit",
+      "Goodwill - super profit x years' purchase",
+      "Goodwill - capital employed = total assets - outside liabilities"
+     ],
+     "unique": [
+      "Goodwill - capital employed = total assets - outside liabilities"
+     ],
+     "why": "Capital employed derived as total assets less external liabilities for capitalisation/super profit."
+    },
+    {
+     "order": 5,
+     "id": "RTP Sep 2026 Q12",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2026-09-p1.pdf",
+     "pages": [
+      11,
+      33
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill - super profit x years' purchase",
+      "Goodwill - average capital employed (from closing capitals, profit, drawings)"
+     ],
+     "unique": [
+      "Goodwill - average capital employed (from closing capitals, profit, drawings)"
+     ],
+     "why": "Super profit on average capital employed worked back from closing balance sheet, profit and drawings."
+    },
+    {
+     "order": 6,
+     "id": "SM Unit 2 Illustration 1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u2.pdf",
+     "pages": [
+      9,
+      10,
+      11
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill - average profit x years' purchase",
+      "Goodwill - weighted average profit",
+      "Goodwill - super profit x years' purchase",
+      "Goodwill - annuity method",
+      "Goodwill - capitalisation of average profit"
+     ],
+     "unique": [
+      "Goodwill - weighted average profit",
+      "Goodwill - annuity method"
+     ],
+     "why": "Only question on weighted average profit and the annuity method (all four methods compared)."
+    },
+    {
+     "order": 7,
+     "id": "SM Unit 2 Illustration 11",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u2.pdf",
+     "pages": [
+      25,
+      26
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill - weighted average profit",
+      "Goodwill - rectify past profits for errors",
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Goodwill brought in cash - credited in sacrificing ratio"
+     ],
+     "unique": [
+      "Goodwill - rectify past profits for errors"
+     ],
+     "why": "Past profits rectified for errors before goodwill valuation."
+    },
+    {
+     "order": 8,
+     "id": "SM Unit 2 TYK Q1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u2.pdf",
+     "pages": [
+      32,
+      33,
+      35,
+      36
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Goodwill - profits of broken periods on death (time apportionment)",
+      "Outgoing partner's goodwill debited to gaining partners"
+     ],
+     "unique": [
+      "Goodwill - profits of broken periods on death (time apportionment)"
+     ],
+     "why": "Goodwill on death mid-year: average profits re-cut for 12-month periods ending on date of death."
+    },
+    {
+     "order": 9,
+     "id": "SM Unit 2 Illustration 8",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u2.pdf",
+     "pages": [
+      21,
+      22
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill on change in PSR among existing partners (sacrifice/gain)",
+      "Goodwill adjusted through capital accounts (no goodwill A/c)"
+     ],
+     "unique": [
+      "Goodwill on change in PSR among existing partners (sacrifice/gain)"
+     ],
+     "why": "Goodwill on change in PSR among existing partners (sacrifice/gain entry)."
+    },
+    {
+     "order": 10,
+     "id": "SM Unit 2 Illustration 6",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u2.pdf",
+     "pages": [
+      17,
+      20
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill paid privately (no entry in books)"
+     ],
+     "unique": [
+      "Goodwill paid privately (no entry in books)"
+     ],
+     "why": "Goodwill paid privately - no entry (uses Illustration 3 data, p.17)."
+    }
+   ],
+   "dropped": [
+    {
+     "id": "RTP Jan 2027 Q13",
+     "covered_by": [
+      "PYQ 2025-09 Q3b",
+      "PYQ 2025-09 Q4a"
+     ]
+    },
+    {
+     "id": "RTP Jan 2026 Q12",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "RTP Sep 2026 Q12"
+     ]
+    },
+    {
+     "id": "RTP Dec 2023 Q14",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "RTP Sep 2026 Q12"
+     ]
+    },
+    {
+     "id": "RTP May 2026 Q12",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "PYQ 2026-05 Q4a"
+     ]
+    },
+    {
+     "id": "RTP June 2023 Q14",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "PYQ 2026-05 Q4a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 3 Q3(c)",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "PYQ 2026-05 Q4a"
+     ]
+    },
+    {
+     "id": "RTP Nov 2022 Q14(b)",
+     "covered_by": [
+      "PYQ 2022-11 Q5b",
+      "PYQ 2023-06 Q5"
+     ]
+    },
+    {
+     "id": "RTP Sep 2024 Q12",
+     "covered_by": [
+      "PYQ 2022-11 Q5b",
+      "PYQ 2023-06 Q5"
+     ]
+    },
+    {
+     "id": "SM Unit 2 Illustration 2",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "MTP Model Test Paper 8 Q3(c)",
+      "PYQ 2026-05 Q4a"
+     ]
+    },
+    {
+     "id": "SM Unit 2 Illustration 5",
+     "covered_by": [
+      "SM Unit 3 TYK Q1"
+     ]
+    },
+    {
+     "id": "SM Unit 2 Illustration 10",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2023-06 Q5"
+     ]
+    },
+    {
+     "id": "SM Unit 2 Illustration 12",
+     "covered_by": [
+      "PYQ 2025-09 Q3b"
+     ]
+    },
+    {
+     "id": "SM Unit 2 TYK Q2",
+     "covered_by": [
+      "PYQ 2023-06 Q5",
+      "MTP Model Test Paper 8 Q3(c)",
+      "PYQ 2026-05 Q4a"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Capitalisation of super profit method - SM 2.2 worked example only, no illustration/exam question"
+   ],
+   "theory_only": [
+    "Meaning/factors and methods of goodwill valuation (SM theoretical questions only)"
+   ]
+  },
+  {
+   "unit": "Unit 3: Admission of a New Partner",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2026-01 Q3b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/91195bos-aps4356-sa-fnd-p1.pdf",
+     "pages": [
+      12,
+      13,
+      16,
+      17,
+      18
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Goodwill - normal profits (exclude abnormal items)",
+      "Goodwill - average profit x years' purchase",
+      "Goodwill brought in cash - credited in sacrificing ratio",
+      "Sacrificing ratio from given new PSR",
+      "Revaluation - bad debts written off plus provision"
+     ],
+     "unique": [
+      "Goodwill - normal profits (exclude abnormal items)",
+      "Goodwill - average profit x years' purchase",
+      "Goodwill brought in cash - credited in sacrificing ratio",
+      "Sacrificing ratio from given new PSR",
+      "Revaluation - bad debts written off plus provision"
+     ],
+     "why": "Admission: goodwill on normal profits (abnormal items excluded) brought in cash; bad debts + provision."
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2025-09 Q4a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/89266bos-aps3012-fnd-p1.pdf",
+     "pages": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "marks": 12,
+     "covers": [
+      "Hidden goodwill (inferred from new partner's capital)",
+      "Goodwill not brought - adjusted through capital accounts",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Memorandum revaluation (book values unchanged)",
+      "Revaluation - provision for doubtful debts",
+      "Revaluation - liability written back",
+      "Goodwill adjusted through capital accounts (no goodwill A/c)"
+     ],
+     "unique": [
+      "Hidden goodwill (inferred from new partner's capital)",
+      "Goodwill not brought - adjusted through capital accounts",
+      "Goodwill adjusted through capital accounts (no goodwill A/c)"
+     ],
+     "why": "Hidden goodwill not brought in cash, memorandum revaluation, general reserve."
+    },
+    {
+     "order": 3,
+     "id": "PYQ 2026-05 Q3a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/93069bos-aps5734-fnd-may2026-p1.pdf",
+     "pages": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "LLP reconstitution",
+      "Goodwill brought in cash - credited in sacrificing ratio",
+      "Sacrificing ratio from given new PSR",
+      "Revaluation - liability written back",
+      "Liability paid by a partner personally (unrecorded)",
+      "Capitals readjusted to new PSR via current accounts"
+     ],
+     "unique": [
+      "Liability paid by a partner personally (unrecorded)",
+      "Capitals readjusted to new PSR via current accounts"
+     ],
+     "why": "LLP admission: partner paid liability personally; capitals re-set to new PSR via current accounts."
+    },
+    {
+     "order": 4,
+     "id": "PYQ 2024-09 Q3b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/83377bos67402-cp1.pdf",
+     "pages": [
+      9,
+      10,
+      13,
+      14,
+      15
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Workmen compensation reserve - partial liability",
+      "Fictitious asset (advertisement expenditure) written off",
+      "Goodwill brought in cash - credited in sacrificing ratio",
+      "Reserves/accumulated profits distributed in old ratio"
+     ],
+     "unique": [
+      "Fictitious asset (advertisement expenditure) written off"
+     ],
+     "why": "Admission with workmen compensation reserve and advertisement expenditure written off."
+    },
+    {
+     "order": 5,
+     "id": "MTP Model Test Paper 3 Q4(a)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      26,
+      27,
+      527,
+      528
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Goodwill brought in cash - credited in sacrificing ratio",
+      "Revaluation - unrecorded/outstanding liability provided",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Capitals readjusted to new PSR via current accounts"
+     ],
+     "unique": [
+      "Revaluation - unrecorded/outstanding liability provided"
+     ],
+     "why": "Admission with unrecorded liability provided, P&L balance distributed, capitals aligned via current accounts."
+    },
+    {
+     "order": 6,
+     "id": "RTP Sep 2024 Q13",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2024-09-p1.pdf",
+     "pages": [
+      9,
+      10,
+      27,
+      28
+     ],
+     "marks": null,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Goodwill not brought - debited to new partner's current account",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Capitals readjusted to new PSR via current accounts"
+     ],
+     "unique": [
+      "Goodwill not brought - debited to new partner's current account"
+     ],
+     "why": "Goodwill not brought in cash - credited to old partners through new partner's current account."
+    },
+    {
+     "order": 7,
+     "id": "SM Unit 3 TYK Q1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u3.pdf",
+     "pages": [
+      37,
+      40,
+      41,
+      42
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill brought in cash and withdrawn by old partners",
+      "Memorandum revaluation (book values unchanged)",
+      "Contingent liability on bills discounted provided"
+     ],
+     "unique": [
+      "Goodwill brought in cash and withdrawn by old partners",
+      "Contingent liability on bills discounted provided"
+     ],
+     "why": "Goodwill brought and half withdrawn; memorandum revaluation; liability on bills discounted."
+    },
+    {
+     "order": 8,
+     "id": "SM Unit 3 Illustration 5",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u3.pdf",
+     "pages": [
+      21,
+      22
+     ],
+     "marks": null,
+     "covers": [
+      "New PSR - new partner acquires share from specified partners"
+     ],
+     "unique": [
+      "New PSR - new partner acquires share from specified partners"
+     ],
+     "why": "New ratio when incoming partner acquires share from specified partners."
+    }
+   ],
+   "dropped": [
+    {
+     "id": "PYQ 2025-05 Q3b",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b",
+      "PYQ 2026-05 Q3a"
+     ]
+    },
+    {
+     "id": "PYQ 2024-06 Q4a",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b"
+     ]
+    },
+    {
+     "id": "PYQ 2022-11 Q4a",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2025-09 Q4a",
+      "PYQ 2026-01 Q3b",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "RTP Sep 2026 Q13",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2025-09 Q4a",
+      "PYQ 2026-01 Q4a",
+      "MTP Model Test Paper 3 Q4(a)"
+     ]
+    },
+    {
+     "id": "RTP June 2023 Q15",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2025-09 Q4a",
+      "PYQ 2026-05 Q3a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 6 Q4(a)",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b",
+      "MTP Model Test Paper 3 Q4(a)",
+      "PYQ 2026-05 Q3a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 8 Q4(a)",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b",
+      "MTP Model Test Paper 3 Q4(a)",
+      "PYQ 2026-05 Q3a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 5 Q4(a)",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2025-09 Q4a",
+      "PYQ 2026-01 Q4a",
+      "MTP Model Test Paper 3 Q4(a)"
+     ]
+    },
+    {
+     "id": "SM Unit 3 Illustration 3",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2025-09 Q4a",
+      "PYQ 2026-01 Q4a",
+      "MTP Model Test Paper 3 Q4(a)"
+     ]
+    },
+    {
+     "id": "SM Unit 3 Illustration 6",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "SM Unit 4 Illustration 4",
+      "PYQ 2026-01 Q3b"
+     ]
+    }
+   ],
+   "untested_concepts": [],
+   "theory_only": [
+    "Revaluation A/c is also called P&L Adjustment A/c (PYQ 2024-06 Q1a.vi T/F); Revaluation vs Memorandum Revaluation A/c (SM theory)"
+   ]
+  },
+  {
+   "unit": "Unit 4: Retirement of a Partner",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2026-01 Q4a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/91195bos-aps4356-sa-fnd-p1.pdf",
+     "pages": [
+      18,
+      19,
+      21,
+      22
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "LLP reconstitution",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Revaluation - liability written back",
+      "JLP surrendered - proceeds credited",
+      "Total capital unchanged - continuing partners' capitals in new PSR",
+      "Continuing partners bring cash to adjust capitals",
+      "Retiring partner's dues - part cash, balance as loan"
+     ],
+     "unique": [
+      "LLP reconstitution",
+      "Revaluation - liability written back",
+      "JLP surrendered - proceeds credited",
+      "Total capital unchanged - continuing partners' capitals in new PSR",
+      "Continuing partners bring cash to adjust capitals",
+      "Retiring partner's dues - part cash, balance as loan"
+     ],
+     "why": "LLP retirement: JLP surrendered, total capital unchanged, 75% cash / balance later."
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2024-09 Q4a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/83377bos67402-cp1.pdf",
+     "pages": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Existing goodwill written off",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Employees' provident fund liability revalued",
+      "Workmen compensation reserve - partial liability",
+      "Investment fluctuation fund",
+      "Asset taken over by retiring partner",
+      "Retiring partner's dues - instalments/bill of exchange"
+     ],
+     "unique": [
+      "Existing goodwill written off",
+      "Employees' provident fund liability revalued",
+      "Workmen compensation reserve - partial liability",
+      "Investment fluctuation fund",
+      "Asset taken over by retiring partner",
+      "Retiring partner's dues - instalments/bill of exchange"
+     ],
+     "why": "Retirement: existing goodwill written off, PF/WCR/IFF, investment to retiring partner, bill settlement."
+    },
+    {
+     "order": 3,
+     "id": "PYQ 2025-05 Q4a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/86849bos-acc-sugg-ans-may2025-p1.pdf",
+     "pages": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Reopening prior-year P&L - bonus and retrospective PSR change",
+      "Goodwill - average profit x years' purchase",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Retiring partner's dues - part cash, balance as loan"
+     ],
+     "unique": [
+      "Reopening prior-year P&L - bonus and retrospective PSR change"
+     ],
+     "why": "Retirement with reopening of last year's P&L (bonus, retrospective ratio)."
+    },
+    {
+     "order": 4,
+     "id": "RTP Jan 2025 Q13",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-01-p1.pdf",
+     "pages": [
+      10,
+      11,
+      12,
+      37,
+      38
+     ],
+     "marks": null,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Simultaneous retirement and admission",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Asset taken over by retiring partner",
+      "Total capital unchanged - continuing partners' capitals in new PSR",
+      "Surplus cash used to repay bank overdraft",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Retiring partner's dues - part cash, balance as loan"
+     ],
+     "unique": [
+      "Simultaneous retirement and admission",
+      "Surplus cash used to repay bank overdraft"
+     ],
+     "why": "Simultaneous retirement and admission; investments to retiring partner; surplus cash repays overdraft."
+    },
+    {
+     "order": 5,
+     "id": "MTP Model Test Paper 2 Q3(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      16,
+      17,
+      511,
+      512,
+      513
+     ],
+     "marks": 12,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "JLP shown at surrender value (excess written off)",
+      "Goodwill - average profit x years' purchase",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Retiring partner's dues - part cash, balance as loan"
+     ],
+     "unique": [
+      "JLP shown at surrender value (excess written off)"
+     ],
+     "why": "Retirement where JLP is to stand at surrender value (excess written off) plus goodwill on average profits."
+    },
+    {
+     "order": 6,
+     "id": "MTP Model Test Paper 8 Q3(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      63,
+      599,
+      600
+     ],
+     "marks": 5,
+     "covers": [
+      "JLP account maintained at surrender value (ledger over years)"
+     ],
+     "unique": [
+      "JLP account maintained at surrender value (ledger over years)"
+     ],
+     "why": "JLP account maintained at surrender value year by year until surrender on retirement."
+    },
+    {
+     "order": 7,
+     "id": "SM Unit 4 Illustration 4",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u4.pdf",
+     "pages": [
+      19,
+      20,
+      21,
+      22
+     ],
+     "marks": null,
+     "covers": [
+      "Retiring partner's dues retained as capital of incoming partner",
+      "Capitals made proportionate - cash brought in/withdrawn",
+      "Revaluation account (assets/liabilities revalued)",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Simultaneous retirement and admission"
+     ],
+     "unique": [
+      "Retiring partner's dues retained as capital of incoming partner",
+      "Capitals made proportionate - cash brought in/withdrawn"
+     ],
+     "why": "Retiring partner's balance retained as capital of his son; capitals proportionate by paying off excess."
+    },
+    {
+     "order": 8,
+     "id": "SM Unit 4 Illustration 12",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u4.pdf",
+     "pages": [
+      40,
+      41,
+      42,
+      43,
+      44
+     ],
+     "marks": null,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Unrecorded asset brought into account at reconstitution",
+      "Revaluation - liability written back",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Total capital unchanged - continuing partners' capitals in new PSR",
+      "Retiring partner's dues - part cash, balance as loan"
+     ],
+     "unique": [
+      "Unrecorded asset brought into account at reconstitution"
+     ],
+     "why": "Unrecorded investment brought in on retirement."
+    },
+    {
+     "order": 9,
+     "id": "SM Unit 4 Illustration 1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u4.pdf",
+     "pages": [
+      11,
+      12,
+      13
+     ],
+     "marks": null,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Reserve for discount on creditors",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Outgoing partner's goodwill debited to gaining partners"
+     ],
+     "unique": [
+      "Reserve for discount on creditors"
+     ],
+     "why": "Reserve for discount on creditors at retirement."
+    }
+   ],
+   "dropped": [
+    {
+     "id": "PYQ 2023-12 Q5a",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "RTP Sep 2025 Q12",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "RTP June 2024 Q11",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "RTP Nov 2022 Q15",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "RTP Dec 2023 Q15",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "MTP Model Test Paper 2 Q3(b)",
+      "PYQ 2026-01 Q3b",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 4 Q3(b)",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "MTP May 2023 Series I Q4(a)",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "RTP Jan 2025 Q13",
+      "PYQ 2024-09 Q4a",
+      "PYQ 2026-01 Q4a"
+     ]
+    },
+    {
+     "id": "SM Unit 4 Illustration 3",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2025-05 Q4a"
+     ]
+    },
+    {
+     "id": "SM Unit 4 Illustration 8",
+     "covered_by": [
+      "MTP Model Test Paper 8 Q3(b)"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Retiring partner's loan repaid in equal instalments with interest - SM 4.6 text example only",
+    "Separate life policies on retirement (share of surrender values) - SM 4.8 example only",
+    "Joint Life Policy Reserve method - SM 4.7 text only",
+    "Annuity to retired partner - SM 4.5 mention only"
+   ],
+   "theory_only": [
+    "Calculation of gaining ratio / final payment to retiring partner (SM short notes); purpose of JLP (SM theory)"
+   ]
+  },
+  {
+   "unit": "Unit 5: Death of a Partner",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2026-05 Q4a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/93069bos-aps5734-fnd-may2026-p1.pdf",
+     "pages": [
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "marks": 10,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Profit till date of death - average profit basis",
+      "Interest on capital till date of death",
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Goodwill - loss year in average",
+      "JLP proceeds on death credited to all partners",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Outgoing partner's goodwill debited to gaining partners"
+     ],
+     "unique": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Revaluation - provision for doubtful debts",
+      "Profit till date of death - average profit basis",
+      "Interest on capital till date of death",
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Goodwill - loss year in average",
+      "JLP proceeds on death credited to all partners",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Outgoing partner's goodwill debited to gaining partners"
+     ],
+     "why": "Death: goodwill after IoC, profit and IoC to date of death, JLP, revaluation, reserve."
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2023-06 Q5",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/76141bos61530-p1.pdf",
+     "pages": [
+      18,
+      19,
+      20,
+      21,
+      22
+     ],
+     "marks": 20,
+     "covers": [
+      "Fixed capitals with current accounts",
+      "Interest on capital till date of death",
+      "Profit till date of death - time basis on current year's profit",
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Goodwill - super profit x years' purchase",
+      "Revaluation account (assets/liabilities revalued)",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Deceased partner's dues kept as loan with interest"
+     ],
+     "unique": [
+      "Fixed capitals with current accounts",
+      "Profit till date of death - time basis on current year's profit",
+      "Goodwill - super profit x years' purchase",
+      "Deceased partner's dues kept as loan with interest"
+     ],
+     "why": "Death under fixed capital: goodwill after remuneration + interest, executor's loan at 12%."
+    },
+    {
+     "order": 3,
+     "id": "RTP Sep 2025 Q13",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-09-p1.pdf",
+     "pages": [
+      10,
+      11,
+      12,
+      29,
+      30,
+      31
+     ],
+     "marks": null,
+     "covers": [
+      "Separate life policies - deceased's policy plus surrender value of others",
+      "Deceased credited with profit/interest up to year-end following death",
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Goodwill - loss year in average",
+      "Unrecorded liability discovered at death",
+      "Fixed capitals with current accounts"
+     ],
+     "unique": [
+      "Separate life policies - deceased's policy plus surrender value of others",
+      "Deceased credited with profit/interest up to year-end following death",
+      "Unrecorded liability discovered at death"
+     ],
+     "why": "Death with separate life policies, credit to year-end following death, unrecorded liability, current account."
+    },
+    {
+     "order": 4,
+     "id": "MTP Model Test Paper 5 Q3(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      41,
+      42,
+      557
+     ],
+     "marks": 8,
+     "covers": [
+      "Revaluation account (assets/liabilities revalued)",
+      "Reserves/accumulated profits distributed in old ratio",
+      "Outgoing partner's goodwill debited to gaining partners",
+      "Part payment to executors - balance in executor's account"
+     ],
+     "unique": [
+      "Part payment to executors - balance in executor's account"
+     ],
+     "why": "Death: goodwill credited without goodwill A/c; part payment to executors, balance in executor's account."
+    },
+    {
+     "order": 5,
+     "id": "SM Unit 5 TYK Q2",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u5.pdf",
+     "pages": [
+      25,
+      26,
+      28,
+      29,
+      30
+     ],
+     "marks": null,
+     "covers": [
+      "Goodwill - normal profits (exclude abnormal items)",
+      "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+      "Profit till date of death - previous year's profit increased by %",
+      "JLP proceeds on death credited to all partners",
+      "Separate life policies - deceased's policy plus surrender value of others",
+      "Fixed capitals with current accounts",
+      "Past expense (premium undercharged) adjusted at death"
+     ],
+     "unique": [
+      "Profit till date of death - previous year's profit increased by %",
+      "Past expense (premium undercharged) adjusted at death"
+     ],
+     "why": "Profit till death = previous year +25%; past premium undercharge adjusted; JLP + separate policies."
+    },
+    {
+     "order": 6,
+     "id": "SM Unit 5 Illustration 4",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u5.pdf",
+     "pages": [
+      16,
+      17,
+      18
+     ],
+     "marks": null,
+     "covers": [
+      "Profit till date of death - average profit basis",
+      "Goodwill - average profit x years' purchase",
+      "Deceased partner's dues kept as loan with interest",
+      "Profits partly carried to reserve by deed"
+     ],
+     "unique": [
+      "Profits partly carried to reserve by deed"
+     ],
+     "why": "Deed carries 1/6 of profits to reserve; executor's account to loan."
+    }
+   ],
+   "dropped": [
+    {
+     "id": "PYQ 2025-01 Q4a",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b"
+     ]
+    },
+    {
+     "id": "RTP Jan 2027 Q14",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b"
+     ]
+    },
+    {
+     "id": "RTP May 2025 Q12",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 1 Q3(b)",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "PYQ 2026-01 Q3b"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 7 Q4(b)",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "MTP Model Test Paper 5 Q3(b)"
+     ]
+    },
+    {
+     "id": "SM Unit 5 Illustration 1",
+     "covered_by": [
+      "PYQ 2026-05 Q4a",
+      "SM Unit 4 Illustration 12"
+     ]
+    },
+    {
+     "id": "SM Unit 5 Illustration 2",
+     "covered_by": [
+      "RTP Sep 2025 Q13",
+      "PYQ 2026-05 Q4a",
+      "PYQ 2023-06 Q5"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Sec 37 option of outgoing partner/estate: share of post-retirement profits vs 6% interest on unsettled dues - SM 5.2 text example only",
+    "Profit up to date of death on turnover/sales basis - SM 5.3 text example only"
+   ],
+   "theory_only": [
+    "Legal heirs entitled to all dues, not only capital (PYQ 2024-09 Q1a.vi T/F); retirement vs death distinction (SM theory)"
+   ]
+  },
+  {
+   "unit": "Unit 6: Dissolution of Partnership Firms and LLPs",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2024-06 Q3b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/81784bos65969-p1.pdf",
+     "pages": [
+      17,
+      18,
+      21,
+      22
+     ],
+     "marks": 8,
+     "covers": [
+      "Realisation account",
+      "Unrecorded asset realised on dissolution",
+      "Creditor accepts asset in (part) settlement",
+      "Creditors paid at discount",
+      "Asset taken over by partner on dissolution",
+      "Unrecorded liability paid on dissolution",
+      "Realisation expenses",
+      "Funds & reserves (IFF, PF) on dissolution",
+      "Debtors - bad debts on realisation"
+     ],
+     "unique": [
+      "Realisation account",
+      "Unrecorded asset realised on dissolution",
+      "Creditor accepts asset in (part) settlement",
+      "Creditors paid at discount",
+      "Asset taken over by partner on dissolution",
+      "Unrecorded liability paid on dissolution",
+      "Realisation expenses",
+      "Funds & reserves (IFF, PF) on dissolution",
+      "Debtors - bad debts on realisation"
+     ],
+     "why": "Base dissolution: unrecorded asset, creditor takes asset, discount, partner takes asset, unrecorded liability."
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2026-09 Q4a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/95040bos-accounting061126.pdf",
+     "pages": [
+      25,
+      26,
+      27,
+      28
+     ],
+     "marks": 10,
+     "covers": [
+      "Realisation account",
+      "Asset taken over by partner on dissolution",
+      "Creditor accepts asset in (part) settlement",
+      "Fully written-off asset taken over by partner",
+      "Secured loan settled by transfer of asset (balance received)",
+      "Partner's remuneration/commission for realisation",
+      "Funds & reserves (IFF, PF) on dissolution",
+      "Debtors - bad debts on realisation"
+     ],
+     "unique": [
+      "Fully written-off asset taken over by partner",
+      "Secured loan settled by transfer of asset (balance received)",
+      "Partner's remuneration/commission for realisation"
+     ],
+     "why": "Dissolution: bank takes land for loan, written-off laptop taken, partner's commission."
+    },
+    {
+     "order": 3,
+     "id": "RTP Jan 2025 Q14",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-01-p1.pdf",
+     "pages": [
+      12,
+      13,
+      38,
+      39,
+      40
+     ],
+     "marks": null,
+     "covers": [
+      "Realisation account",
+      "Garner v Murray - deficiency borne in capital ratio",
+      "Garner v Murray - solvent partner with debit capital excluded",
+      "Advance to partner / overdrawn capital on dissolution",
+      "Capital reserve vs general reserve on dissolution",
+      "Unrecorded liability paid on dissolution",
+      "Realisation expenses"
+     ],
+     "unique": [
+      "Garner v Murray - deficiency borne in capital ratio",
+      "Garner v Murray - solvent partner with debit capital excluded",
+      "Advance to partner / overdrawn capital on dissolution",
+      "Capital reserve vs general reserve on dissolution"
+     ],
+     "why": "Garner v Murray with overdrawn capitals and capital reserve vs general reserve."
+    },
+    {
+     "order": 4,
+     "id": "MTP Model Test Paper 4 Q4(a)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      33,
+      34,
+      543,
+      544
+     ],
+     "marks": 8,
+     "covers": [
+      "Piecemeal distribution - maximum loss method",
+      "Piecemeal - secured loan and partner's loan paid first",
+      "Piecemeal - provision for estimated realisation expenses"
+     ],
+     "unique": [
+      "Piecemeal distribution - maximum loss method",
+      "Piecemeal - secured loan and partner's loan paid first",
+      "Piecemeal - provision for estimated realisation expenses"
+     ],
+     "why": "Piecemeal distribution (maximum loss) with partner's loan and provision for estimated expenses."
+    },
+    {
+     "order": 5,
+     "id": "RTP Jan 2026 Q13",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2026-01-p1.pdf",
+     "pages": [
+      11,
+      12,
+      32,
+      33,
+      34
+     ],
+     "marks": null,
+     "covers": [
+      "Realisation account",
+      "Garner v Murray - deficiency borne in capital ratio",
+      "Unrecorded liability paid on dissolution",
+      "Partner takes over spouse's loan",
+      "Advance to partner / overdrawn capital on dissolution",
+      "Creditors paid at discount",
+      "Realisation expenses"
+     ],
+     "unique": [
+      "Partner takes over spouse's loan"
+     ],
+     "why": "Garner v Murray with unrecorded purchases, partner taking over spouse's loan, advance to partner."
+    },
+    {
+     "order": 6,
+     "id": "RTP May 2026 Q13",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2026-05-p1.pdf",
+     "pages": [
+      11,
+      12,
+      34,
+      35
+     ],
+     "marks": null,
+     "covers": [
+      "Realisation account",
+      "Goodwill realised on dissolution",
+      "Creditor accepts asset in (part) settlement",
+      "Unrecorded asset realised on dissolution",
+      "Fully written-off asset taken over by partner",
+      "Unrecorded liability paid on dissolution"
+     ],
+     "unique": [
+      "Goodwill realised on dissolution"
+     ],
+     "why": "Dissolution where goodwill is realised; creditors take stock; written-off and unrecorded assets taken by partners."
+    },
+    {
+     "order": 7,
+     "id": "RTP June 2024 Q12",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2024-06-p1.pdf",
+     "pages": [
+      10,
+      30,
+      31
+     ],
+     "marks": null,
+     "covers": [
+      "Piecemeal distribution - maximum loss method",
+      "Piecemeal - secured loan and partner's loan paid first",
+      "Piecemeal - insolvent partner"
+     ],
+     "unique": [
+      "Piecemeal - insolvent partner"
+     ],
+     "why": "Maximum loss method with an insolvent partner."
+    },
+    {
+     "order": 8,
+     "id": "SM Unit 6 TYK Q3",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u6.pdf",
+     "pages": [
+      41,
+      42,
+      46,
+      47,
+      48
+     ],
+     "marks": null,
+     "covers": [
+      "Realisation account",
+      "Realisation expenses borne partly by a partner",
+      "Bills payable discharged before due at discount",
+      "Creditor accepts asset in (part) settlement",
+      "Secured loan settled by transfer of asset (balance received)",
+      "Asset taken over by partner on dissolution",
+      "Partner's loan on dissolution"
+     ],
+     "unique": [
+      "Realisation expenses borne partly by a partner",
+      "Bills payable discharged before due at discount",
+      "Partner's loan on dissolution"
+     ],
+     "why": "Expenses partly borne by a partner; bills payable retired early at discount; loan settled by asset + cash."
+    },
+    {
+     "order": 9,
+     "id": "SM Unit 6 Illustration 9",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u6.pdf",
+     "pages": [
+      35,
+      36,
+      37
+     ],
+     "marks": null,
+     "covers": [
+      "LLP dissolution",
+      "Realisation account",
+      "Current accounts closed to capital on dissolution",
+      "Bad debts recovered on dissolution",
+      "Asset taken over by partner on dissolution",
+      "Unrecorded asset realised on dissolution",
+      "Unrecorded liability paid on dissolution"
+     ],
+     "unique": [
+      "LLP dissolution",
+      "Current accounts closed to capital on dissolution",
+      "Bad debts recovered on dissolution"
+     ],
+     "why": "LLP dissolution; current accounts closed to capital; bad debts recovered."
+    },
+    {
+     "order": 10,
+     "id": "SM Unit 6 Illustration 4",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u6.pdf",
+     "pages": [
+      21,
+      22,
+      23
+     ],
+     "marks": null,
+     "covers": [
+      "Realisation account",
+      "Creditor accepts asset in (part) settlement",
+      "JLP surrendered on dissolution (not in books)",
+      "Garner v Murray - deficiency borne in capital ratio",
+      "Partial recovery from insolvent partner's estate",
+      "Advance to partner / overdrawn capital on dissolution"
+     ],
+     "unique": [
+      "JLP surrendered on dissolution (not in books)",
+      "Partial recovery from insolvent partner's estate"
+     ],
+     "why": "Partial dividend from insolvent partner's estate; unrecorded JLP surrendered."
+    },
+    {
+     "order": 11,
+     "id": "SM Unit 6 Illustration 8",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u6.pdf",
+     "pages": [
+      32,
+      33,
+      34
+     ],
+     "marks": null,
+     "covers": [
+      "Piecemeal distribution - highest relative capital method",
+      "Piecemeal - provision for estimated realisation expenses"
+     ],
+     "unique": [
+      "Piecemeal distribution - highest relative capital method"
+     ],
+     "why": "Only question on highest relative capital method."
+    },
+    {
+     "order": 12,
+     "id": "SM Unit 6 Illustration 3",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch10-u6.pdf",
+     "pages": [
+      19,
+      20,
+      21
+     ],
+     "marks": null,
+     "covers": [
+      "Insolvency - private estate vs firm's debts (both partners)"
+     ],
+     "unique": [
+      "Insolvency - private estate vs firm's debts (both partners)"
+     ],
+     "why": "Both partners' private estates (Sec 49) - insolvency of all partners."
+    }
+   ],
+   "dropped": [
+    {
+     "id": "RTP Sep 2026 Q14",
+     "covered_by": [
+      "MTP Model Test Paper 4 Q4(a)"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 7 Q3(a)",
+     "covered_by": [
+      "PYQ 2024-06 Q3b",
+      "RTP Jan 2025 Q14"
+     ]
+    },
+    {
+     "id": "RTP May 2025 Q14",
+     "covered_by": [
+      "PYQ 2024-06 Q3b",
+      "RTP May 2026 Q13",
+      "PYQ 2026-09 Q4a"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 1 Q4(a)",
+     "covered_by": [
+      "MTP Model Test Paper 4 Q4(a)"
+     ]
+    },
+    {
+     "id": "MTP Model Test Paper 2 Q4(a)",
+     "covered_by": [
+      "PYQ 2024-06 Q3b"
+     ]
+    },
+    {
+     "id": "SM Unit 6 Illustration 2",
+     "covered_by": [
+      "PYQ 2024-06 Q3b",
+      "RTP Jan 2025 Q14",
+      "SM Unit 6 Illustration 4",
+      "SM Unit 6 Illustration 9"
+     ]
+    },
+    {
+     "id": "SM Unit 6 Illustration 6",
+     "covered_by": [
+      "MTP Model Test Paper 4 Q4(a)",
+      "RTP June 2024 Q12"
+     ]
+    },
+    {
+     "id": "SM Unit 6 TYK Q2",
+     "covered_by": [
+      "PYQ 2024-06 Q3b",
+      "RTP Jan 2025 Q14",
+      "SM Unit 6 Illustration 9"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Refund of premium on dissolution before expiry of fixed term - SM 6.3.1 / TYK theory only"
+   ],
+   "theory_only": [
+    "Garner v Murray - insolvency loss in capital ratio (PYQ 2026-05 Q1a.ii T/F, also tested practically)",
+    "LLP winding up by Tribunal - five consecutive years default (PYQ 2026-01 Q1a.v T/F)",
+    "Circumstances where Garner v Murray does not apply (SM theory)"
+   ]
+  }
+ ],
+ "tags": [
+  "Advance to partner / overdrawn capital on dissolution",
+  "Asset taken over by partner on dissolution",
+  "Asset taken over by retiring partner",
+  "Bad debts recovered on dissolution",
+  "Bills payable discharged before due at discount",
+  "Capital reserve vs general reserve on dissolution",
+  "Capitals made proportionate - cash brought in/withdrawn",
+  "Capitals readjusted to new PSR via current accounts",
+  "Change in PSR - reserves & revaluation by single adjusting entry",
+  "Commission on profits - sequential appropriation",
+  "Contingent liability on bills discounted provided",
+  "Continuing partners bring cash to adjust capitals",
+  "Creditor accepts asset in (part) settlement",
+  "Creditors paid at discount",
+  "Current accounts closed to capital on dissolution",
+  "Debtors - bad debts on realisation",
+  "Deceased credited with profit/interest up to year-end following death",
+  "Deceased partner's dues kept as loan with interest",
+  "Effective (weighted) capital ratio",
+  "Employees' provident fund liability revalued",
+  "Existing goodwill written off",
+  "Fictitious asset (advertisement expenditure) written off",
+  "Fixed capitals with current accounts",
+  "Fully written-off asset taken over by partner",
+  "Funds & reserves (IFF, PF) on dissolution",
+  "Garner v Murray - deficiency borne in capital ratio",
+  "Garner v Murray - solvent partner with debit capital excluded",
+  "Goodwill - annuity method",
+  "Goodwill - average capital employed (from closing capitals, profit, drawings)",
+  "Goodwill - average profit x years' purchase",
+  "Goodwill - capital employed = total assets - outside liabilities",
+  "Goodwill - capitalisation of average profit",
+  "Goodwill - deduct partners'/proprietor's remuneration and/or interest on capital",
+  "Goodwill - loss year in average",
+  "Goodwill - normal profits (exclude abnormal items)",
+  "Goodwill - normal rate = market rate + risk premium",
+  "Goodwill - profits of broken periods on death (time apportionment)",
+  "Goodwill - rectify past profits for errors",
+  "Goodwill - successive reconstitutions not recorded, single net entry",
+  "Goodwill - super profit x years' purchase",
+  "Goodwill - weighted average profit",
+  "Goodwill adjusted through capital accounts (no goodwill A/c)",
+  "Goodwill brought in cash - credited in sacrificing ratio",
+  "Goodwill brought in cash and withdrawn by old partners",
+  "Goodwill not brought - adjusted through capital accounts",
+  "Goodwill not brought - debited to new partner's current account",
+  "Goodwill on change in PSR among existing partners (sacrifice/gain)",
+  "Goodwill paid privately (no entry in books)",
+  "Goodwill realised on dissolution",
+  "Guarantee - new partner's share in excess of former salary/commission borne by one partner",
+  "Guarantee of minimum profit - by firm",
+  "Guarantee of minimum profit - by some partners in agreed ratio",
+  "Guarantee of minimum profit - personally by one partner",
+  "Hidden goodwill (inferred from new partner's capital)",
+  "Insolvency - private estate vs firm's debts (both partners)",
+  "Interest on capital",
+  "Interest on capital - additions/withdrawals during year",
+  "Interest on capital till date of death",
+  "Interest on drawings - dates not given (6 months)",
+  "Interest on drawings - even withdrawals (month/quarter, beginning/end)",
+  "Interest on drawings - unequal amounts on different dates",
+  "Interest on partner's loan @6% (no deed)",
+  "Investment fluctuation fund",
+  "JLP account maintained at surrender value (ledger over years)",
+  "JLP proceeds on death credited to all partners",
+  "JLP shown at surrender value (excess written off)",
+  "JLP surrendered - proceeds credited",
+  "JLP surrendered on dissolution (not in books)",
+  "LLP dissolution",
+  "LLP reconstitution",
+  "Liability paid by a partner personally (unrecorded)",
+  "Memorandum revaluation (book values unchanged)",
+  "New PSR - new partner acquires share from specified partners",
+  "No partnership deed - Sec 13 rules (equal share, no salary/IoC)",
+  "Outgoing partner's goodwill debited to gaining partners",
+  "Part payment to executors - balance in executor's account",
+  "Partial recovery from insolvent partner's estate",
+  "Partner takes over spouse's loan",
+  "Partner's loan on dissolution",
+  "Partner's remuneration/commission for realisation",
+  "Partner's salary",
+  "Past adjustments - opening capital derived from closing capital",
+  "Past adjustments - single adjusting entry",
+  "Past expense (premium undercharged) adjusted at death",
+  "Piecemeal - insolvent partner",
+  "Piecemeal - provision for estimated realisation expenses",
+  "Piecemeal - secured loan and partner's loan paid first",
+  "Piecemeal distribution - highest relative capital method",
+  "Piecemeal distribution - maximum loss method",
+  "Profit till date of death - average profit basis",
+  "Profit till date of death - previous year's profit increased by %",
+  "Profit till date of death - time basis on current year's profit",
+  "Profits partly carried to reserve by deed",
+  "Realisation account",
+  "Realisation expenses",
+  "Realisation expenses borne partly by a partner",
+  "Rectification of draft profit before appropriation (partner's private expenses as drawings)",
+  "Reopening prior-year P&L - bonus and retrospective PSR change",
+  "Reserve for discount on creditors",
+  "Reserves/accumulated profits distributed in old ratio",
+  "Retiring partner's dues - instalments/bill of exchange",
+  "Retiring partner's dues - part cash, balance as loan",
+  "Retiring partner's dues retained as capital of incoming partner",
+  "Revaluation - bad debts written off plus provision",
+  "Revaluation - liability written back",
+  "Revaluation - provision for doubtful debts",
+  "Revaluation - unrecorded/outstanding liability provided",
+  "Revaluation account (assets/liabilities revalued)",
+  "Sacrificing ratio from given new PSR",
+  "Secured loan settled by transfer of asset (balance received)",
+  "Separate life policies - deceased's policy plus surrender value of others",
+  "Simultaneous retirement and admission",
+  "Surplus cash used to repay bank overdraft",
+  "Total capital unchanged - continuing partners' capitals in new PSR",
+  "Transfer to reserve - % of divisible profit",
+  "Transfer to reserve after charging such reserve",
+  "Unrecorded asset brought into account at reconstitution",
+  "Unrecorded asset realised on dissolution",
+  "Unrecorded liability discovered at death",
+  "Unrecorded liability paid on dissolution",
+  "Workmen compensation reserve - partial liability"
+ ],
+ "method_note": "Pool = all practical ch.10 PYQs (Nov 2022-Sep 2026), all RTP/MTP partnership practicals, and SM illustrations/TYK. Greedy minimum cover computed chapter-wide (a tag covered by a question in any unit counts as covered), in tiers PYQ > RTP/MTP > SM; within a tier the question adding most new tags first, ties by total tags then recency. 'unique' = tags new at the moment the question was picked. Each question is listed under the unit of its main topic. 'pages' lists the exact PDF pages (1-based) holding the question and its ICAI answer."
+}

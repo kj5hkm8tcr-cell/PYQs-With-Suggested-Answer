@@ -1,0 +1,1316 @@
+{
+ "chapter": "Chapter 7 - Preparation of Final Accounts of Sole Proprietors (SM May 2027 edition)",
+ "units": [
+  {
+   "unit": "Unit 1: Final Accounts of Non-Manufacturing Entities",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2026-09 Q4b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/95040bos-accounting061126.pdf",
+     "pages": [
+      26,
+      27,
+      29,
+      30,
+      31
+     ],
+     "marks": 10,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Closing stock at lower of cost and NRV",
+      "Bad debts in trial balance",
+      "Bad debts recovered",
+      "Depreciation on fixed assets",
+      "Abnormal loss - stock destroyed by fire with insurance claim",
+      "Goods sent on approval not yet approved",
+      "Goods-in-transit (invoice recorded, goods not received)",
+      "Manager's commission on net profit after charging commission",
+      "Interest on capital (incl. additional capital introduced mid-year)",
+      "Interest on drawings"
+     ],
+     "unique": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Closing stock at lower of cost and NRV",
+      "Bad debts in trial balance",
+      "Bad debts recovered",
+      "Depreciation on fixed assets",
+      "Abnormal loss - stock destroyed by fire with insurance claim",
+      "Goods sent on approval not yet approved",
+      "Goods-in-transit (invoice recorded, goods not received)",
+      "Manager's commission on net profit after charging commission",
+      "Interest on capital (incl. additional capital introduced mid-year)",
+      "Interest on drawings"
+     ],
+     "why": "Latest and richest past paper: NRV stock, fire loss with claim, goods on approval, goods-in-transit, interest on capital/drawings, manager's commission after charge",
+     "question_pages": [
+      26,
+      27
+     ],
+     "answer_pages": [
+      29,
+      31
+     ]
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2025-01 Q3a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/84881bos68361-p1.pdf",
+     "pages": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "marks": 15,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Outstanding expenses",
+      "Accrued income - interest on investments/deposits (incl. part-year)",
+      "Bad debts in trial balance",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Depreciation on fixed assets",
+      "Depreciation on mid-year additions (time basis)",
+      "Capital item wrongly debited to purchases",
+      "Interest on loan outstanding (loan taken during the year)",
+      "Proprietor's life insurance premium - drawings",
+      "Unrecorded sales returns included in closing stock"
+     ],
+     "unique": [
+      "Outstanding expenses",
+      "Accrued income - interest on investments/deposits (incl. part-year)",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Depreciation on mid-year additions (time basis)",
+      "Capital item wrongly debited to purchases",
+      "Interest on loan outstanding (loan taken during the year)",
+      "Proprietor's life insurance premium - drawings",
+      "Unrecorded sales returns included in closing stock"
+     ],
+     "why": "Accruals set: unrecorded sales return in stock, furniture in purchases with 3-month depreciation, loan interest outstanding, accrued interest on investments/deposits, life-insurance drawings",
+     "question_pages": [
+      9,
+      11
+     ],
+     "answer_pages": [
+      12,
+      14
+     ]
+    },
+    {
+     "order": 3,
+     "id": "PYQ 2026-01 Q4b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/91195bos-aps4356-sa-fnd-p1.pdf",
+     "pages": [
+      19,
+      20,
+      23,
+      24,
+      25
+     ],
+     "marks": 10,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Closing stock derived from bank overdraft against hypothecation (margin)",
+      "Bad debts in trial balance",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Provision for discount on debtors (on debtors net of PDD)",
+      "Existing provision for discount on debtors adjusted",
+      "Bad debts recovered",
+      "Depreciation on fixed assets",
+      "Abnormal loss - stock destroyed by fire with insurance claim",
+      "Goods distributed as free samples"
+     ],
+     "unique": [
+      "Closing stock derived from bank overdraft against hypothecation (margin)",
+      "Provision for discount on debtors (on debtors net of PDD)",
+      "Existing provision for discount on debtors adjusted",
+      "Goods distributed as free samples"
+     ],
+     "why": "Adds closing stock from overdraft hypothecation, free samples, provision for discount adjusting an existing provision",
+     "question_pages": [
+      19,
+      20
+     ],
+     "answer_pages": [
+      23,
+      25
+     ]
+    },
+    {
+     "order": 4,
+     "id": "PYQ 2023-12 Q4a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/79518bos63498.pdf",
+     "pages": [
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "marks": 15,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Prepaid expenses (incl. insurance/rent paid beyond year-end)",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Depreciation on fixed assets",
+      "Depreciation on mid-year additions (time basis)",
+      "Capital item wrongly debited to purchases",
+      "Proprietor's life insurance premium - drawings",
+      "Unrecorded sales returns included in closing stock",
+      "Set-off of debtor and creditor balances of the same party"
+     ],
+     "unique": [
+      "Prepaid expenses (incl. insurance/rent paid beyond year-end)",
+      "Set-off of debtor and creditor balances of the same party"
+     ],
+     "why": "Adds debtor-creditor set-off and prepaid insurance for a period running past year-end",
+     "question_pages": [
+      13,
+      14
+     ],
+     "answer_pages": [
+      15,
+      17
+     ]
+    },
+    {
+     "order": 5,
+     "id": "PYQ 2024-09 Q3a",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/83377bos67402-cp1.pdf",
+     "pages": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "marks": 10,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Outstanding expenses",
+      "Bad debts in trial balance",
+      "Further bad debts written off (outside trial balance)",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Provision for discount on debtors (on debtors net of PDD)",
+      "Depreciation on fixed assets",
+      "Capital item wrongly debited to purchases"
+     ],
+     "unique": [
+      "Further bad debts written off (outside trial balance)"
+     ],
+     "why": "Adds further bad debts written off through the provision account before raising PDD",
+     "question_pages": [
+      8,
+      9
+     ],
+     "answer_pages": [
+      10,
+      13
+     ]
+    },
+    {
+     "order": 6,
+     "id": "MTP Jun 2023 Series I Q4(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/mtp-2023-06-s1-q.pdf",
+     "pages": [
+      4
+     ],
+     "marks": 12,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Closing stock derived from bank overdraft against hypothecation (margin)",
+      "Bad debts in trial balance",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Provision for discount on debtors (on debtors net of PDD)",
+      "Existing provision for discount on debtors adjusted",
+      "Bad debts recovered",
+      "Depreciation on fixed assets",
+      "Goods withdrawn / personal purchases by proprietor - drawings",
+      "Goods distributed as free samples",
+      "Rectification - sales returns in purchases / purchase returns in sales",
+      "Rectification - wages for machinery installation capitalised"
+     ],
+     "unique": [
+      "Goods withdrawn / personal purchases by proprietor - drawings",
+      "Rectification - sales returns in purchases / purchase returns in sales",
+      "Rectification - wages for machinery installation capitalised"
+     ],
+     "why": "Rectification-led final accounts: returns misposted, goods for own use, installation wages capitalised (richest of the Mapple/Chauhan/Shyam family)",
+     "question_pages": [
+      4
+     ],
+     "answer_pages": [
+      5,
+      7
+     ],
+     "answer_source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/mtp-2023-06-s1-a.pdf",
+     "answer_pages_in_answer_pdf": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "order": 7,
+     "id": "RTP Jan 2027 Q10",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2027-01-p1.pdf",
+     "pages": [
+      6,
+      7,
+      8,
+      25,
+      26,
+      27,
+      28
+     ],
+     "marks": null,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Outstanding expenses",
+      "Prepaid expenses (incl. insurance/rent paid beyond year-end)",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Depreciation on fixed assets",
+      "Abnormal loss after balance sheet date - no adjustment",
+      "Goods withdrawn / personal purchases by proprietor - drawings",
+      "Goods distributed to employees (staff welfare)",
+      "GST - CGST/SGST input and output set-off, balance in Balance Sheet",
+      "GST - reversal of input tax credit on goods withdrawn / distributed"
+     ],
+     "unique": [
+      "Abnormal loss after balance sheet date - no adjustment",
+      "Goods distributed to employees (staff welfare)",
+      "GST - CGST/SGST input and output set-off, balance in Balance Sheet",
+      "GST - reversal of input tax credit on goods withdrawn / distributed"
+     ],
+     "why": "GST in final accounts: ITC reversal on drawings and staff-welfare goods, fire after balance-sheet date",
+     "question_pages": [
+      6,
+      8
+     ],
+     "answer_pages": [
+      25,
+      28
+     ]
+    },
+    {
+     "order": 8,
+     "id": "RTP Sep 2026 Q9",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2026-09-p1.pdf",
+     "pages": [
+      7,
+      8,
+      27,
+      28,
+      29
+     ],
+     "marks": null,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Outstanding expenses",
+      "Bad debts in trial balance",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Provision for discount on debtors (on debtors net of PDD)",
+      "Existing provision for discount on debtors adjusted",
+      "Bad debts recovered",
+      "Depreciation on fixed assets",
+      "Manager's commission on net profit after charging commission",
+      "Loan balance missing - derived from interest"
+     ],
+     "unique": [
+      "Loan balance missing - derived from interest"
+     ],
+     "why": "Only question where the loan balance is derived from interest @8% (ICAI answer)",
+     "question_pages": [
+      7,
+      8
+     ],
+     "answer_pages": [
+      27,
+      29
+     ]
+    },
+    {
+     "order": 9,
+     "id": "RTP Jun 2023 Q12",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2023-06-oldscheme-p1.pdf",
+     "pages": [
+      6,
+      7,
+      8,
+      21,
+      22,
+      23
+     ],
+     "marks": null,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Unused stationery carried forward",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Provision for discount on debtors (on debtors net of PDD)",
+      "Depreciation on fixed assets",
+      "Goods withdrawn / personal purchases by proprietor - drawings",
+      "Interest on loan outstanding (loan taken during the year)",
+      "Set-off of debtor and creditor balances of the same party",
+      "Omitted credit purchase invoice"
+     ],
+     "unique": [
+      "Unused stationery carried forward",
+      "Omitted credit purchase invoice"
+     ],
+     "why": "Adds unused stationery carried forward and omitted credit purchase invoice (with Balance Sheet)",
+     "question_pages": [
+      6,
+      8
+     ],
+     "answer_pages": [
+      21,
+      23
+     ]
+    },
+    {
+     "order": 10,
+     "id": "RTP Sep 2025 Q9",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-09-p1.pdf",
+     "pages": [
+      6,
+      7,
+      8,
+      24,
+      25
+     ],
+     "marks": null,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Prepaid expenses (incl. insurance/rent paid beyond year-end)",
+      "Accrued income - interest on investments/deposits (incl. part-year)",
+      "Depreciation on fixed assets",
+      "Depreciation on mid-year additions (time basis)",
+      "Unrecorded purchase whose goods are included in closing stock",
+      "Rectification - bank withdrawal debited to drawings but used for business expenses",
+      "Rectification via suspense - purchase returns entered in sales returns journal"
+     ],
+     "unique": [
+      "Unrecorded purchase whose goods are included in closing stock",
+      "Rectification - bank withdrawal debited to drawings but used for business expenses",
+      "Rectification via suspense - purchase returns entered in sales returns journal"
+     ],
+     "why": "Rectification before final accounts: drawings used for business, unrecorded purchase in stock, suspense entry, 17-month rent",
+     "question_pages": [
+      6,
+      8
+     ],
+     "answer_pages": [
+      24,
+      25
+     ]
+    },
+    {
+     "order": 11,
+     "id": "MTP 2025 Model Test Paper 7 Q3(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      55,
+      56,
+      585,
+      586
+     ],
+     "marks": 8,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Bad debts in trial balance",
+      "Depreciation on fixed assets",
+      "GST - CGST/SGST input and output set-off, balance in Balance Sheet",
+      "GST - IGST output set off against CGST/SGST input credit"
+     ],
+     "unique": [
+      "GST - IGST output set off against CGST/SGST input credit"
+     ],
+     "why": "Only question where output IGST is set off against CGST/SGST input credit",
+     "question_pages": [
+      55,
+      56
+     ],
+     "answer_pages": [
+      585,
+      586
+     ]
+    },
+    {
+     "order": 12,
+     "id": "RTP May 2025 Q9",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-05-p1.pdf",
+     "pages": [
+      6,
+      7,
+      26,
+      27
+     ],
+     "marks": null,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Outstanding expenses",
+      "Depreciation on fixed assets",
+      "Final accounts from narrative transactions (capital vs revenue, loan principal vs interest, bank balance derived)"
+     ],
+     "unique": [
+      "Final accounts from narrative transactions (capital vs revenue, loan principal vs interest, bank balance derived)"
+     ],
+     "why": "Final accounts built from narrative transactions (renovation capitalised, loan instalments split, security deposit, bank balance derived)",
+     "question_pages": [
+      6,
+      7
+     ],
+     "answer_pages": [
+      26,
+      27
+     ]
+    },
+    {
+     "order": 13,
+     "id": "MTP 2025 Model Test Paper 4 Q5(b)(i)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      35,
+      546
+     ],
+     "marks": 5,
+     "covers": [
+      "Income received in advance (advance from customers)"
+     ],
+     "unique": [
+      "Income received in advance (advance from customers)"
+     ],
+     "why": "Only question on income received in advance (advance from customers)",
+     "question_pages": [
+      35,
+      35
+     ],
+     "answer_pages": [
+      546,
+      546
+     ]
+    },
+    {
+     "order": 14,
+     "id": "MTP 2025 Model Test Paper 6 Q4(b)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      49,
+      573
+     ],
+     "marks": 5,
+     "covers": [
+      "Salaries paid one month in arrears - charged vs paid vs outstanding"
+     ],
+     "unique": [
+      "Salaries paid one month in arrears - charged vs paid vs outstanding"
+     ],
+     "why": "Salaries paid one month in arrears - expense vs cash paid vs outstanding",
+     "question_pages": [
+      49,
+      49
+     ],
+     "answer_pages": [
+      573,
+      573
+     ]
+    },
+    {
+     "order": 15,
+     "id": "MTP 2025 Model Test Paper 1 Q5(b)(i)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      11,
+      502,
+      503
+     ],
+     "marks": 5,
+     "covers": [
+      "Closing entries in journal proper"
+     ],
+     "unique": [
+      "Closing entries in journal proper"
+     ],
+     "why": "Only exam-style question on closing entries in the journal proper",
+     "question_pages": [
+      11,
+      11
+     ],
+     "answer_pages": [
+      502,
+      503
+     ]
+    },
+    {
+     "order": 16,
+     "id": "SM Unit 1 TYK Q1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch7-u1.pdf",
+     "pages": [
+      71,
+      72,
+      73,
+      77,
+      78,
+      79
+     ],
+     "marks": null,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Outstanding expenses",
+      "Accrued income - interest on investments/deposits (incl. part-year)",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Depreciation on fixed assets",
+      "Depreciation on mid-year additions (time basis)",
+      "Capital item wrongly debited to purchases",
+      "Interest on loan outstanding (loan taken during the year)",
+      "Loan raised at year-end - no interest for the year",
+      "Unrecorded sales returns included in closing stock",
+      "Set-off of debtor and creditor balances of the same party"
+     ],
+     "unique": [
+      "Loan raised at year-end - no interest for the year"
+     ],
+     "why": "Only SM practical with a loan raised on the last day (interest only on opening loan)",
+     "question_pages": [
+      71,
+      73
+     ],
+     "answer_pages": [
+      77,
+      79
+     ]
+    },
+    {
+     "order": 17,
+     "id": "SM Unit 1 Illustration 13",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch7-u1.pdf",
+     "pages": [
+      50,
+      51,
+      52,
+      53,
+      54
+     ],
+     "marks": null,
+     "covers": [
+      "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+      "Outstanding expenses",
+      "Prepaid expenses (incl. insurance/rent paid beyond year-end)",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Depreciation on fixed assets",
+      "Capital item wrongly debited to purchases",
+      "Sale of fixed asset wrongly credited to sales",
+      "Interest on loan outstanding (loan taken during the year)",
+      "Proprietor's life insurance premium - drawings"
+     ],
+     "unique": [
+      "Sale of fixed asset wrongly credited to sales"
+     ],
+     "why": "Only question where sale proceeds of a fixed asset were credited to Sales",
+     "question_pages": [
+      50,
+      51
+     ],
+     "answer_pages": [
+      51,
+      54
+     ]
+    },
+    {
+     "order": 18,
+     "id": "SM Unit 1 Illustration 8",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch7-u1.pdf",
+     "pages": [
+      41,
+      42
+     ],
+     "marks": null,
+     "covers": [
+      "Outstanding expenses",
+      "Prepaid expenses (incl. insurance/rent paid beyond year-end)",
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Depreciation on fixed assets",
+      "Revision of net profit for omitted adjustments; Balance Sheet from opening position"
+     ],
+     "unique": [
+      "Revision of net profit for omitted adjustments; Balance Sheet from opening position"
+     ],
+     "why": "Profit revised for forgotten outstanding/prepaid items and Balance Sheet built from opening position",
+     "question_pages": [
+      41,
+      41
+     ],
+     "answer_pages": [
+      42,
+      42
+     ]
+    },
+    {
+     "order": 19,
+     "id": "SM Unit 1 Illustration 12",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch7-u1.pdf",
+     "pages": [
+      49
+     ],
+     "marks": null,
+     "covers": [
+      "Provision for doubtful debts - new provision vs existing provision",
+      "Opening entry (incl. provision for doubtful debts)"
+     ],
+     "unique": [
+      "Opening entry (incl. provision for doubtful debts)"
+     ],
+     "why": "Opening entry incl. provision for doubtful debts (no exam question)",
+     "question_pages": [
+      49,
+      49
+     ],
+     "answer_pages": [
+      49,
+      49
+     ]
+    },
+    {
+     "order": 20,
+     "id": "SM Unit 1 Illustration 1",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch7-u1.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "marks": null,
+     "covers": [
+      "Closing stock appearing in trial balance (COGS, payment to creditors)"
+     ],
+     "unique": [
+      "Closing stock appearing in trial balance (COGS, payment to creditors)"
+     ],
+     "why": "Practical on closing stock already in trial balance (examined in past papers only as True/False)",
+     "question_pages": [
+      12,
+      12
+     ],
+     "answer_pages": [
+      12,
+      13
+     ]
+    },
+    {
+     "order": 21,
+     "id": "SM Unit 1 Illustration 6",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch7-u1.pdf",
+     "pages": [
+      35
+     ],
+     "marks": null,
+     "covers": [
+      "Damaged goods sold below cost; closing stock via gross profit ratio"
+     ],
+     "unique": [
+      "Damaged goods sold below cost; closing stock via gross profit ratio"
+     ],
+     "why": "Damaged goods sold below cost with GP ratio deriving closing stock",
+     "question_pages": [
+      35,
+      35
+     ],
+     "answer_pages": [
+      35,
+      35
+     ]
+    },
+    {
+     "order": 22,
+     "id": "SM Unit 1 TYK Q5",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/sm/may2027-ch7-u1.pdf",
+     "pages": [
+      74,
+      81
+     ],
+     "marks": null,
+     "covers": [
+      "Manager's commission on net profit before charging commission",
+      "Missing figures in Trading / P&L account"
+     ],
+     "unique": [
+      "Manager's commission on net profit before charging commission",
+      "Missing figures in Trading / P&L account"
+     ],
+     "why": "Missing-figure P&L with manager's commission on profit before charging it",
+     "question_pages": [
+      74,
+      74
+     ],
+     "answer_pages": [
+      81,
+      81
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "id": "PYQ 2026-05 Q4b",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a"
+     ],
+     "note": ""
+    },
+    {
+     "id": "MTP 2025 Model Test Paper 5 Q3(a)",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a",
+      "PYQ 2026-01 Q4b",
+      "PYQ 2023-12 Q4a",
+      "MTP Jun 2023 Series I Q4(b)",
+      "RTP Jun 2023 Q12"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "RTP Sep 2024 Q9",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a",
+      "PYQ 2023-12 Q4a",
+      "RTP Sep 2025 Q9"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "RTP Nov 2022 Q13",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a",
+      "PYQ 2023-12 Q4a",
+      "RTP Sep 2025 Q9"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "RTP May 2026 Q9",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "RTP Jan 2026 Q9",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a",
+      "PYQ 2023-12 Q4a"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "RTP Dec 2023 Q13",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a",
+      "PYQ 2023-12 Q4a"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "MTP 2025 Model Test Paper 4 Q4(b)",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a",
+      "PYQ 2026-01 Q4b",
+      "MTP Jun 2023 Series I Q4(b)"
+     ],
+     "note": ""
+    },
+    {
+     "id": "MTP 2025 Model Test Paper 10 Q3(a)",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "PYQ 2025-01 Q3a",
+      "PYQ 2026-01 Q4b",
+      "PYQ 2024-09 Q3a"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "MTP 2025 Model Test Paper 4 Q5(b)(ii)",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 6 Q4(b)"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "MTP 2025 Model Test Paper 2 Q5(b)(i)",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 1 Q5(b)(i)"
+     ],
+     "note": "identical or near-identical question"
+    },
+    {
+     "id": "SM Unit 1 Illustration 10",
+     "covered_by": [
+      "PYQ 2026-09 Q4b",
+      "RTP Jan 2027 Q10",
+      "MTP 2025 Model Test Paper 7 Q3(b)",
+      "SM Unit 1 TYK Q1"
+     ],
+     "note": ""
+    },
+    {
+     "id": "SM Unit 1 Illustration 9",
+     "covered_by": [
+      "SM Unit 1 Illustration 12"
+     ],
+     "note": ""
+    }
+   ],
+   "sm_not_pooled": [
+    {
+     "id": "SM Unit 1 Illustration 2",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 1 Q5(b)(i)"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 3",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 1 Q5(b)(i)",
+      "PYQ 2026-09 Q4b"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 4",
+     "covered_by": [
+      "PYQ 2024-09 Q3a"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 5",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 1 Q5(b)(i)"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 7",
+     "covered_by": [
+      "PYQ 2026-09 Q4b"
+     ]
+    },
+    {
+     "id": "SM Unit 1 Illustration 11",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 7 Q3(b)"
+     ],
+     "note": "same as MTP 7 Q3(b) scaled"
+    },
+    {
+     "id": "SM Unit 1 Illustration 14",
+     "covered_by": [
+      "MTP Jun 2023 Series I Q4(b)"
+     ],
+     "note": "same as MTP Jun 2023 Q4(b) scaled"
+    },
+    {
+     "id": "SM Unit 1 Illustration 15",
+     "covered_by": [
+      "PYQ 2025-01 Q3a"
+     ],
+     "note": "identical to PYQ 2025-01 Q3a"
+    },
+    {
+     "id": "SM Unit 1 TYK Q2",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 6 Q4(b)"
+     ]
+    },
+    {
+     "id": "SM Unit 1 TYK Q3",
+     "covered_by": [
+      "PYQ 2026-09 Q4b"
+     ]
+    },
+    {
+     "id": "SM Unit 1 TYK Q4",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 4 Q5(b)(i)"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "Rebate allowed to customers (year-end rebate entry)",
+    "Income tax of a sole proprietor debited to capital/drawings",
+    "Goods used for construction of fixed assets, for repairs/maintenance, or given as donation",
+    "Personal benefit from firm's assets (e.g. use of firm's car) charged as drawings",
+    "Other provisions for uncertain losses (e.g. compensation for late delivery)",
+    "Closing stock to include goods with consignment agents; stock taken a few weeks before/after year-end adjusted to closing date (only in Ch 4 inventory questions, not Ch 7)"
+   ],
+   "theory_only": [
+    "Closing stock appearing in the trial balance - True/False in PYQ 2024-06 Q1a.i, RTP Nov 2022 Q1, MTP 9 Q1(a)(i), MTP 7 Q1(a)(iii); practical only in SM Illustration 1",
+    "Limitations of financial statements - MTP 1 Q1(b), RTP Jan 2025 Q1(v)",
+    "Provision vs reserve / reserve fund - SM theory Q2 and Illustration 16 (classification only)",
+    "Provision for bad debts debited to P&L not debtors; salary paid in advance is an asset; drawings not an expense - RTP Jan 2027 Q1, RTP Sep 2024 Q1, RTP May 2025 Q1 (True/False)",
+    "Marshalling of balance sheet (liquidity vs permanence), trade vs cash discount, accrued vs outstanding terminology - SM text only"
+   ]
+  },
+  {
+   "unit": "Unit 2: Final Accounts of Manufacturing Entities",
+   "selected": [
+    {
+     "order": 1,
+     "id": "PYQ 2025-09 Q5b",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/89266bos-aps3012-fnd-p1.pdf",
+     "pages": [
+      24,
+      27,
+      28
+     ],
+     "marks": 5,
+     "covers": [
+      "Opening and closing work-in-progress",
+      "Direct wages contracted per unit incl. closing WIP",
+      "Hire charges of machinery per unit produced (direct expense)",
+      "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+      "Sale of scrap credited to Manufacturing A/c",
+      "Quantity columns (units/tonnes) in Manufacturing A/c"
+     ],
+     "unique": [
+      "Opening and closing work-in-progress",
+      "Direct wages contracted per unit incl. closing WIP",
+      "Hire charges of machinery per unit produced (direct expense)",
+      "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+      "Sale of scrap credited to Manufacturing A/c",
+      "Quantity columns (units/tonnes) in Manufacturing A/c"
+     ],
+     "why": "Contracted wages per ton incl. closing WIP, hire charges per ton, scrap, quantity columns",
+     "question_pages": [
+      24,
+      24
+     ],
+     "answer_pages": [
+      27,
+      28
+     ]
+    },
+    {
+     "order": 2,
+     "id": "PYQ 2024-06 Q5b.i",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/CA Foundation/Paper 1 - Accounting/81784bos65969-p1.pdf",
+     "pages": [
+      30,
+      31,
+      34
+     ],
+     "marks": 5,
+     "covers": [
+      "Raw material consumed (opening + purchases - returns - closing)",
+      "Opening and closing work-in-progress",
+      "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+      "Sale of scrap credited to Manufacturing A/c"
+     ],
+     "unique": [
+      "Raw material consumed (opening + purchases - returns - closing)"
+     ],
+     "why": "Adds full raw-material-consumed computation with purchase returns",
+     "question_pages": [
+      30,
+      31
+     ],
+     "answer_pages": [
+      34,
+      34
+     ]
+    },
+    {
+     "order": 3,
+     "id": "RTP Jan 2025 Q9",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2025-01-p1.pdf",
+     "pages": [
+      6,
+      7,
+      26,
+      27
+     ],
+     "marks": null,
+     "covers": [
+      "Raw material consumed (opening + purchases - returns - closing)",
+      "Opening and closing work-in-progress",
+      "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+      "Sale of scrap credited to Manufacturing A/c",
+      "Carriage/freight inwards on raw materials",
+      "Apportionment of common expenses between factory and office",
+      "Outstanding factory wages/rent",
+      "Manufacturing, Trading and P&L A/c with finished goods stocks",
+      "Provision for doubtful debts as % of sales",
+      "Factory vs office classification of expenses"
+     ],
+     "unique": [
+      "Carriage/freight inwards on raw materials",
+      "Apportionment of common expenses between factory and office",
+      "Outstanding factory wages/rent",
+      "Manufacturing, Trading and P&L A/c with finished goods stocks",
+      "Provision for doubtful debts as % of sales",
+      "Factory vs office classification of expenses"
+     ],
+     "why": "Full Manufacturing/Trading/P&L set: rent and lighting apportioned factory/office, outstanding wages, PDD as % of sales",
+     "question_pages": [
+      6,
+      7
+     ],
+     "answer_pages": [
+      26,
+      27
+     ]
+    },
+    {
+     "order": 4,
+     "id": "RTP Jun 2024 Q9",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/rtp/rtp-2024-06-p1.pdf",
+     "pages": [
+      6,
+      7,
+      8,
+      24,
+      25,
+      26
+     ],
+     "marks": null,
+     "covers": [
+      "Raw material consumed (opening + purchases - returns - closing)",
+      "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+      "Carriage/freight inwards on raw materials",
+      "Outstanding factory wages/rent",
+      "Manufacturing, Trading and P&L A/c with finished goods stocks",
+      "Balance Sheet of a manufacturer (raw material and finished goods stocks)",
+      "Factory vs office classification of expenses"
+     ],
+     "unique": [
+      "Balance Sheet of a manufacturer (raw material and finished goods stocks)"
+     ],
+     "why": "Adds the manufacturer's Balance Sheet (raw material and finished goods stocks); also accrued interest and loan interest",
+     "question_pages": [
+      6,
+      8
+     ],
+     "answer_pages": [
+      24,
+      26
+     ]
+    },
+    {
+     "order": 5,
+     "id": "MTP 2025 Model Test Paper 2 Q5(b)(ii)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      20,
+      21,
+      517
+     ],
+     "marks": 5,
+     "covers": [
+      "Raw material consumed (opening + purchases - returns - closing)",
+      "Opening and closing work-in-progress",
+      "Royalty on production (direct expense)",
+      "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+      "By-product credited to Manufacturing A/c"
+     ],
+     "unique": [
+      "Royalty on production (direct expense)",
+      "By-product credited to Manufacturing A/c"
+     ],
+     "why": "Royalty on production and by-product credited to Manufacturing A/c",
+     "question_pages": [
+      20,
+      21
+     ],
+     "answer_pages": [
+      517,
+      517
+     ]
+    },
+    {
+     "order": 6,
+     "id": "MTP 2025 Model Test Paper 3 Q3(a)",
+     "source_pdf": "/home/user/PYQs-With-Suggested-Answer/cache/sources-fnd-acc/mtp/model-test-papers-fnd-84774.pdf",
+     "pages": [
+      24,
+      25,
+      525,
+      526
+     ],
+     "marks": 10,
+     "covers": [
+      "Raw material consumed (opening + purchases - returns - closing)",
+      "Carriage/freight inwards on raw materials",
+      "Factory vs office classification of expenses",
+      "Revising Manufacturing / Raw Material / Creditors A/cs - missing figures, office items removed, omitted machinery depreciation"
+     ],
+     "unique": [
+      "Revising Manufacturing / Raw Material / Creditors A/cs - missing figures, office items removed, omitted machinery depreciation"
+     ],
+     "why": "Reconstructing Manufacturing/Raw Material/Creditors A/cs and removing office items",
+     "question_pages": [
+      24,
+      25
+     ],
+     "answer_pages": [
+      525,
+      526
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "id": "MTP 2025 Model Test Paper 1 Q5(b)(ii)",
+     "covered_by": [
+      "PYQ 2025-09 Q5b",
+      "PYQ 2024-06 Q5b.i"
+     ]
+    },
+    {
+     "id": "MTP 2025 Model Test Paper 8 Q5(b)",
+     "covered_by": [
+      "PYQ 2025-09 Q5b",
+      "PYQ 2024-06 Q5b.i",
+      "RTP Jan 2025 Q9"
+     ]
+    },
+    {
+     "id": "MTP 2025 Model Test Paper 9 Q5(b)(i)",
+     "covered_by": [
+      "PYQ 2025-09 Q5b",
+      "PYQ 2024-06 Q5b.i"
+     ]
+    }
+   ],
+   "sm_not_pooled": [
+    {
+     "id": "SM Unit 2 Illustration 1",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 2 Q5(b)(ii)"
+     ]
+    },
+    {
+     "id": "SM Unit 2 Illustration 2",
+     "covered_by": [
+      "PYQ 2025-09 Q5b"
+     ],
+     "note": "MTP 1 Q5(b)(ii) is the same question scaled"
+    },
+    {
+     "id": "SM Unit 2 Illustration 3",
+     "covered_by": [
+      "RTP Jan 2025 Q9",
+      "RTP Jun 2024 Q9"
+     ],
+     "note": "RTP Jan 2025 Q9 is the same question scaled"
+    },
+    {
+     "id": "SM Unit 2 TYK Q1",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 2 Q5(b)(ii)"
+     ],
+     "note": "identical figures"
+    },
+    {
+     "id": "SM Unit 2 TYK Q2",
+     "covered_by": [
+      "MTP 2025 Model Test Paper 3 Q3(a)"
+     ]
+    },
+    {
+     "id": "SM Unit 2 TYK Q3",
+     "covered_by": [
+      "RTP Jun 2024 Q9"
+     ]
+    }
+   ],
+   "untested_concepts": [
+    "FIFO assumption for closing finished-goods stock (closing stock taken as current-year production)",
+    "Output transferred to Trading A/c at market price to show profit on manufacture / production-linked bonus",
+    "Quantity reconciliation of finished goods in the Trading A/c (units sold = opening + manufactured - closing)"
+   ],
+   "theory_only": [
+    "Definition of overhead (indirect material + wages + expenses) - PYQ 2023-06 Q1a.vi (True/False)",
+    "By-product valued at NRV and credited to Manufacturing A/c, not Trading A/c - RTP Jun 2023 Q1(iv) True/False; practical only in MTP 2 Q5(b)(ii)",
+    "Purpose of Manufacturing A/c; direct vs indirect manufacturing expenses - SM theory questions and case-scenario MCQs",
+    "Annexure-I formats of non-corporate financial statements - SM says not part of syllabus"
+   ]
+  }
+ ],
+ "tags": [
+  "Trading A/c, P&L A/c and Balance Sheet from trial balance",
+  "Closing stock at lower of cost and NRV",
+  "Closing stock appearing in trial balance (COGS, payment to creditors)",
+  "Closing stock derived from bank overdraft against hypothecation (margin)",
+  "Outstanding expenses",
+  "Prepaid expenses (incl. insurance/rent paid beyond year-end)",
+  "Accrued income - interest on investments/deposits (incl. part-year)",
+  "Income received in advance (advance from customers)",
+  "Unused stationery carried forward",
+  "Bad debts in trial balance",
+  "Further bad debts written off (outside trial balance)",
+  "Provision for doubtful debts - new provision vs existing provision",
+  "Provision for discount on debtors (on debtors net of PDD)",
+  "Existing provision for discount on debtors adjusted",
+  "Bad debts recovered",
+  "Depreciation on fixed assets",
+  "Depreciation on mid-year additions (time basis)",
+  "Capital item wrongly debited to purchases",
+  "Sale of fixed asset wrongly credited to sales",
+  "Abnormal loss - stock destroyed by fire with insurance claim",
+  "Abnormal loss after balance sheet date - no adjustment",
+  "Goods sent on approval not yet approved",
+  "Goods-in-transit (invoice recorded, goods not received)",
+  "Goods withdrawn / personal purchases by proprietor - drawings",
+  "Goods distributed as free samples",
+  "Goods distributed to employees (staff welfare)",
+  "Manager's commission on net profit after charging commission",
+  "Manager's commission on net profit before charging commission",
+  "Interest on capital (incl. additional capital introduced mid-year)",
+  "Interest on drawings",
+  "Interest on loan outstanding (loan taken during the year)",
+  "Loan raised at year-end - no interest for the year",
+  "Loan balance missing - derived from interest",
+  "Proprietor's life insurance premium - drawings",
+  "Unrecorded sales returns included in closing stock",
+  "Set-off of debtor and creditor balances of the same party",
+  "Omitted credit purchase invoice",
+  "Unrecorded purchase whose goods are included in closing stock",
+  "Rectification - sales returns in purchases / purchase returns in sales",
+  "Rectification - wages for machinery installation capitalised",
+  "Rectification - bank withdrawal debited to drawings but used for business expenses",
+  "Rectification via suspense - purchase returns entered in sales returns journal",
+  "GST - CGST/SGST input and output set-off, balance in Balance Sheet",
+  "GST - IGST output set off against CGST/SGST input credit",
+  "GST - reversal of input tax credit on goods withdrawn / distributed",
+  "Final accounts from narrative transactions (capital vs revenue, loan principal vs interest, bank balance derived)",
+  "Salaries paid one month in arrears - charged vs paid vs outstanding",
+  "Closing entries in journal proper",
+  "Missing figures in Trading / P&L account",
+  "Damaged goods sold below cost; closing stock via gross profit ratio",
+  "Revision of net profit for omitted adjustments; Balance Sheet from opening position",
+  "Opening entry (incl. provision for doubtful debts)",
+  "Raw material consumed (opening + purchases - returns - closing)",
+  "Opening and closing work-in-progress",
+  "Direct wages contracted per unit incl. closing WIP",
+  "Hire charges of machinery per unit produced (direct expense)",
+  "Royalty on production (direct expense)",
+  "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+  "Sale of scrap credited to Manufacturing A/c",
+  "By-product credited to Manufacturing A/c",
+  "Quantity columns (units/tonnes) in Manufacturing A/c",
+  "Carriage/freight inwards on raw materials",
+  "Apportionment of common expenses between factory and office",
+  "Outstanding factory wages/rent",
+  "Manufacturing, Trading and P&L A/c with finished goods stocks",
+  "Provision for doubtful debts as % of sales",
+  "Balance Sheet of a manufacturer (raw material and finished goods stocks)",
+  "Factory vs office classification of expenses",
+  "Revising Manufacturing / Raw Material / Creditors A/cs - missing figures, office items removed, omitted machinery depreciation"
+ ]
+}

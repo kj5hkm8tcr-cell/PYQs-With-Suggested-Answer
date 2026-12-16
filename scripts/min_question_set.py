@@ -47,12 +47,18 @@ def main():
     doc.cover([chapter, "CA Foundation  |  Paper 1 Accounting",
                "Minimum question set with ICAI solutions",
                f"{total} questions cover every adjustment ICAI has examined or practised"])
-    segments = {}
+    segments, printed = {}, {}
     for unit in result["units"]:
         if not unit["selected"]:
             continue
         doc.heading(unit["unit"], outline_level=0, size=15)
         for q in unit["selected"]:
+            if q["id"] in printed:  # a question selected for two units is printed once
+                doc.heading(f"{q['order']}. {q['id']}", outline_level=1, size=12)
+                doc.note(f"Same question as {printed[q['id']]}: solve it once. Here it also covers: "
+                         + "; ".join(q.get("unique") or q.get("covers", [])), size=9.5)
+                continue
+            printed[q["id"]] = f"{unit['unit']}, No. {q['order']}"
             src = q["source_pdf"]
             if not Path(src).is_absolute():
                 src = str(ROOT / src)
@@ -75,14 +81,17 @@ def main():
                     for region in part["answer"]:
                         doc.region(src, *region)
                     continue
-            pages = q["pages"]  # every page needed (question pages, then solution pages)
+            # every page needed: the question pages, then the solution pages
+            ans_pdf = q.get("answer_source_pdf") or q.get("answer_pdf")
+            pages = list(q.get("page_list") or q["pages"])
+            if not ans_pdf:
+                pages += [x for x in q.get("answer_pages", []) if x not in pages]
             doc.label("ICAI QUESTION AND SOLUTION")
             whole_pages(doc, src, pages)
-            if q.get("answer_source_pdf"):  # answers printed in a separate ICAI file
-                ans = q["answer_source_pdf"]
-                ans = ans if Path(ans).is_absolute() else str(ROOT / ans)
+            if ans_pdf:  # answers printed in a separate ICAI file
+                ans = ans_pdf if Path(ans_pdf).is_absolute() else str(ROOT / ans_pdf)
                 doc.label("ICAI SOLUTION", highlight=True)
-                whole_pages(doc, ans, q.get("answer_pages_in_answer_pdf", []))
+                whole_pages(doc, ans, q.get("answer_pages_in_answer_pdf") or q.get("answer_pages", []))
     doc.save(out)
     print(f"wrote {out} ({total} questions)")
 
