@@ -9,3 +9,6 @@ cache/
 # repo until ICAI has given written permission to reproduce them; then
 # delete this line to commit them.
 Google Drive Upload/
+
+# Minimum question set books reproduce ICAI pages: share privately until ICAI permission
+analysis/minimum-question-sets/*.pdf
