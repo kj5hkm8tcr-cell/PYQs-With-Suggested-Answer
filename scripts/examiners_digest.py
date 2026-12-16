@@ -26,6 +26,15 @@ def att(a):
     return f"{NAMES.get(m, m)} {y}"
 
 
+def rating(item):
+    """ICAI's performance rating for the question, if the report gives one."""
+    r = item.get("performance")
+    if not r:
+        return ""
+    alone = "" if item.get("mistakes") else " <small>(no specific mistake named)</small>"
+    return f'<div class="rate">ICAI rating: <b>{e(r)}</b>{alone}</div>'
+
+
 def pills(types):
     return " ".join(f'<span class="pill" style="background:{TYPE_COLOUR.get(t, "#6F777E")}">{e(t)}</span>' for t in types or [])
 
@@ -48,7 +57,7 @@ def main():
         for a in sorted(p["attempts"], key=lambda a: a["attempt"], reverse=True):
             rows = "".join(
                 f"<tr><td class=q>{e(i.get('q', ''))}</td><td>{e(i.get('chapter', ''))}</td>"
-                f"<td><ul>{''.join(f'<li>{e(m)}</li>' for m in i.get('mistakes', []))}</ul>"
+                f"<td>{rating(i)}<ul>{''.join(f'<li>{e(m)}</li>' for m in i.get('mistakes', []))}</ul>"
                 + (f"<div class=adv>ICAI advice: {e(i['advice'])}</div>" if i.get("advice") else "")
                 + f"</td><td>{pills(i.get('type'))}</td></tr>"
                 for i in a["items"])
@@ -67,6 +76,7 @@ th {{ background: #E8EEF2; }} td.q {{ font-weight: bold; white-space: nowrap; }}
 td.c {{ text-align: center; }} td.na {{ color: #A3AEB6; }}
 tr {{ page-break-inside: avoid; }}
 ul {{ margin: 0; padding-left: 13pt; }} li {{ margin: 1pt 0; }}
+.rate {{ color: #55636E; margin-bottom: 2pt; }}
 .adv {{ color: #2B6A3A; margin-top: 2pt; font-style: italic; }}
 .pill {{ display: inline-block; color: #fff; border-radius: 6pt; padding: 0 5pt; font-size: 7.4pt; margin: 1pt 0; }}
 .rec {{ border: 1pt solid #E0B04A; background: #FFF6DD; border-radius: 4pt; padding: 5pt 9pt; }}
