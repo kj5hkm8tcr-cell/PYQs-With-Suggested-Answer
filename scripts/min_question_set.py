@@ -75,9 +75,14 @@ def main():
                     for region in part["answer"]:
                         doc.region(src, *region)
                     continue
-            first, last = q["pages"][0], q["pages"][-1]
-            doc.label(f"ICAI {('question and solution, pages ' + str(first) + '-' + str(last)) if last > first else 'page ' + str(first)}")
-            whole_pages(doc, src, range(first, last + 1))
+            pages = q["pages"]  # every page needed (question pages, then solution pages)
+            doc.label("ICAI QUESTION AND SOLUTION")
+            whole_pages(doc, src, pages)
+            if q.get("answer_source_pdf"):  # answers printed in a separate ICAI file
+                ans = q["answer_source_pdf"]
+                ans = ans if Path(ans).is_absolute() else str(ROOT / ans)
+                doc.label("ICAI SOLUTION", highlight=True)
+                whole_pages(doc, ans, q.get("answer_pages_in_answer_pdf", []))
     doc.save(out)
     print(f"wrote {out} ({total} questions)")
 
