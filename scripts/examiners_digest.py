@@ -96,7 +96,7 @@ Source: www.icai.org, Suggested Answers pages.</p>
     html_path = out.with_suffix(".html")
     html_path.write_text(doc)
     js = (f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();"
-          f"await p.goto('file://{html_path.resolve()}');await p.pdf({{path:{json.dumps(str(out.resolve()))},preferCSSPageSize:true,printBackground:true,"
+          f"await p.goto({json.dumps(html_path.resolve().as_uri())});await p.pdf({{path:{json.dumps(str(out.resolve()))},preferCSSPageSize:true,printBackground:true,"
           f"displayHeaderFooter:true,headerTemplate:'<span></span>',footerTemplate:'<div style=\"font-size:7pt;color:#777;width:100%;text-align:center\">"
           f"Examiners\\' Comments digest · <span class=pageNumber></span>/<span class=totalPages></span></div>'}});await b.close();}})();")
     subprocess.run(["node", "-e", js], check=True)

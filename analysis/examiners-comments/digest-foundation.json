@@ -1,0 +1,988 @@
+{
+ "papers": [
+  {
+   "paper": "Foundation Paper 1 Accounting",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "True/False with reasoning (various topics)",
+       "mistakes": [
+        "Could not give correct logical reasoning in 2 to 3 sub-parts of the true/false statements"
+       ],
+       "type": [
+        "theory",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Accounting Standards: definition, advantages, limitations",
+       "mistakes": [
+        "Could not explain what Accounting Standards are",
+        "Gave generic advantages and limitations"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Journal entries with GST",
+       "mistakes": [
+        "Did not write 'Input' along with CGST/SGST/IGST",
+        "Some wrote 'Output' instead of 'Input' in the journal entries"
+       ],
+       "type": [
+        "presentation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Rectification of errors in the next accounting period",
+       "mistakes": [
+        "Lacked conceptual clarity in passing rectification entries in the subsequent accounting period",
+        "Did not pass entries transferring the balance of Profit and Loss Adjustment A/c and Suspense A/c to A's Capital A/c"
+       ],
+       "type": [
+        "concept",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Not-for-profit organisations: Receipts and Payments A/c and Balance Sheet",
+       "mistakes": [
+        "Could not calculate correct opening Capital Fund or prepare the opening Balance Sheet",
+        "Confused the salaries and electricity amounts to be shown in the Receipts and Payments A/c"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Partnership: admission of a partner",
+       "mistakes": [
+        "Calculated sacrificing ratio wrongly, giving incorrect closing balances of partners' capital"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Partnership: retirement of a partner",
+       "mistakes": [
+        "Wrong gaining ratio, leading to incorrect goodwill allocation to remaining partners",
+        "Bank A/c not prepared correctly",
+        "Some prepared the firm's Balance Sheet after retirement, which was not asked"
+       ],
+       "type": [
+        "calculation",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Final accounts of sole proprietor (Trading A/c, P&L A/c, Balance Sheet)",
+       "mistakes": [
+        "Did not calculate correct closing stock, provision for doubtful debts and provision for discount on trade receivables"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5(a)(i)",
+       "chapter": "Bank Reconciliation Statement (overdrawn balance)",
+       "mistakes": [
+        "Did not understand an overdrawn bank balance, so placed all adjustment items on the wrong side of the BRS",
+        "Did not present the closing balance as a credit balance"
+       ],
+       "type": [
+        "concept",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Company accounts: forfeiture and re-issue of shares; Balance Sheet extract and Notes",
+       "mistakes": [
+        "Passed journal entries for issue of shares though only forfeiture and re-issue entries were asked",
+        "Did not calculate the correct balance of Share Forfeited A/c to be transferred to Capital Reserve"
+       ],
+       "type": [
+        "interpretation",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Redemption of preference shares with fresh issue of equity shares",
+       "mistakes": [
+        "Did not pass entries transferring share forfeiture amount to Capital Reserve",
+        "Did not transfer General Reserve to Capital Redemption Reserve for the amount not covered by the fresh issue",
+        "Did not write off premium on redemption from General Reserve/Securities Premium"
+       ],
+       "type": [
+        "incomplete",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Principal books of account; posting of journal entries to ledger",
+       "mistakes": [
+        "Majority could not give the rules for posting journal entries into the ledger"
+       ],
+       "type": [
+        "theory"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "True/False with reasoning (various topics)",
+       "mistakes": [
+        "Could not give correct logical reasoning in 2 to 3 sub-parts of the true/false statements"
+       ],
+       "type": [
+        "theory",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Accounting measurement bases and valuation principles",
+       "mistakes": [
+        "Did not understand the requirement of the question",
+        "Did not mention the Generally Accepted Measurement Bases or Valuation Principles"
+       ],
+       "type": [
+        "interpretation",
+        "theory"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Subsidiary books: Purchase Book",
+       "mistakes": [
+        "Prepared a Purchases account instead of the Purchase Book",
+        "Wrongly recorded purchase of furniture and cash purchases, which do not go through the Purchase Book"
+       ],
+       "type": [
+        "format",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Depreciation: sum of digits method (Machinery A/c, Provision for Depreciation A/c, Machinery Disposal A/c)",
+       "mistakes": [
+        "Could not calculate the number of years, giving wrong depreciation under the sum of digits method"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Partnership: goodwill at various dates and combined adjustment entry",
+       "mistakes": [
+        "Calculated the individual effect of admission/retirement but could not give the combined (net) effect at year end",
+        "Could not derive the net amount receivable/payable by each partner, so the combined journal entry was wrong"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Partnership: admission of a partner (Revaluation A/c, Capital A/cs, Balance Sheet)",
+       "mistakes": [
+        "Prepared a Revaluation Account instead of a Memorandum Revaluation Account",
+        "Did not transfer loss on revaluation to partners in the new profit-sharing ratio, giving wrong capital balances and Balance Sheet figures",
+        "Did not calculate the correct hidden goodwill"
+       ],
+       "type": [
+        "format",
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Redemption of preference shares and sale of investments",
+       "mistakes": [
+        "Could not pass correct journal entries for redemption of preference shares and sale of investments",
+        "Could not arrive at the correct amount to be transferred to Capital Redemption Reserve"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Company accounts: forfeiture of shares",
+       "mistakes": [
+        "Calculated amounts received on allotment and final call incorrectly",
+        "Wrong amounts transferred to Share Forfeiture A/c and to Capital Reserve"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Inventory valuation",
+       "mistakes": [
+        "Could not arrive at the correct final figure of inventories",
+        "Erred in treatment of abnormal inventory and goods sent on approval basis"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "True/False with reasoning (various topics)",
+       "mistakes": [
+        "Could not give correct logical reasoning in 2 to 3 sub-parts of the true/false statements"
+       ],
+       "type": [
+        "theory",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Accounting Standards (objectives); liability vs contingent liability",
+       "mistakes": [
+        "Did not understand the requirement and could not write the objectives of Accounting Standards",
+        "Could not differentiate between a liability and a contingent liability"
+       ],
+       "type": [
+        "interpretation",
+        "theory"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Inventory: goods on approval and consignment",
+       "mistakes": [
+        "Did not add the cost of goods sent on approval basis",
+        "Did not deduct unsold stock of goods received on consignment basis"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Partnership: admission of a partner",
+       "mistakes": [
+        "Did not credit goodwill brought in cash by the new partner to his Capital A/c, giving wrong cash/bank balance",
+        "Outstanding liabilities wrongly taken to Revaluation A/c or debited to Capital A/c",
+        "Erred in calculating sacrificing ratio"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Partnership: retirement after change in profit-sharing ratio with retrospective effect",
+       "mistakes": [
+        "Shared revaluation profit in the old ratio instead of the new ratio applicable before retirement",
+        "Added current year profit for goodwill without reducing a partner's bonus",
+        "Calculated gaining ratio wrongly",
+        "Gave incorrect account heads in the Partners' Capital A/c ledger"
+       ],
+       "type": [
+        "concept",
+        "calculation",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Rectification / revised Profit and Loss A/c",
+       "mistakes": [
+        "Made reverse adjustments for prepaid expenses and outstanding commission",
+        "Charged depreciation on vehicle additions made on the closing date, which needed no depreciation"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Company accounts: issue and forfeiture of shares",
+       "mistakes": [
+        "Wrong entries for utilisation of application money",
+        "Wrong amounts of calls in arrears, transfer to Share Forfeiture A/c and transfer to Capital Reserve",
+        "Did not show proper workings, which cost marks"
+       ],
+       "type": [
+        "concept",
+        "calculation",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Accounting measurement: elements and valuation principles",
+       "mistakes": [
+        "Majority could not state the three basic elements of measurement and the four valuation principles"
+       ],
+       "type": [
+        "theory"
+       ]
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "Could not give correct logical reasoning in 2 to 3 sub-parts of the True/False question (Q1(a))",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "theory"
+    },
+    {
+     "point": "Share forfeiture: wrong amounts of calls/forfeiture and wrong balance transferred from Share Forfeiture A/c to Capital Reserve",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Misread the requirement: answered something else or prepared statements/entries not asked (theory Q1(b); Balance Sheet after retirement; share-issue entries when only forfeiture/re-issue asked)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Wrong sacrificing ratio (admission) or gaining ratio (retirement), leading to wrong goodwill and capital balances",
+     "attempts": [
+      "2026-01",
+      "2025-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Revaluation profit/loss not shared in the correct (new) profit-sharing ratio",
+     "attempts": [
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Measurement bases / valuation principles (and elements of measurement) not stated",
+     "attempts": [
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "theory"
+    },
+    {
+     "point": "Accounting Standards theory (definition/objectives/advantages) answered generically or misunderstood",
+     "attempts": [
+      "2026-01",
+      "2025-05"
+     ],
+     "type": "theory"
+    },
+    {
+     "point": "Redemption of preference shares: missing/wrong journal entries and wrong Capital Redemption Reserve amount",
+     "attempts": [
+      "2026-01",
+      "2025-09"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Inventory: goods sent on approval basis not treated correctly",
+     "attempts": [
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Presentation: correct book/account and heads not used (Purchases A/c instead of Purchase Book; Revaluation A/c instead of Memorandum Revaluation A/c; wrong heads in Capital A/c; 'Input'/'Output' GST labels; overdraft not shown as credit balance)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "presentation"
+    },
+    {
+     "point": "Presentation: proper workings not shown",
+     "attempts": [
+      "2025-05"
+     ],
+     "type": "presentation"
+    }
+   ]
+  },
+  {
+   "paper": "Foundation Paper 2 Business Laws",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Indian Contract Act: revocation of offer (Section 6)",
+       "mistakes": [
+        "Could not answer with reference to Section 6",
+        "Answered in a generalised manner instead of per the provisions of law"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Companies Act: One Person Company (separate legal entity)",
+       "mistakes": [
+        "Lacked basic legal principles: could not explain that a registered OPC is a legal person distinct from its members",
+        "Did not state that members' liability is limited to the nominal value of shares held"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(c)(i)",
+       "chapter": "LLP Act: registered office (Section 13)",
+       "mistakes": [
+        "Stated Section 13 but answers on procedure for change of registered office and consequences of contravention were not up to the mark"
+       ],
+       "type": [
+        "incomplete",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(c)(ii)",
+       "chapter": "LLP Act: minimum partners and eligibility (Section 6)",
+       "mistakes": [
+        "Most could not state Section 6 on minimum number of partners (eligibility criteria answered partly correctly)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Indian Partnership Act: essentials of partnership (mutual agency)",
+       "mistakes": [
+        "Parts (i) and (ii) correct, but in part (iii) could not explain that without mutual agency the arrangement is not a partnership",
+        "Overall, answers were generalised"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Sale of Goods Act: transfer of property in ascertained and unascertained goods (Sections 19-23)",
+       "mistakes": [
+        "Could not apply Sections 19, 20, 21 and 22 to decide when goods are ascertained",
+        "Could not apply Sections 23(1) and 23(2) to reach the correct conclusion for unascertained goods"
+       ],
+       "type": [
+        "interpretation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Indian Contract Act: agreement without consideration (Section 25)",
+       "mistakes": [
+        "In all three sub-parts, could not state Section 25 correctly or apply it to the practical problem"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Regulatory bodies (RBI, IBBI)",
+       "mistakes": [
+        "Most answered correctly, but some answers were generalised"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Sale of Goods Act: implied conditions of fitness and merchantable quality (Section 16)",
+       "mistakes": [
+        "Could not state Section 16(1) and conclude that the seller is liable for fitness",
+        "Did not state the implied condition of merchantable quality for goods bought by description from a dealer, so missed seller's liability for latent defects even for a sealed branded product",
+        "Answered generally without proper legal reasoning"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Indian Contract Act: contract of guarantee - invalidation (Sections 142-144)",
+       "mistakes": [
+        "Parts (i) and (ii) correct, but in part (iii) could not explain Sections 142, 143 and 144 on invalidation of a guarantee"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Negotiable Instruments Act: dishonour of cheque",
+       "mistakes": [
+        "Part (i) correct, but in part (ii) did not mention the correct number of days within which a complaint can be filed after dishonour"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Sale of Goods Act: buyer's remedy of specific performance",
+       "mistakes": [
+        "Unaware that on the seller's breach the buyer may seek specific performance, granted only for ascertained or specific goods",
+        "Could not state the conditions for it"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1(a)(i)",
+       "chapter": "Indian Contract Act: irrevocable agency (Section 202)",
+       "mistakes": [
+        "Could not explain Section 202 (agency coupled with interest cannot be terminated to the prejudice of that interest), though most wrote the conclusion correctly"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(a)(ii)",
+       "chapter": "Indian Contract Act: Section 157",
+       "mistakes": [
+        "Could not answer by referring to Section 157",
+        "Some answered generally without substance, not in line with the provisions"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Indian Partnership Act: disabilities of an unregistered firm and exceptions",
+       "mistakes": [
+        "Not familiar with the exceptions to the disabilities of an unregistered firm, so could not decide whether the suit was maintainable"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Companies Act: Memorandum vs Articles of Association",
+       "mistakes": [
+        "Most explained MoA and AoA, but some could not differentiate them correctly"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Indian Contract Act: co-sureties' contribution (Sections 146, 147)",
+       "mistakes": [
+        "Did not capture that, unless otherwise agreed, co-sureties contribute equally",
+        "Some made wrong calculations of the amount each co-surety must pay"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Introduction to law: meaning and sources of law",
+       "mistakes": [
+        "Answers were either too expansive or too short",
+        "Definition of 'law' and sources of law answered in a generalised manner"
+       ],
+       "type": [
+        "theory",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q5(a)(ii)",
+       "chapter": "Sale of Goods Act: seller in possession after sale (Section 30(1))",
+       "mistakes": [
+        "Could not apply Section 30(1): a good-faith second buyer who takes delivery gets good title even though property had passed to the first buyer"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(a)(i)",
+       "chapter": "Negotiable Instruments Act: maturity of bill payable after sight (Section 61)",
+       "mistakes": [
+        "Did not cover Section 61: maturity runs from the date of acceptance, and the payee's holding period before presentment does not matter"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a)(ii)",
+       "chapter": "Negotiable Instruments Act",
+       "mistakes": [
+        "Both parts not up to the mark or in line with the legal position; lacked clarity of legal provisions"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b) (First alternate)",
+       "chapter": "Indian Contract Act: fraud",
+       "mistakes": [
+        "Meaning of fraud reasonable, but effect of fraud on validity and instances where contract is not voidable were lacking",
+        "Haphazard answers"
+       ],
+       "type": [
+        "incomplete",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b) (Second alternate)",
+       "chapter": "Indian Contract Act: quantum meruit",
+       "mistakes": [
+        "Could not explain quantum meruit; answers generalised",
+        "Could not explain any four cases where a quantum meruit claim arises"
+       ],
+       "type": [
+        "theory",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Sale of Goods: sale vs hire-purchase",
+       "mistakes": [
+        "Mostly reasonable, but some repeated the same points of distinction or were unclear about the distinction"
+       ],
+       "type": [
+        "theory",
+        "presentation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Agency: principal's liability when agent exceeds authority and principal undisclosed (Sections 227, 228)",
+       "mistakes": [
+        "Answered generally instead of per Sections 227 and 228 (the report cites them as Indian Partnership Act, 1932 sections)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(b)(i)",
+       "chapter": "Companies Act: small company (Section 2(85))",
+       "mistakes": [
+        "Could not apply the facts given in the question to Section 2(85)"
+       ],
+       "type": [
+        "interpretation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(b)(ii)",
+       "chapter": "Companies Act: associate company (Section 2(6))",
+       "mistakes": [
+        "Answered generally without aligning with Section 2(6) as the situation required"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Indian Partnership Act: outgoing partner's competing business (Section 36); indemnity (Section 13(e), 13(f))",
+       "mistakes": [
+        "Answered generally without referring to Section 36",
+        "Right to be indemnified by the firm (Section 13(e)) and liability to indemnify the firm (Section 13(f)) also answered without reference to the provisions"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Sale of Goods Act: specific goods to be put in deliverable state (Sections 21, 26)",
+       "mistakes": [
+        "Majority could not answer per Sections 21 and 26 for the given situation"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Indian Partnership Act: liability of newly admitted partner, including minor (Sections 30, 31)",
+       "mistakes": [
+        "Answered generally without following Sections 30 and 31"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(b)(i)",
+       "chapter": "Companies Act: borrowing for an object not in the MoA (ultra vires)",
+       "mistakes": [
+        "Could not explain the implications of such borrowing and the lender's recourse for recovery"
+       ],
+       "type": [
+        "legal provision",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(b)(i)",
+       "chapter": "Negotiable Instruments Act: delivery for negotiation (Section 46)",
+       "mistakes": [
+        "Could not explain the significance of delivery of a bearer/order instrument for completing negotiation under Section 46"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Regulatory framework: functions of Ministries",
+       "mistakes": [
+        "Could not clearly explain the key functions of the Ministries named in the question"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q5(a)(ii)",
+       "chapter": "Sale of Goods Act: auction sale (Section 64)",
+       "mistakes": [
+        "Could not state the rules of auction sale under Section 64 or apply them to the situation"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Indian Partnership Act: partner as principal and agent; implied authority (Sections 18, 19(1), 22)",
+       "mistakes": [
+        "Could not explain the statement on implied authority in line with Sections 18, 19(1) and 22"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Negotiable Instruments Act: dishonour of cheque (Section 138)",
+       "mistakes": [
+        "Answered generally without aligning with Section 138 for the given situations"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b) (Optional)",
+       "chapter": "Indian Contract Act: pledge by mercantile agent (Section 178) and under voidable contract (Section 178A)",
+       "mistakes": [
+        "Could not correctly answer on Sections 178 and 178A"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Sale of Goods Act: reservation of right of disposal (Section 25); breach of condition (Section 13)",
+       "mistakes": [
+        "Could not explain reservation of the right of disposal and when it may be reserved",
+        "Did not address when a contract cannot be avoided despite breach of condition under Section 13"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "Answers written in a generalised manner without citing or applying the specific section the question is based on",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Facts of a situational question not applied to the provision, so conclusions were wrong or unsupported",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Later sub-parts of multi-part questions weak or left incomplete even where earlier parts were right",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "incomplete"
+    },
+    {
+     "point": "Sale of Goods Act: transfer of property/ascertainment and deliverable state (Sections 19-23, 26) and conditions (Sections 13, 16) not applied",
+     "attempts": [
+      "2026-01",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Sale of Goods Act: title by non-owners and seller's/buyer's rights (Sections 25, 30(1), 64; specific performance)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Indian Partnership Act provisions (mutual agency, implied authority, unregistered firm, incoming/outgoing partner) not explained with sections",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Negotiable Instruments Act: dishonour of cheque (Section 138 / time limit for complaint) and negotiation/maturity provisions",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Contract of guarantee: co-surety contribution / invalidation provisions (Sections 142-147)",
+     "attempts": [
+      "2026-01",
+      "2025-09"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Agency provisions (Sections 202, 227, 228) not explained",
+     "attempts": [
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Companies Act basics (OPC, small/associate company, MoA/AoA, ultra vires borrowing) not explained with the provisions",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Introduction to law and regulators (sources of law, Ministries, RBI/IBBI) answered generally or with poor length control",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "theory"
+    }
+   ]
+  }
+ ]
+}

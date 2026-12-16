@@ -1,0 +1,6431 @@
+{
+ "papers": [
+  {
+   "paper": "Intermediate Paper 1 Advanced Accounting",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "AS 16 Borrowing Costs",
+       "mistakes": [
+        "Could not compute and allocate borrowing costs between qualifying and non-qualifying assets",
+        "Errors in the portion of borrowing costs eligible for capitalisation",
+        "Could not identify whether interest should be capitalised or charged to P&L",
+        "Wrong weighted average rate of interest"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "AS 15 Employee Benefits",
+       "mistakes": [
+        "Could not ascertain expected and actual return on plan assets",
+        "Errors in employee benefit liabilities",
+        "Did not apply half-yearly compounding of interest",
+        "Could not distinguish actuarial gains/losses from actual return on plan assets"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "AS 20 Earnings Per Share",
+       "mistakes": [
+        "Used profit before tax instead of profit after tax",
+        "Wrong number of equity shares / weighted average number of shares",
+        "Errors in profit after tax and bonus element in rights issue"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2",
+       "chapter": "Internal reconstruction",
+       "mistakes": [
+        "Most did well, but some erred in utilising the Capital Reduction A/c and in certain capital adjustments",
+        "A few did not present the revised capital structure properly"
+       ],
+       "type": [
+        "concept",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Buy-back of securities (Section 68)",
+       "mistakes": [
+        "Could not determine the permissible buy-back",
+        "Errors in Capital Redemption Reserve and journal entries",
+        "Applied two tests correctly but failed the Debt-Equity ratio test"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "AS 13 Accounting for Investments",
+       "mistakes": [
+        "Mostly correct; some made calculation errors or did not present the answer in a structured manner"
+       ],
+       "type": [
+        "calculation",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q4",
+       "chapter": "AS 14 Amalgamation (absorption)",
+       "mistakes": [
+        "Difficulty in determining purchase consideration and accounting treatment",
+        "Errors in goodwill, which affected the Balance Sheet after absorption"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5",
+       "chapter": "Consolidated financial statements",
+       "mistakes": [
+        "Wrong capital and revenue profits",
+        "Errors in unrealised profit in inventory and the consolidated Balance Sheet",
+        "Incorrect treatment of dividend paid out of pre-acquisition profits affected later calculations"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "AS 24 Discontinuing Operations",
+       "mistakes": [
+        "Described circumstances in which a business may be discontinued instead of the initial disclosure requirements asked"
+       ],
+       "type": [
+        "interpretation",
+        "theory"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Declaration of dividend out of reserves",
+       "mistakes": [
+        "Unfamiliar with the three conditions for declaring dividend from accumulated profits",
+        "Errors in distributable amount",
+        "Did not correctly apply the 10% and 15% limits"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Branch accounting (loading)",
+       "mistakes": [
+        "Difficulty applying loading in goods sent to branch; errors in branch accounts and branch profit",
+        "Did not distinguish returns by customers from returns by the branch"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "AS 22 Accounting for Taxes on Income",
+       "mistakes": [
+        "Could not compute current tax, deferred tax asset/liability and total tax expense for each year",
+        "Wrong identification of timing differences and tax treatment"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "AS 2 Valuation of Inventories",
+       "mistakes": [
+        "Could not value closing finished goods and raw materials",
+        "Errors in cost of production, especially proportionate allocation (many got only labour cost right)",
+        "Wrong NRV basis for finished goods and replacement cost basis for raw materials"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "AS 9 Revenue Recognition",
+       "mistakes": [
+        "Could not comment correctly on the four situations; poor clarity on timing and basis of revenue recognition"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2",
+       "chapter": "Company final accounts (Schedule III)",
+       "mistakes": [
+        "Could not classify items in the Balance Sheet per Schedule III",
+        "Errors in Reserves and Surplus and in revaluation gain on PPE",
+        "Wrong treatment of claims not acknowledged as debt (Rs 4,15,000)",
+        "Few prepared Notes to Accounts in the prescribed manner"
+       ],
+       "type": [
+        "format",
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "AS 3 Cash Flow Statement (operating activities)",
+       "mistakes": [
+        "Did not adjust write-off of goodwill, giving wrong operating cash flows"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "AS 28 Impairment of Assets (CGU)",
+       "mistakes": [
+        "Could not compute value in use, impairment loss and revised carrying amounts, or allocate the loss among CGU assets"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4",
+       "chapter": "AS 14 Amalgamation",
+       "mistakes": [
+        "Could not prepare Balance Sheet and Notes per Schedule III",
+        "Wrong purchase consideration and goodwill"
+       ],
+       "type": [
+        "format",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5",
+       "chapter": "Consolidated financial statements",
+       "mistakes": [
+        "Could not prepare Balance Sheet and Notes per Schedule III",
+        "Wrong treatment of bonus issue and unrealised profit in closing inventory from an upstream transaction",
+        "Hence wrong capital (pre-acquisition) and revenue (post-acquisition) profits"
+       ],
+       "type": [
+        "format",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "AS 5 Prior period items",
+       "mistakes": [
+        "Could not decide whether the item was a prior period item",
+        "Wrong journal entry"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Branch accounting (loading)",
+       "mistakes": [
+        "Did not apply loading correctly, giving wrong net profit",
+        "Wrong cash collected from branch debtors"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "AS 10 Property, Plant and Equipment",
+       "mistakes": [
+        "Answered on AS 16 instead of AS 10 for relocation expenses",
+        "Could not compute cost of land"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "AS 13 Accounting for Investments",
+       "mistakes": [
+        "Wrong value of investments at year end and wrong profit on sale of shares",
+        "Treatment not supported by AS 13 provisions"
+       ],
+       "type": [
+        "calculation",
+        "theory"
+       ]
+      },
+      {
+       "q": "Q2",
+       "chapter": "Company final accounts (Schedule III)",
+       "mistakes": [
+        "Could not classify items per Schedule III",
+        "Missed preliminary expenses and profit on reissue of shares",
+        "Omitted number of shares in Notes to Accounts; few prepared notes in the prescribed manner"
+       ],
+       "type": [
+        "format",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "AS 3 Cash Flow Statement",
+       "mistakes": [
+        "Wrong income taxes paid; unclear treatment of Deferred Tax Liability",
+        "Wrong acquisitions of PPE"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "AS 25 Interim Financial Reporting",
+       "mistakes": [
+        "Could not calculate adjusted profit before tax for Q3",
+        "Very few gave observations with sound reasoning"
+       ],
+       "type": [
+        "concept",
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4",
+       "chapter": "AS 14 Amalgamation",
+       "mistakes": [
+        "Wrong purchase consideration",
+        "Wrong journal entries; used Revaluation A/c instead of Realisation A/c",
+        "Errors on sale of furniture, Retirement Gratuity Fund and investment in shares allotment entries",
+        "Wrong Realisation A/c and Cash A/c"
+       ],
+       "type": [
+        "calculation",
+        "concept",
+        "format"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Consolidated Profit and Loss (Schedule III)",
+       "mistakes": [
+        "Did not know the Schedule III format for consolidated P&L",
+        "Did not adjust inter-company transactions"
+       ],
+       "type": [
+        "format",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Consolidation: goodwill/capital reserve and dividends",
+       "mistakes": [
+        "Could not compute goodwill/capital reserve at acquisition",
+        "Confused dividends from pre- and post-acquisition profits; did not reduce pre-acquisition dividends from cost of investment"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Accounting Standards: objectives and advantages",
+       "mistakes": [
+        "A few could not explain the objectives and advantages of Accounting Standards"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Declaration of dividend out of reserves",
+       "mistakes": [
+        "Unfamiliar with the three conditions",
+        "Treated Revaluation Reserve as free reserve, giving wrong available profit and permissible withdrawal from General Reserve"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Branch accounting",
+       "mistakes": [
+        "Used cost price instead of invoice price, giving wrong stock and branch profit"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "AS 20 Earnings Per Share",
+       "mistakes": [
+        "Could not calculate weighted average number of shares for basic EPS"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "AS 19 Leases",
+       "mistakes": [
+        "Did not include unguaranteed residual value in lease payments for gross investment, so unearned finance income was wrong"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "AS 15 Employee Benefits",
+       "mistakes": [
+        "Could not calculate the defined benefit asset/liability for the year"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2",
+       "chapter": "Internal reconstruction (Schedule III)",
+       "mistakes": [
+        "Could not prepare Balance Sheet and Notes per Schedule III",
+        "Wrong entries for settling preference shareholders' and debenture holders' claims",
+        "Wrong balance of Capital Reduction to Capital Reserve and wrong number of 12% debentures to be issued"
+       ],
+       "type": [
+        "format",
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "AS 29 Provisions",
+       "mistakes": [
+        "Calculated period from invoice date instead of the balance period, so both years' provisions were wrong"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "AS 3 Cash Flow Statement",
+       "mistakes": [
+        "Added net interest paid instead of interest provided in operating activities, which also affected financing activities"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4",
+       "chapter": "Amalgamation (Realisation A/c, net assets)",
+       "mistakes": [
+        "Could not prepare Balance Sheet and Notes per Schedule III",
+        "Ignored assets sold before acquisition in Bright Ltd's Realisation A/c",
+        "Wrong net assets and goodwill/capital reserve"
+       ],
+       "type": [
+        "format",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5",
+       "chapter": "Consolidated financial statements",
+       "mistakes": [
+        "Did not prepare Notes separately as Schedule III requires",
+        "Treated post-acquisition profits as pre-acquisition, giving wrong cost of control"
+       ],
+       "type": [
+        "format",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Related party disclosures",
+       "mistakes": [
+        "Could not identify the related parties for the three reporting entities"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Buy-back of shares",
+       "mistakes": [
+        "A small number did not pass correct journal entries"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Branch / head office journal entries",
+       "mistakes": [
+        "Credited the expense account instead of bank",
+        "Added expense name with Head Office A/c",
+        "Omitted narrations"
+       ],
+       "type": [
+        "concept",
+        "presentation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "AS 26 Intangible Assets",
+       "mistakes": [
+        "Calculated amortisation correctly but did not pass correct amortisation journal entries"
+       ],
+       "type": [
+        "presentation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "AS 15 Employee Benefits",
+       "mistakes": [
+        "Could not calculate expected return on plan assets"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "AS 22 Accounting for Taxes on Income",
+       "mistakes": [
+        "Classified a deferred tax liability as a deferred tax asset",
+        "Did not compute total tax expense"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2",
+       "chapter": "Company final accounts (Schedule III)",
+       "mistakes": [
+        "Could not classify items per Schedule III",
+        "Missed bonus issue from general reserve and securities premium",
+        "Showed transfer to general reserve on the face of P&L instead of in Reserves and Surplus note",
+        "Errors in other income and depreciation"
+       ],
+       "type": [
+        "format",
+        "incomplete",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "AS 3 Cash Flow Statement",
+       "mistakes": [
+        "Errors in payments to creditors and cost of machines bought",
+        "Added outflows and subtracted inflows, giving wrong net change in cash"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Buy-back of shares",
+       "mistakes": [
+        "Could not compute shares eligible under the Debt-Equity Ratio test",
+        "Errors in Resource and Shares Outstanding tests"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4",
+       "chapter": "Amalgamation",
+       "mistakes": [
+        "Could not compute goodwill",
+        "Wrong entries for issuing 9% debentures to 10% debenture holders; used original instead of revised number",
+        "Could not prepare post-amalgamation Balance Sheet per Schedule III"
+       ],
+       "type": [
+        "calculation",
+        "format"
+       ]
+      },
+      {
+       "q": "Q5",
+       "chapter": "Consolidated financial statements",
+       "mistakes": [
+        "Errors in minority interest and capital reserve",
+        "Did not adjust unrealised profit on unsold stock",
+        "Wrong consolidated P&L"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Investment accounts (rights)",
+       "mistakes": [
+        "Wrong sale value of rights; credited it to Investment A/c instead of P&L"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Internal reconstruction",
+       "mistakes": [
+        "A few could not pass correct journal entries in TP Ltd's books"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Branch accounting",
+       "mistakes": [
+        "Used cost price instead of the price at which goods were sent to the branch, giving wrong stock and profit"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "AS 16 Borrowing Costs",
+       "mistakes": [
+        "Calculated interest for the whole year instead of up to the capitalisation date",
+        "Errors in specific borrowing costs, affecting total borrowing costs, entries, depreciation and carrying value"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "AS 2 Inventories: joint and by-products",
+       "mistakes": [
+        "Errors deducting NRV of by-product and sale value of scrap",
+        "Some deducted profit when computing NRV of the by-product"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2",
+       "chapter": "Internal reconstruction",
+       "mistakes": [
+        "Wrong entries for sale and cancellation of own debentures",
+        "Debited Preference Dividend and Penalty A/cs instead of Capital Reduction A/c",
+        "Hence wrong transfer to Capital Reserve"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "AS 7 Construction Contracts",
+       "mistakes": [
+        "Lacked knowledge of AS 7",
+        "Ignored revised estimated cost in Year 1",
+        "Calculated yearly percentage instead of stage of completion; did not compute profit to be recognised",
+        "Confused contract revenue with profit; used cumulative figures without separate revenue and cost"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "AS 3 Cash Flow Statement",
+       "mistakes": [
+        "Confused adding back provision for tax and deducting tax paid; skipped Provision for Taxation A/c",
+        "Wrong adjustments for investments",
+        "Did not follow the prescribed format; added and subtracted figures without classification"
+       ],
+       "type": [
+        "concept",
+        "format"
+       ]
+      },
+      {
+       "q": "Q4",
+       "chapter": "Amalgamation",
+       "mistakes": [
+        "A few could not prepare Balance Sheet per Schedule III; Notes not in prescribed format",
+        "Wrong number of debentures, so purchase consideration and goodwill were wrong"
+       ],
+       "type": [
+        "format",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5",
+       "chapter": "Consolidated financial statements",
+       "mistakes": [
+        "Could not prepare consolidated Balance Sheet per Schedule III; misclassified main and sub-heads",
+        "Did not account for revaluation loss and depreciation savings",
+        "Wrong minority interest and capital reserve"
+       ],
+       "type": [
+        "format",
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "AS 19 Leases; AS 20 EPS",
+       "mistakes": [
+        "Misclassified finance vs operating lease; wrong lease payment and unearned finance income",
+        "Left out unguaranteed residual value",
+        "AS 20: wrong number of shares and net profit"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Declaration of dividend out of reserves",
+       "mistakes": [
+        "Confused the second and third conditions",
+        "Did not deduct the loss when finding amount available for dividend"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Foreign currency: conversion of trial balance",
+       "mistakes": [
+        "Did not convert the USD trial balance correctly (except inventory), so exchange difference was wrong"
+       ],
+       "type": [
+        "calculation"
+       ]
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "Balance Sheet / P&L and Notes to Accounts not prepared in the Schedule III format (misclassified heads, notes missing or not in prescribed manner)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "format"
+    },
+    {
+     "point": "Amalgamation: wrong purchase consideration and goodwill/capital reserve, which carried into the Balance Sheet",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Consolidation: wrong pre/post-acquisition profits, minority interest, cost of control; unrealised profit on inventory not adjusted",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Cash Flow Statement (AS 3): items wrongly adjusted (tax, interest, goodwill write-off, PPE, investments) or inflows/outflows reversed",
+     "attempts": [
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Branch accounting: cost price used instead of invoice price / loading not applied",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-09"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Internal reconstruction: wrong use of Capital Reduction A/c and settlement entries",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Dividend out of reserves: three conditions / limits not applied correctly",
+     "attempts": [
+      "2026-01",
+      "2025-05",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Buy-back: Debt-Equity ratio test (and other tests) applied wrongly",
+     "attempts": [
+      "2026-01",
+      "2024-09"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "AS 20 EPS: wrong weighted average number of shares / profit figure",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "AS 15: expected return on plan assets / defined benefit liability wrong",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "AS 19: unguaranteed residual value left out of lease payments",
+     "attempts": [
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "AS 16: borrowing cost period / weighted average rate / capitalisation wrong",
+     "attempts": [
+      "2026-01",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "AS 22: deferred tax wrongly classified or computed",
+     "attempts": [
+      "2025-09",
+      "2024-09"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Consolidation: pre-acquisition dividend treatment wrong",
+     "attempts": [
+      "2026-01",
+      "2025-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Presentation: journal entries without narrations or wrong accounts; answers not structured; prescribed format not followed",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "presentation"
+    }
+   ]
+  },
+  {
+   "paper": "Intermediate Paper 2 Corporate and Other Laws",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Companies Act: declaration of dividend",
+       "mistakes": [
+        "First part (dividend out of current profit) fine, but failed on dividend out of accumulated profits of previous years"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FEMA: Liberalised Remittance Scheme",
+       "mistakes": [
+        "Got first part (RBI approval needed) but missed that the family can remit USD 1,000,000 (USD 250,000 each) to Mexico in a year without approval"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Companies Act: minimum subscription and allotment (Section 39)",
+       "mistakes": [
+        "Could not explain Section 39; some explained only Section 40(1)",
+        "Did not state the deciding factors and effect on allotment in the given situation"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Companies Act: incorporation timelines; commencement of business (Section 10A)",
+       "mistakes": [
+        "First two parts right, but could not state consequences of failing to file the declaration for commencement of business"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Companies Act: registration of charges (Rule 10)",
+       "mistakes": [
+        "Did not write the applicable part of Rule 10 on authentication of charge entries; conclusion correct but consequences of non-authentication not stated"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Interpretation of Statutes: rule of construction vs rule of exceptional construction",
+       "mistakes": [
+        "General and vague answers"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Companies Act: authentication of financial statements (Section 134(1))",
+       "mistakes": [
+        "Second part not answered correctly (first and third parts fine)"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "LLP Act: compromise and arrangement",
+       "mistakes": [
+        "Did not state the provisions on compromise with creditors and effect of not filing the Tribunal's order with the Registrar (conclusion mostly right)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Interpretation of Statutes: situations where interpretation is applied",
+       "mistakes": [
+        "General answers; relevant situations not covered"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Companies Act: foreign company filing of financial statements",
+       "mistakes": [
+        "Few knew the RoC's power to extend the time (documents and six-month deadline mostly right)"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "General Clauses Act: Section 12",
+       "mistakes": [
+        "Wrote the provision of Section 12 wrongly, though conclusion was right"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a) (First alternative)",
+       "chapter": "Companies Act: OPC transacting AGM business (Section 122(3), (4)); motion vs resolution",
+       "mistakes": [
+        "Could not explain Sections 122(3) and 122(4)",
+        "Difference between motion and resolution answered generally"
+       ],
+       "type": [
+        "legal provision",
+        "theory"
+       ]
+      },
+      {
+       "q": "Q6(a) (Second alternative)",
+       "chapter": "Companies Act: special notice for removal of director (Section 115, Rule 23)",
+       "mistakes": [
+        "Did not apply Section 115 and Rule 23 to the first part (consequences part mostly right)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Companies Act: filing e-form AOC-4 XBRL",
+       "mistakes": [
+        "Could not state the applicable Rule, though conclusion was correct"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Companies Act: CSR committee for Indian branch of a foreign company",
+       "mistakes": [
+        "Wrote incomplete CSR provisions and wrong conclusion; concluded the branch Board can handle CSR without checking the Rs 50 lakh threshold"
+       ],
+       "type": [
+        "incomplete",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Companies Act: financial assistance for own shares (Section 67)",
+       "mistakes": [
+        "Wrong provision in part (i); did not mention that money under an employee share scheme cannot exceed 5% of paid-up capital and free reserves, so conclusion was wrong"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FEMA: export commission",
+       "mistakes": [
+        "Concluded commission up to 10% can be paid, whereas it is prohibited in the given situation"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Companies Act: EGM convened by shareholders",
+       "mistakes": [
+        "Failed on second part: annexing explanatory statement and validity of the notice"
+       ],
+       "type": [
+        "incomplete",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Companies Act: allotment of securities",
+       "mistakes": [
+        "Wrote provisions wrongly and wrongly concluded both allotments were valid"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "General Clauses Act",
+       "mistakes": [
+        "Wrote the provision but reached the wrong conclusion"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Interpretation of Statutes: 'non-obstante' and 'without prejudice'",
+       "mistakes": [
+        "Lacked understanding of a straightforward question; irrelevant and vague answers"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Companies Act: reporting of fraud by auditor",
+       "mistakes": [
+        "Incomplete: did not mention frauds of Rs 1 crore or more go to the Central Government",
+        "Missed that smaller frauds go to Board/Audit Committee and are disclosed in the Board's Report"
+       ],
+       "type": [
+        "incomplete",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "LLP Act: LLP agreement, contribution, partners",
+       "mistakes": [
+        "Could not answer whether contributing future services for one year as capital contribution is tenable (other parts correct)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Topic not named in the report",
+       "mistakes": [
+        "General and vague answers"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Companies Act: Significant Beneficial Owner",
+       "mistakes": [
+        "Many did not attempt",
+        "Those who did had no idea of SBO and missed situations where SBO Rules do not apply"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "LLP Act: financial year of LLP incorporated after 30 September",
+       "mistakes": [
+        "Could not answer the 'financial year' part"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "General Clauses Act",
+       "mistakes": [
+        "General answers not linked to the provisions"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Companies Act: deposits (convertible note of start-up)",
+       "mistakes": [
+        "Missed that a start-up's convertible note repayable within ten years is not a deposit"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Companies Act: subscribers to MoA/AoA",
+       "mistakes": [
+        "Many did not attempt this compulsory question",
+        "Thought an LLP or private company cannot subscribe to the MoA/AoA",
+        "Thought a non-resident cannot be a member",
+        "Thought only Indian citizens can be subscribers"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Companies Act: casual vacancy on auditor's resignation",
+       "mistakes": [
+        "Part (iii) wrong: missed that an auditor appointed in a casual vacancy holds office only till the next AGM"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FEMA: foreign assets of returning resident",
+       "mistakes": [
+        "Some answered only the insurance premium part as Yes/No and left out the foreign bank balance"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Companies Act: deposits (listed NCD exclusion)",
+       "mistakes": [
+        "Part (iii) partly correct; missed that listed non-convertible debentures not secured by a charge are not deposits"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Companies Act: prospectus disclosures, expert's statement, publication date",
+       "mistakes": [
+        "A few could not answer part (ii)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Interpretation of Statutes: Noscitur a Sociis",
+       "mistakes": [
+        "Lacked understanding; vague or generalised answers"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Companies Act: audit trail and edit logs",
+       "mistakes": [
+        "Could not link the auditor's observation to audit trail and edit log provisions",
+        "Confused backup retention with audit trail"
+       ],
+       "type": [
+        "legal provision",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Companies Act: NFRA functions and duties",
+       "mistakes": [
+        "Most had no idea despite a direct question; generalised, repetitive answers"
+       ],
+       "type": [
+        "theory",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Companies Act: foreign company (Chapter XXII, Section 379)",
+       "mistakes": [
+        "A few unclear on the shareholding percentage in Section 379"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "FEMA: 'foreign exchange' and 'foreign security'",
+       "mistakes": [
+        "Could not define them; equated foreign exchange with foreign remittances or RBI reserves"
+       ],
+       "type": [
+        "theory",
+        "legal provision"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Companies Act: alteration of objects; ordinary vs special resolution (Section 27(2))",
+       "mistakes": [
+        "Could not differentiate ordinary and special resolutions; some said they are passed at Board meetings or need 95% approval",
+        "Did not state postal ballot and exit offer to dissenting shareholders under Section 27(2)",
+        "Did not summarise the shareholders' contention as asked"
+       ],
+       "type": [
+        "concept",
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FEMA: commission on investment (Schedule III, Current Account Rules)",
+       "mistakes": [
+        "Did not support conclusion with Schedule III",
+        "Wrote 'USD 25,000 or 5%, whichever is lower' instead of 'whichever is more'",
+        "Could not compute maximum commission per broker"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Companies Act: deemed public company, KMP, financial assistance (Sections 2(71), 2(51), 67)",
+       "mistakes": [
+        "Did not cover deemed public company, KMP and Section 67(2)",
+        "Wrongly identified the company as associate or public company",
+        "Wrong conclusions even when Section 67(3) was cited"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Companies Act: deposits by private companies (Section 73 exemptions)",
+       "mistakes": [
+        "Did not cover exemptions to private companies",
+        "Few stated the 100% of share capital, free reserves and securities premium limit",
+        "Wrong on Section 67 for private companies",
+        "Concluded 'Proposal 2 can be accepted' without calculations"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "General Clauses Act: 'document'",
+       "mistakes": [
+        "Generalised definition",
+        "Did not substantiate why a cheque or power of attorney is a document"
+       ],
+       "type": [
+        "theory",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Companies Act: special notice (Section 115)",
+       "mistakes": [
+        "Some treated special resolution and special notice as the same",
+        "Unclear on legal requirements of special notice",
+        "Wrote 2% of voting power instead of 1%"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Interpretation of Statutes: 'Absoluta Sententia Expositore Non-Indiget'",
+       "mistakes": [
+        "Could not explain the maxim; generalised answers"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Companies Act: foreign company (Section 2(42))",
+       "mistakes": [
+        "Wrong answer for the fourth category"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Interpretation of Statutes: Ejusdem Generis",
+       "mistakes": [
+        "Could not state the meaning",
+        "Could not give three situations where the rule is not applied; generalised answers"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "LLP Act: winding up by Tribunal (Section 64)",
+       "mistakes": [
+        "A few answered under the Indian Partnership Act, 1932"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "General Clauses Act: 'person'",
+       "mistakes": [
+        "Some gave the Income-tax Act definition",
+        "Could not explain whether an idol is a person"
+       ],
+       "type": [
+        "legal provision",
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Companies Act: calls in advance; uniform calls (Section 49)",
+       "mistakes": [
+        "Could not answer claim of dividend on advance money",
+        "Did not support with Section 49 (calls must be uniform on a class); generalised"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Companies Act: private placement",
+       "mistakes": [
+        "'Limit on fresh offer' and 'time limit for allotment' answered generally"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Companies Act: acceptance of deposits from public",
+       "mistakes": [
+        "Mostly correct, but some gave generalised or lengthy answers without substance, showing lack of writing practice"
+       ],
+       "type": [
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "General Clauses Act: Sections 5 and 6 (effect of repeal)",
+       "mistakes": [
+        "Second part on effects of repeal (Section 6) not answered properly"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Companies Act: registration of charge within 30 days (Section 77)",
+       "mistakes": [
+        "Not conversant with Section 77"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Interpretation of Statutes: rule of literal construction",
+       "mistakes": [
+        "Did not refer to literal construction ('plain words require no explanation')",
+        "Did not explain that technical words take their technical sense"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "LLP Act: winding up by Tribunal (Section 64); annual return",
+       "mistakes": [
+        "Missed default in filing Statement of Account and Solvency or Annual Return for 5 consecutive years",
+        "Provisions and penalty for not filing Annual Return answered poorly"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Interpretation of Statutes: restrictive and extensive definitions",
+       "mistakes": [
+        "Above average; a few gave generalised answers and were penalised"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "LLP Act: transfer of partner's interest (Section 42)",
+       "mistakes": [
+        "Some gave general answers without substance"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a) (First alternative)",
+       "chapter": "Companies Act: place of EGM (Section 100(1))",
+       "mistakes": [
+        "Could not apply facts on whether EGM can be held in Dubai",
+        "Misread provision and said a company incorporated outside India can hold EGM abroad"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "FEMA: donations by companies (Schedule III)",
+       "mistakes": [
+        "Did not state RBI approval needed above 1% of forex earnings of previous three years or USD 50,00,000, whichever is less",
+        "Could not compute permissible donation from the figures"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Companies Act: variation of shareholders' rights (Section 48)",
+       "mistakes": [
+        "Could not determine the number of dissenting shareholders needed to apply to the Tribunal"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Companies Act: books at registered office; branch returns (Section 128, Rule 4(1))",
+       "mistakes": [
+        "Could not answer Section 128 and Rule 4(1)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Companies Act: private placement (Section 42(2), (6), (8); Rule 14)",
+       "mistakes": [
+        "Could not state resolution type, maximum offerees, consequences of non-allotment and timeline for use of funds"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)(i)",
+       "chapter": "Companies Act: voting by joint holders (Regulation 52, Table F)",
+       "mistakes": [
+        "Correct but generalised"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)(ii)",
+       "chapter": "Companies Act: deposits from public (Section 76(1))",
+       "mistakes": [
+        "Could not write Section 76(1)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(c)(i)",
+       "chapter": "General Clauses Act: power to dismiss (Section 16)",
+       "mistakes": [
+        "Correct but generalised"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(c)(ii)",
+       "chapter": "General Clauses Act: computation of time (Section 9)",
+       "mistakes": [
+        "Answered cheque dishonour not as required by Section 9"
+       ],
+       "type": [
+        "interpretation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Companies Act: bonus shares (Section 63(2))",
+       "mistakes": [
+        "Did not explain the prerequisites under Section 63(2)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "LLP Act: single partner (Section 6); winding up (Section 64)",
+       "mistakes": [
+        "Could not enumerate winding-up provisions under Section 64"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(b)(i)",
+       "chapter": "LLP Act: whistle-blower protection (Section 31)",
+       "mistakes": [
+        "Could not answer"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(b)(ii)",
+       "chapter": "LLP Act: false statement (Section 37)",
+       "mistakes": [
+        "Could not answer consequences"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "General Clauses Act: gender and number (Section 13)",
+       "mistakes": [
+        "Generalised, not as per Section 13"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b)(i)",
+       "chapter": "Companies Act: signing of audit report; qualifications (Section 145)",
+       "mistakes": [
+        "Could not answer"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b)(ii)",
+       "chapter": "Companies Act: expert's consent in prospectus of foreign company (Section 388)",
+       "mistakes": [
+        "Could not answer"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "Generalised / vague answers without the specific section, rule or substance asked",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Interpretation of Statutes maxims and rules (literal construction, Ejusdem Generis, Noscitur a Sociis, non-obstante, Absoluta Sententia..., rule of construction) not explained",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "theory"
+    },
+    {
+     "point": "Later parts of multi-part questions missed or incomplete though first part correct",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "incomplete"
+    },
+    {
+     "point": "General Clauses Act provisions not stated or not linked (Sections 5, 6, 9, 12, 13, 16; 'document', 'person')",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Correct conclusion written but the supporting provision wrong or missing",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "FEMA limits and computations wrong (commission, donation, export commission, LRS)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Acceptance of deposits: definition exclusions and eligibility/limits wrong",
+     "attempts": [
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "LLP winding up by Tribunal (Section 64) not enumerated or answered under the Partnership Act",
+     "attempts": [
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Private placement (Section 42) provisions answered generally",
+     "attempts": [
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Special notice (Section 115) confused or not applied",
+     "attempts": [
+      "2026-01",
+      "2025-01"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Registration / authentication of charges not known (Section 77, Rule 10)",
+     "attempts": [
+      "2026-01",
+      "2024-09"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Financial assistance for own shares (Section 67) limits not stated",
+     "attempts": [
+      "2025-09",
+      "2025-01"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Compulsory or direct questions not attempted",
+     "attempts": [
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "incomplete"
+    },
+    {
+     "point": "Presentation: lengthy or repetitive answers without substance",
+     "attempts": [
+      "2025-05",
+      "2024-09"
+     ],
+     "type": "presentation"
+    }
+   ]
+  },
+  {
+   "paper": "Intermediate Paper 3 Taxation",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1",
+       "chapter": "Income Tax: total income and tax under both regimes",
+       "mistakes": [
+        "Wrong depreciation rate on solar lighting system",
+        "No additional depreciation on large printing machine, so capital gain on its sale was wrong",
+        "Did not know depreciation on books is allowed as cash payment did not exceed Rs 10,000",
+        "Did not advise which regime is beneficial after computing both"
+       ],
+       "type": [
+        "calculation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Income Tax: residential status; agricultural income",
+       "mistakes": [
+        "Could not separate agricultural and business income",
+        "Wrongly apportioned income from sale of unprocessed coffee"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Income Tax: TDS",
+       "mistakes": [
+        "Applied Section 194J to interest on loan instead of 194A",
+        "Calculated TDS on whole cash withdrawal instead of amount above Rs 20 lakh / Rs 1 crore"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Income Tax: Salaries: perquisites, standard deduction",
+       "mistakes": [
+        "Wrong perquisite value for medical and foreign travel expenses",
+        "Gave standard deduction of Rs 75,000 instead of Rs 50,000"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Income Tax: Section 56(2)(x)",
+       "mistakes": [
+        "Missed that marriage gifts are not taxable even from non-relatives",
+        "Did not use stamp duty value on agreement date where consideration was paid by account payee cheque on/before that date"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Income Tax: house property under default regime",
+       "mistakes": [
+        "Restricted let-out interest to Rs 2 lakh and set off brought forward self-occupied loss though assessee was under default regime"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(b) (First alternative)",
+       "chapter": "Income Tax: return due date",
+       "mistakes": [
+        "Missed that due date for a non-working partner of an audited firm is 31 October"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "GST: composite supply, place of supply, stock transfer, ITC reversal",
+       "mistakes": [
+        "Treated machine hire with operator as mixed instead of composite supply",
+        "Treated it as intra-State despite the instruction to treat as inter-State",
+        "Did not conclude stock transfer to same-GSTIN branch is not a supply",
+        "Few explained why ITC is not reversed for RCM supplies unpaid beyond 180 days"
+       ],
+       "type": [
+        "concept",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "GST: value of supply: subsidy",
+       "mistakes": [
+        "Confused price-linked subsidy from NGO with that from State Government"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "GST: GTA under reverse charge; time of supply",
+       "mistakes": [
+        "Treated GTA to a partnership firm as forward charge, so time of supply was wrong"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "GST: taxable value",
+       "mistakes": [
+        "Did not read the question carefully: calculated tax instead of taxable value, or labelled tax as taxable value"
+       ],
+       "type": [
+        "interpretation",
+        "presentation"
+       ],
+       "advice": "Read the question carefully"
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "GST: interest (Rule 88B(1))",
+       "mistakes": [
+        "Could not explain interest when tax is paid by debiting cash ledger before/after return due date; interchanged the two cases"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q8(b)(i)",
+       "chapter": "GST: seamless flow of credit",
+       "mistakes": [
+        "Did not state it means 'without breaking the credit chain'; vague answers"
+       ],
+       "type": [
+        "theory"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1",
+       "chapter": "Income Tax: total income and tax under both regimes",
+       "mistakes": [
+        "Did not add back additional depreciation not allowed under default regime",
+        "Did not restrict pension contribution deduction to 14% of basic plus DA",
+        "Taxed industrial power tariff concession as other sources instead of business income",
+        "Taxed cash gift from father though exempt",
+        "Allowed Section 80GGC on political brochure advertisement, not allowed to individuals"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Income Tax: residential status",
+       "mistakes": [
+        "Knew provisions but could not apply them to the three situations"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Income Tax: TDS (Sections 194Q, 194C)",
+       "mistakes": [
+        "Wrong 194Q rate; deducted on whole purchase instead of amount above Rs 50 lakh",
+        "Applied 10% or 2% instead of 1% under 194C"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Income Tax: capital gains on land/building after 23 July 2024",
+       "mistakes": [
+        "Unaware that LTCG is computed without indexation for total income, the comparison being only for tax",
+        "So ignored surcharge"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Income Tax: Salaries: perquisites",
+       "mistakes": [
+        "Wrong rent-free accommodation, car transfer and video camera perquisites",
+        "Taxed laptop use, which is not a perquisite"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Income Tax: GTI under both regimes; set off and carry forward",
+       "mistakes": [
+        "Allowed full Rs 1,20,000 repair loan interest instead of Rs 30,000 limit",
+        "Taxed firm remuneration as salary instead of business income",
+        "Set off share of loss from firm (exempt source)",
+        "Adjusted betting loss, which cannot be set off or carried forward"
+       ],
+       "type": [
+        "legal provision",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(b) (First alternative)",
+       "chapter": "Income Tax: advance tax",
+       "mistakes": [
+        "Could not specify who is not required to pay advance tax"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(b) (Second alternative)",
+       "chapter": "Income Tax: revised and updated return",
+       "mistakes": [
+        "Unaware a return can be revised more than once",
+        "Unaware an updated return can be filed if it is a return of income though original was a loss return"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "GST: value of supply, blocked ITC, RCM",
+       "mistakes": [
+        "Did not deduct pre-agreed post-supply discount",
+        "Missed ITC block on services for construction of immovable property",
+        "Put personal-capacity renting of commercial property under RCM instead of forward charge"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "GST: exemptions, advances, RCM",
+       "mistakes": [
+        "Did not exempt accommodation at Rs 18,000 per person per month",
+        "Reduced advance for goods from taxable supply, unaware GST is not payable on advance for goods",
+        "Wrong reasoning for RCM on fees to person in non-taxable territory"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "GST: composite supply; ITC on truck",
+       "mistakes": [
+        "Taxed event with food at different rates instead of composite supply",
+        "Said ITC on truck not available though depreciation was not claimed on GST"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "GST: aggregate turnover; compulsory registration",
+       "mistakes": [
+        "Did not exclude RCM inward supplies from aggregate turnover",
+        "Did not state compulsory registration for RCM liability in Tripura"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "GST: e-way bill in Bill to Ship to model",
+       "mistakes": [
+        "General and vague answers, not based on law"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1",
+       "chapter": "Income Tax: total income under both regimes",
+       "mistakes": [
+        "Some computed tax though only total income was asked",
+        "Wrong depreciation on electric vehicle and house used for shop",
+        "Restricted self-occupied interest to Rs 2 lakh instead of 50% of interest (only first floor used)",
+        "Did not allow book expenses against royalty",
+        "Did not mention Chapter VI-A section numbers"
+       ],
+       "type": [
+        "calculation",
+        "interpretation",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Income Tax: taxability; deemed accrual",
+       "mistakes": [
+        "Computed interest for whole year instead of 7 months",
+        "Unaware patent royalty used for business in India is deemed to accrue in India"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Income Tax: TDS",
+       "mistakes": [
+        "Applied 194C instead of 194J for TV rights acquisition",
+        "Wrong 194-IB rate; did not state deduction in last month of the year"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Income Tax: Salaries and house property",
+       "mistakes": [
+        "Wrong rent-free accommodation rate",
+        "Interest-free loan perquisite for whole year instead of 7 months",
+        "Computed GAV for all four units though one was self-occupied"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Income Tax: Section 56(2)(x)",
+       "mistakes": [
+        "Taxed stamp duty difference in transferor's hands instead of transferee's",
+        "Unaware car is not 'property' for Section 56(2)(x)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Income Tax: clubbing, set off, partner's share",
+       "mistakes": [
+        "Clubbed wife's salary though no substantial interest",
+        "Did not set off F&O loss against restaurant profit",
+        "Missed that share of profit from firm is exempt (Section 10(2A))"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(b) (First alternative)",
+       "chapter": "Income Tax: PAN (Section 139A)",
+       "mistakes": [
+        "Unaware of mandatory PAN application and time limit"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "GST: time of supply, RCM, payment in cash",
+       "mistakes": [
+        "Did not say tax is payable on receipt of advance for services",
+        "Put car rental under RCM and took ITC, though neither RCM nor forward charge applied",
+        "Did not state RCM on independent director's services must be paid in cash"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "GST: value of supply",
+       "mistakes": [
+        "Unaware Government subsidy is excluded and NGO subsidy not linked to price is excluded",
+        "Included TCS in value",
+        "Did not say post-supply discount is not deductible if conditions fail"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "GST: ITC",
+       "mistakes": [
+        "Wrong reason for 'buy one get one' (supply of two goods for one price)",
+        "Unaware ITC on goods in lots is taken on the last lot",
+        "Unaware ITC on CSR goods and outdoor catering is blocked"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "GST: exemptions",
+       "mistakes": [
+        "Concluded taxable/exempt without legal reasoning",
+        "Taxed exam-related printing to an educational institution, which is exempt",
+        "Unaware affiliation charges to Government schools are exempt",
+        "Missed that food to in-patients is composite supply"
+       ],
+       "type": [
+        "legal provision",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "GST: interest on wrongly availed ITC",
+       "mistakes": [
+        "Did not explain interest is on ITC wrongly availed and utilised (Rs 90,000, not Rs 1,00,000)"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "GST: supply without consideration (Schedule I)",
+       "mistakes": [
+        "Used loose terms ('transfer of business assets', 'goods') instead of the legal wording",
+        "Wrote import of goods and mixed goods/services; only import of services from related person qualifies"
+       ],
+       "type": [
+        "legal provision",
+        "presentation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-01",
+     "items": [
+      {
+       "q": "Q1",
+       "chapter": "Income Tax: total income and tax",
+       "mistakes": [
+        "Wrong interest deduction on loan for reconstruction of self-occupied property",
+        "Allowed depreciation though payment over Rs 10,000 was in cash",
+        "Did not deduct actual power backup cost from power backup charges"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Income Tax: TDS by individual",
+       "mistakes": [
+        "Missed that individuals/HUF need not deduct on royalty or personal payments",
+        "Missed that teaching is not professional service"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Income Tax: micro and small enterprises; depreciation",
+       "mistakes": [
+        "Did not know MSE threshold limits",
+        "Wrong depreciation rate"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Income Tax: capital asset; agricultural income",
+       "mistakes": [
+        "Missed that dining table and chairs are personal effects, not capital assets",
+        "Treated dairy farming as agricultural income"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Income Tax: set off of losses",
+       "mistakes": [
+        "Set off share of loss from firm against other business income"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "GST: value, composite supply, ECO, ITC, RCM, place and time of supply",
+       "mistakes": [
+        "Did not give reason for transaction value of laptop to unrelated person",
+        "Did not treat printed letter cards as composite supply of goods",
+        "Treated omnibus service through ECO as exempt; supplier company pays tax",
+        "No reason for ITC denial on purchases from composition dealer",
+        "Unaware RCM on residential renting must be paid in cash",
+        "Wrong place of supply; time of supply not ascertained",
+        "Hence wrong net GST payable in cash"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "GST: composite supply (cinema ticket and snacks)",
+       "mistakes": [
+        "Called it mixed supply instead of composite supply at the principal supply's rate",
+        "Gave definitions instead of applying them"
+       ],
+       "type": [
+        "concept",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "GST: RCM; Schedule III",
+       "mistakes": [
+        "Did not state director's professional remuneration (TDS under 194J) is outside Schedule III and under RCM",
+        "Treated rent to Indian Railways as RCM instead of forward charge"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "GST: place of supply",
+       "mistakes": [
+        "Used event venue instead of recipient's location for registered person",
+        "Could not explain Bill to Ship to place of supply or the second goods movement"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "GST: revised tax invoice",
+       "mistakes": [
+        "Wrote 30 days instead of 1 month"
+       ],
+       "type": [
+        "legal provision",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "GST: rectification of returns (Section 39)",
+       "mistakes": [
+        "Confused actual filing date with due date of annual return"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "GST: time of supply: NHAI HAM projects (circular)",
+       "mistakes": [
+        "Most did not attempt",
+        "Lacked knowledge of the circular"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ],
+       "advice": "Frame the answer on Section 31(5) (continuous supply of services) with the relevant clarification"
+      },
+      {
+       "q": "Q8(b)(ii)",
+       "chapter": "GST: State taxes subsumed in GST",
+       "mistakes": [
+        "Listed six States instead of six State taxes"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-09",
+     "items": [
+      {
+       "q": "Q1",
+       "chapter": "Income Tax: business income",
+       "mistakes": [
+        "Unaware interest on delayed GST is compensatory and allowable",
+        "Unaware MSE payment deduction is on actual payment within MSMED Act time"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Income Tax: residential status of individual and HUF",
+       "mistakes": [
+        "Wrong days of stay",
+        "Unaware HUF's ROR/RNOR test uses Karta's conditions"
+       ],
+       "type": [
+        "calculation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Income Tax: TDS/TCS (194J, 194Q, 206C(1F), 206C(1H))",
+       "mistakes": [
+        "Did not explain consequences of non-deduction under 194J",
+        "Unaware of order: 206C(1F), then 194Q, then 206C(1H)"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Income Tax: perquisite: rent-free accommodation",
+       "mistakes": [
+        "Ignored new valuation rules from 1 September 2023 (old rules till 31 August 2023)"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Income Tax: capital gains: agricultural land (Section 54B)",
+       "mistakes": [
+        "Wrong Section 54B exemption",
+        "Unaware rural agricultural land gives no capital gain"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Income Tax: clubbing, partner's salary, gifts",
+       "mistakes": [
+        "Taxed partner's salary as Salaries instead of business income",
+        "Did not club wife's business loss funded by husband",
+        "Treated grandfather's sister as relative",
+        "Unclear on deemed ownership vs clubbing"
+       ],
+       "type": [
+        "concept",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(b) (First and Second alternative)",
+       "chapter": "Income Tax: revised return; updated return",
+       "mistakes": [
+        "Unaware revised return deadline is 31 December or completion of assessment, whichever earlier",
+        "Lacked knowledge of updated return"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "GST: exempt supply vs non-supply",
+       "mistakes": [
+        "Called exempt supplies 'not supply'"
+       ],
+       "type": [
+        "concept"
+       ],
+       "advice": "Understand and apply the legal definitions of exempt supply and non-supply"
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "GST: outward supplies",
+       "mistakes": [
+        "Treated some outward supplies as inward and took ITC"
+       ],
+       "type": [
+        "interpretation"
+       ],
+       "advice": "Read the question carefully"
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "GST: place of supply",
+       "mistakes": [
+        "Did not support answer with legal provisions"
+       ],
+       "type": [
+        "legal provision",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "GST: TDS and TCS rates",
+       "mistakes": [
+        "Interchanged TDS and TCS rates (used 0.5% instead of 1% each)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q7(b) and Q8",
+       "chapter": "GST: theory",
+       "mistakes": [
+        "Generalised, superficial answers without specific provisions"
+       ],
+       "type": [
+        "legal provision",
+        "theory"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-05",
+     "items": [
+      {
+       "q": "Q1",
+       "chapter": "Income Tax: total income and tax",
+       "mistakes": [
+        "Did not check Section 44AD",
+        "Did not restrict self-occupied interest to Rs 2,00,000",
+        "Did not allow Rs 50,000 under 80EE"
+       ],
+       "type": [
+        "legal provision",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Income Tax: TDS/TCS (194-I vs 194-IB; 206C(1F) vs 206C(1H))",
+       "mistakes": [
+        "Applied 194-IB instead of 194-I",
+        "Applied 206C(1H) instead of 206C(1F) to car sales"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)(i)",
+       "chapter": "Income Tax: deemed dividend (Section 2(22)(e))",
+       "mistakes": [
+        "Took 20% instead of 10% voting power for substantial interest"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)(ii)",
+       "chapter": "Income Tax: scientific research (Section 35)",
+       "mistakes": [
+        "Wrong deduction for revenue and capital research expenditure"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Income Tax: set off; clubbing",
+       "mistakes": [
+        "Set off brought forward house property loss against other heads",
+        "Clubbed major son's FD interest with parent"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(b) (First and Second alternative)",
+       "chapter": "Income Tax: return filing requirement",
+       "mistakes": [
+        "Used Rs 2,50,000 instead of Rs 3,00,000 under default regime",
+        "Unaware of Notification 37/2022; used seventh proviso to Section 139(1)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "GST: value of supply, nature of supply, ITC use",
+       "mistakes": [
+        "No reason for including freight (composite supply)",
+        "No reason for including municipal tax",
+        "Could not tell inter/intra-State in Bill to Ship model",
+        "ITC use not explained with working notes"
+       ],
+       "type": [
+        "presentation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "GST: exemptions",
+       "mistakes": [
+        "Wrong reasoning for chief selector pay and sugarcane warehousing",
+        "Unaware western music dance is taxable (exemption is for folk/classical up to Rs 1,50,000)"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "GST: ITC on voluntary registration",
+       "mistakes": [
+        "Did not state ITC on stock held the day before registration, within one year of invoice"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "GST: place of supply: passenger transport",
+       "mistakes": [
+        "Treated onward and return as one journey"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "GST: interest",
+       "mistakes": [
+        "Wrong number of days; missed leap year",
+        "Did not round off interest though instructed"
+       ],
+       "type": [
+        "calculation",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "GST: TCS by e-commerce operator",
+       "mistakes": [
+        "Did not state every ECO, not being an agent, must collect TCS"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "GST: post-supply discount (Section 15(3))",
+       "mistakes": [
+        "Did not mention linking discount with invoices"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "Income Tax: wrong TDS/TCS section chosen (194-I/194-IB, 194C/194J, 194J/194A, 194Q/206C) or wrong rate/threshold applied",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Income Tax: house property interest under Section 24(b) wrongly limited or allowed (Rs 2 lakh, Rs 30,000, 50% use, default regime)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Income Tax: set off and carry forward rules misapplied (house property loss, firm loss, F&O, betting, default regime)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Income Tax: depreciation errors (rates, additional depreciation, cash payment over Rs 10,000)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Income Tax: salary perquisites (rent-free accommodation, loans, medical/travel) valued wrongly",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-09"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Income Tax: partner's remuneration/share of profit or loss from firm wrongly treated",
+     "attempts": [
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Income Tax: gifts and Section 56(2)(x) (relative, marriage, car, transferee, stamp duty date)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-09"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Income Tax: returns (filing, due date, revised, updated, PAN) provisions not known",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Income Tax: residential status / agricultural income not applied correctly",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "GST: composite vs mixed supply misidentified",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "GST: reverse charge applicability wrong (renting, GTA, director, car rental, railways) and RCM tax not paid in cash",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "GST: place of supply wrong or not supported by provisions (incl. Bill to Ship to, inter vs intra-State)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "GST: taxable/exempt conclusions without legal reasoning",
+     "attempts": [
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "presentation"
+    },
+    {
+     "point": "GST: value of supply errors (subsidy, TCS, post-supply discount conditions)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "GST: interest computation wrong (days, ITC basis, Rule 88B)",
+     "attempts": [
+      "2026-01",
+      "2025-05",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "GST: blocked credits not recognised",
+     "attempts": [
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Generalised/vague theory answers without specific provisions",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2024-09"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Question not read carefully (outward vs inward, tax vs taxable value, inter-State instruction, extra computation not asked)",
+     "attempts": [
+      "2026-01",
+      "2025-05",
+      "2024-09"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Presentation: working notes, section numbers, exact legal terms and time limits (1 month, not 30 days), rounding as instructed",
+     "attempts": [
+      "2025-05",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "presentation"
+    }
+   ]
+  },
+  {
+   "paper": "Intermediate Paper 4 Cost and Management Accounting",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Packaging cost allocation (chapter not named in report)",
+       "performance": "Average",
+       "mistakes": [
+        "Difficulty in calculating cost per large and small box correctly, leading to incorrect allocation of packaging cost among finished products"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Joint Products and By-Products",
+       "performance": "Below Average",
+       "mistakes": [
+        "Apportioned joint costs among joint products without crediting the net realisable value of the by-product as required by the question"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Employee Cost (Halsey and Rowan)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Cost Sheet",
+       "performance": "Average",
+       "mistakes": [
+        "Could not calculate raw material consumed correctly when cost of production was the given base figure (working backwards)"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Process Costing",
+       "performance": "Poor",
+       "mistakes": [
+        "Lack of understanding of treatment of abnormal loss due to accident and damaged containers in process account and income statement"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Service Costing",
+       "performance": "Below Average",
+       "mistakes": [
+        "Difficulty calculating total salary of direct professionals using the assumption that cost of processing a car loan application equals that of a gold loan application"
+       ],
+       "type": [
+        "calculation",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Batch Costing",
+       "performance": "Average",
+       "mistakes": [
+        "Failed to calculate total cost per batch correctly, so later steps (minimum fee per trainee, minimum % of batch to be filled) went wrong"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Standard Costing (material, labour, variable overhead variances)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Cost Accounting System (reconciliation of cost and financial profit)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Lack of conceptual understanding of absorption of fixed overheads on the basis of normal production capacity"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Overheads - Absorption Costing (machine hour/insurance premium)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Failed to calculate paid hours and effective machine hours correctly"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Budget and Budgetary Control (capacity ratios)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Failed to calculate standard hours and budgeted hours correctly, leading to wrong ratios (standard capacity usage ratio, actual usage of budgeted capacity ratio)"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Marginal Costing (opportunity cost)",
+       "performance": "Average",
+       "mistakes": [
+        "Lack of understanding of opportunity cost: used both market demand and production capacity instead of taking the lower of the two to arrive at possible contribution for each product"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Introduction to Cost and Management Accounting (classification by function and variability)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Employee Cost (choice of incentive scheme)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not justify the recommended incentive scheme with appropriate reasoning",
+        "Did not explain why the selected scheme was most suitable under the given circumstances"
+       ],
+       "type": [
+        "interpretation",
+        "theory"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Activity Based Costing (usefulness/suitability)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c) OR",
+       "chapter": "Budget and Budgetary Control (components of budgetary control system)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Unit and Batch Costing (selling price per desk)",
+       "performance": "Average",
+       "mistakes": [
+        "Some examinees could not grasp the concept correctly"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Employee Cost (Halsey and Rowan)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not calculate the normal hourly wage rate and material cost from the incentive-scheme data"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Standard Costing (overhead variances)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Service Costing (toll plaza)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Calculated total cost per month but did not understand the concept of equivalent units for toll rate per vehicle type"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Overheads - Absorption Costing (secondary distribution)",
+       "performance": "Average",
+       "mistakes": [
+        "Used step method instead of the simultaneous equation method required by the question"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Activity Based Costing",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Marginal Costing (limiting factor, optimum product mix)",
+       "performance": "Poor",
+       "mistakes": [
+        "Lack of knowledge of limiting factor (material) for optimum product mix"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Budget and Budgetary Control (production and raw material consumption budgets, machine hours)",
+       "performance": "Average",
+       "mistakes": [
+        "Failed to calculate total machine hours including maintenance time"
+       ],
+       "type": [
+        "calculation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Cost Accounting System (journal entries, non-integrated)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Material Cost (ABC inventory control)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Lack of knowledge of the ABC selective control concept (ranking and plan)"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Material Cost (EOQ, number of orders)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Overheads - Absorption Costing (over/under absorption entries)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Introduction to Cost and Management Accounting (responsibility centres)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Job Costing (advantages)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Employee Cost (factors for controlling employee cost)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c) OR",
+       "chapter": "Material Cost (uses of Bill of Material)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Marginal Costing (units to maintain same profit per unit)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not calculate variable cost per unit and fixed cost, so could not proceed to minimum units to be sold"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Joint Products and By-Products (NRV method)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Most could not calculate profits under the NRV method"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Employee Cost (labour turnover: replacement and flux methods)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Cost Sheet (weighted average apportionment of labour cost)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Failed to approach the question correctly (weighted average method for apportioning labour cost to products)"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Employee Cost (Halsey and Rowan: effective rate, savings, efficiency)",
+       "performance": "Average",
+       "mistakes": [
+        "Did not align the recommendation with the requirement of ensuring a 15% increase in workers' earnings",
+        "Chose the scheme mainly on savings to the company instead"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Activity Based Costing (unused capacity)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Service Costing (ticket prices)",
+       "performance": "Average",
+       "mistakes": [
+        "Failed to align all parameters given in the question",
+        "Could not apply the concept of equivalent units correctly"
+       ],
+       "type": [
+        "concept",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Cost Accounting System (reconciliation from net loss as per cost accounts)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Standard Costing (overhead variances incl. calendar variance)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Process and Operation Costing (equivalent units, WIP valuation)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Unit and Batch Costing (job vs batch costing - theory)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Budget and Budgetary Control (flexible budget)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Introduction to Cost and Management Accounting (types of cost, relevant/non-relevant)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Activity Based Costing (cost hierarchy classification)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Process and Operation Costing (methods of WIP valuation)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c) OR",
+       "chapter": "Introduction to Cost and Management Accounting (scope of cost accounting)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      }
+     ]
+    },
+    {
+     "attempt": "2025-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Marginal Costing (BEP, indifference point)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Unit and Batch Costing (contribution per good unit after rejections)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Material Cost (maximum and minimum consumption)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Cost Sheet",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Employee Cost (Halsey 50% and Rowan)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Process Costing (process, normal loss, abnormal gain accounts)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Marginal Costing (alternatives)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Service Costing (bus fare)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Overheads - Absorption Costing (recovery rates, cost statement)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Standard Costing (labour)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Cost Accounting System (integrated journal entries)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Job Costing (spoiled and defective work)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Cost Accounting System (reconciliation steps)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Introduction to Cost and Management Accounting (cost units)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Overheads (control of selling and distribution overheads)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c) OR",
+       "chapter": "Overheads (basis of re-apportionment of service department overheads)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      }
+     ]
+    },
+    {
+     "attempt": "2024-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Batch Costing (cost per batch, fee per student)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Cost Accounting System (reconciliation)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Marginal Costing (special order at reduced price)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Cost Sheet",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Employee Cost and Direct Expenses (labour cost to job vs overheads)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Activity Based Costing (vs traditional absorption)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Budget and Budgetary Control (flexible budget)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Standard Costing (material and labour variances)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Service Costing (BOT approach, toll road costs)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Overheads (machine hour rate)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Marginal Costing (dealer's proposal)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Introduction to Cost and Management Accounting (digital costing system benefits)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Standard Costing / Budgetary Control (definitions)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Joint Products and By-Products (treatment of by-products)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c) OR",
+       "chapter": "Job and Batch Costing (differences)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      }
+     ]
+    },
+    {
+     "attempt": "2024-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Material Cost (EOQ, re-order level, quantity discount)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Joint Products and By-Products (physical unit and contribution methods)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Budget and Budgetary Control (activity and capacity ratios)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Activity Based Costing (customer profitability)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Service Costing (airline)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Budget and Budgetary Control (profits at capacity levels)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Cost Accounting System (reconciliation)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Process and Operation Costing (abnormal loss/gain, costing P&L)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Overheads (under-absorption and its treatment)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Employee Cost (profit lost due to labour turnover)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Marginal Costing (BES, sales for target profit)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Budget and Budgetary Control (feedback and feedforward control)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Introduction to Cost and Management Accounting (cost control vs cost reduction)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Material Cost (waste vs scrap, treatment of scrap)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Unit and Batch Costing (description, industries)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(c) OR",
+       "chapter": "Employee Cost (idle time and its treatment)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "Theory questions in Q6 (including the OR choice) were rated Below Average or Poor in every attempt",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "theory"
+    },
+    {
+     "point": "Service Costing: could not apply the concept of equivalent units / align the given parameters when computing rates (toll rates, ticket prices) or cost per unit",
+     "attempts": [
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Incentive schemes: recommendation not justified against the question's specific conditions (e.g. 15% increase in workers' earnings) / no reasoning for suitability",
+     "attempts": [
+      "2026-01",
+      "2025-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Joint and by-products: errors in apportioning joint cost / computing profit under NRV (e.g. not crediting by-product NRV)",
+     "attempts": [
+      "2026-01",
+      "2025-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Marginal Costing: errors in basics needed for decisions - variable/fixed cost, limiting factor, opportunity cost (lower of demand and capacity)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Budgetary control ratios: standard hours / budgeted hours computed wrongly, so capacity and activity ratios wrong (Below Average both times)",
+     "attempts": [
+      "2026-01",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Overheads: hours base computed wrongly (paid hours, effective machine hours, total machine hours incl. maintenance) or wrong method used (step method instead of required simultaneous equations)",
+     "attempts": [
+      "2026-01",
+      "2025-09"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "An early wrong figure (cost per box, cost per batch, variable cost per unit) carried forward made every later part wrong",
+     "attempts": [
+      "2026-01",
+      "2025-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Cost Accounting System journal entries (integrated / non-integrated) only Below Average or Average",
+     "attempts": [
+      "2025-09",
+      "2025-01"
+     ],
+     "type": "format"
+    }
+   ]
+  },
+  {
+   "paper": "Intermediate Paper 5 Auditing and Ethics",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Quality Control - SA 220 / SQC 1 (engagement partner, EQCR)",
+       "mistakes": [
+        "Omitted, or gave vague generic statements on, the engagement partner's responsibility for direction, supervision and review",
+        "Missed compliance with professional standards, appropriateness of report, sufficiency of evidence, timely review of documentation, consultation on contentious matters",
+        "Unclear on EQCR applicability: mandatory for listed entities, conditional for others",
+        "Did not mention that the auditor's report cannot be dated before completion of EQCR, or that differences of opinion are resolved per firm policy"
+       ],
+       "type": [
+        "incomplete",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Nature of engagements - SRS 4410, SAE 3400; reasonable vs limited assurance",
+       "mistakes": [
+        "Confused assurance engagements with related services and quoted wrong standards",
+        "Did not recognise SRS 4410 (Revised) in part (i); wrong standard or could not recall SAE 3400 in part (ii)",
+        "Part (iii): generic, poorly structured differences without level of assurance, nature/extent of procedures and form of conclusion; examples wrong or missing"
+       ],
+       "type": [
+        "legal provision",
+        "concept",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Audit Evidence - SA 501 (letter of inquiry to legal counsel)",
+       "mistakes": [
+        "Omitted essential components of the letter, esp. management's assessment of litigation outcome and request to counsel to comment on its reasonableness",
+        "On management refusal: did not refer to modification of opinion under SA 705 or link inability to obtain evidence to modification"
+       ],
+       "type": [
+        "incomplete",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Written Representations - SA 580",
+       "mistakes": [
+        "Missed key representations: management's responsibility for preparing FS, reasonableness of estimates, completeness of related party disclosures, subsequent events",
+        "Wrote generic matters (access to information, completeness of records, internal controls) not relevant to the requirement",
+        "Did not link representations to the financial statements"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Quality Control - SQC 1 (acceptance and continuance of client relationships)",
+       "mistakes": [
+        "Did not identify the three circumstances: new client, continuance of existing engagement, new engagement with existing client",
+        "Omitted management integrity, firm's competence and communication with predecessor auditor"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "CARO 2020 - clause 3(ii)(a) physical verification of inventories",
+       "mistakes": [
+        "Covered only selective aspects; missed reasonableness of intervals, adequacy of procedures and treatment of discrepancies",
+        "Wrongly said 10% or more discrepancies on 'revaluation' are reportable (it relates to physical verification)",
+        "Conclusion discussed management's responsibility or justified ERP instead of auditor's reporting responsibility when physical verification not done"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Audit Report - SA 706 Emphasis of Matter",
+       "mistakes": [
+        "Confused EOM with Other Matter or Key Audit Matter paragraphs",
+        "Gave general or inappropriate examples (going concern, general litigation, non-compliance with policies) instead of exceptional litigation, significant subsequent events, early adoption of accounting standards"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Risk Assessment - automated environment",
+       "mistakes": [
+        "Discussed general aspects (password controls, general IT controls, IT risks) instead of the specific considerations to understand and evaluate",
+        "Merely listed key terms without explanation",
+        "Did not link understanding of the automated environment to audit planning and performance"
+       ],
+       "type": [
+        "interpretation",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Nature, Objective and Scope of Audit - misstatement",
+       "mistakes": [
+        "Did not support meaning with relevant examples, or gave generic/unrelated examples",
+        "Did not analyse the case (capital expenditure treated as revenue) and conclude it is a misstatement, with reasoning"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Audit of Items of FS - PPE recognition criteria and cost elements",
+       "mistakes": [
+        "Omitted recognition criteria for PPE; covered cost elements only partially",
+        "Did not analyse the specific expenses given",
+        "Wrongly included inauguration expenses in cost of PPE; no reasoning for including testing costs"
+       ],
+       "type": [
+        "incomplete",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Quality Control - SQC 1 (independence, EQCR)",
+       "mistakes": [
+        "Vague or missing explanation of mechanisms to ensure compliance with independence",
+        "Confused EQCR applicability between listed and other entities",
+        "Unclear about written confirmations of independence: periodicity and from whom"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Completion and Review - SA 560 (after FS issued)",
+       "mistakes": [
+        "Incomplete, fragmented procedures not in logical sequence",
+        "Omitted discussion with management/TCWG, evaluation of need for amendment, procedures on amended FS",
+        "Unclear on reporting: new auditor's report, modified opinion or EOM/OM paragraph",
+        "Did not address action to prevent reliance when management does not act"
+       ],
+       "type": [
+        "incomplete",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Special entities - NGO (verification of income receipts)",
+       "mistakes": [
+        "Listed sources of income instead of verification procedures for each category",
+        "Did not distinguish grants, subscriptions, membership fees, fund-raising",
+        "Missed checks with registers, agreements, bank deposits and FCRA compliance"
+       ],
+       "type": [
+        "interpretation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Audit Planning - SA 300 (involvement of team, discussion with management)",
+       "mistakes": [
+        "Discussed general benefits of planning instead of the specific requirement",
+        "Did not address the two scenarios or apply SA 300 in context",
+        "Did not give a clear conclusion for each part (whether Mr. Hardik's view was justified)"
+       ],
+       "type": [
+        "interpretation",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Audit of Banks - asset classification and provisioning",
+       "mistakes": [
+        "Computed provision but did not state/evaluate correctness of classification",
+        "Did not separate secured and unsecured portions; wrong percentages",
+        "Overlooked or misapplied erosion in value of security"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Risk Assessment - SA 610 using internal audit function",
+       "mistakes": [
+        "Incomplete coverage of circumstances",
+        "Misread the question: discussed when the external auditor may use internal audit work, instead of when less use is required",
+        "Missed higher judgement, higher RMM, lack of objectivity, lower competence"
+       ],
+       "type": [
+        "interpretation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Special entities - Government audit (rules, regulations, orders)",
+       "mistakes": [
+        "Many did not attempt this alternative",
+        "Generic expenditure-audit points instead of specific checks",
+        "Missed consistency with Constitution and laws, conformity with C&AG requirements, no conflict with higher authority, proper rule-making authority"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Audit Evidence - most appropriate evidence for an assertion",
+       "mistakes": [
+        "Discussed sufficiency and appropriateness of evidence instead of identifying the best evidence",
+        "Could not identify the evidence giving highest satisfaction about the assertion (though cash and pledged investments evidence was correct)"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Risk Assessment - identifying and assessing RMM",
+       "mistakes": [
+        "Did not explain how the auditor meets the objective",
+        "Described components of RMM and described risk assessment procedures incorrectly"
+       ],
+       "type": [
+        "interpretation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Audit Evidence - inventory count on a date other than balance sheet date",
+       "mistakes": [
+        "Did not describe the procedures correctly",
+        "Did not address verifying that changes between count date and FS date are correctly recorded",
+        "Did not differentiate procedures for each situation"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Risk Assessment and Internal Control - deficiency and significant deficiency",
+       "mistakes": [
+        "Could not describe significant deficiency; confused examples of deficiencies with factors that define a significant deficiency"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "Audit Report - SA 701 Key Audit Matters",
+       "mistakes": [
+        "Incomplete purpose of communicating KAM; general audit reporting statements",
+        "Did not explain that KAM is not a substitute for FS disclosure",
+        "Wrote the definition of KAM, which was not required"
+       ],
+       "type": [
+        "incomplete",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Audit Report - IFC reporting exemption and CARO applicability (private company)",
+       "mistakes": [
+        "Could not state conditions under which IFC reporting is not applicable to a private company; missed turnover and borrowing thresholds",
+        "Listed CARO criteria incorrectly, mixed up limits, and did not say all three conditions must be met together"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Ethics and Terms of Engagement - SA 210 revising terms",
+       "mistakes": [
+        "General statements about engagement letters / purpose of SA 210 instead of specific conditions",
+        "Wrongly cited change in audit fees or rotation of auditors"
+       ],
+       "type": [
+        "legal provision",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Audit of Banks - take-out finance and income recognition on NPA",
+       "mistakes": [
+        "Not aware of take-out finance; wrote definitions of takeover finance or long-term loans",
+        "Could not state objectives (more sources for infrastructure, exposure and asset-liability mismatch, longer-tenor debt); irrelevant points"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Audit Documentation - discussions on receivable under financial crisis",
+       "mistakes": [
+        "Wrote general documentation requirements instead of nature of discussions, persons involved, timing and resolution of inconsistencies",
+        "Ignored case facts (M/s Raj Enterprises, provision recommended vs accepted)"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Quality Control - SQC 1 client integrity",
+       "mistakes": [
+        "Described general pre-engagement or planning steps instead of prescribed matters (reputation of owners/management, nature of business, attitude to financial reporting, indications of criminal activity)"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Audit Evidence - statistical sampling",
+       "mistakes": [
+        "Said statistical sampling is 'more accurate/reliable' without reasons (probability theory, no bias, projection to population)",
+        "Did not apply to the case of over one lakh sales transactions or mention large homogeneous populations",
+        "Suggested judgemental methods, or haphazard/judgemental selection instead of random sampling"
+       ],
+       "type": [
+        "concept",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Audit Planning - direction, supervision and review",
+       "mistakes": [
+        "Did not explain that the audit plan must be updated when new information or unexpected events arise"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Audit of Items of FS - borrowings (existence)",
+       "mistakes": [
+        "Missed board minutes approval, covenant compliance, charges on assets (incl. pari passu), discharge of securities",
+        "Did not trace fresh borrowings and repayments to bank statements and books"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Special entities - LLP audit",
+       "mistakes": [
+        "Did not identify sources of verification: engagement letter, LLP agreement, minutes book"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Audit of Items of FS - inventory disclosure under Schedule III",
+       "mistakes": [
+        "Wrote audit procedures (counting, valuation) instead of Schedule III disclosure requirements",
+        "Missed the classification (RM, WIP, FG, stock-in-trade, stores and spares, loose tools, others) and separate disclosure of goods-in-transit"
+       ],
+       "type": [
+        "interpretation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Special entities - Government audit (stores and inventories)",
+       "mistakes": [
+        "General physical verification/valuation points instead of government-specific issues (purchase regulations, excessive holdings, reasonableness of prices and contract terms)"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(c) OR",
+       "chapter": "Ethics - classification of threats",
+       "mistakes": [
+        "Threats identified correctly but some gave incorrect reasons"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Audit Evidence - meaning of 'available' and most appropriate evidence",
+       "mistakes": [
+        "Could not explain the term 'available' or reasoning for the conclusion",
+        "Did not mention monthly statements or balance confirmations for book debts",
+        "Did not explain that appropriate evidence comes from expert knowledge, experience and prior knowledge of what is available"
+       ],
+       "type": [
+        "interpretation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Risk Assessment - controls in automated environment",
+       "mistakes": [
+        "Could not categorise types of controls (though controls against given areas were identified correctly)"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Audit Documentation - completion memorandum",
+       "mistakes": [
+        "Meaning correct but significance not explained properly"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Nature of Audit - engagement and quality control standards",
+       "mistakes": [
+        "Knew names but could not explain the standards or the purpose of issuing them"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "CARO 2020 - clause 3(x)",
+       "mistakes": [
+        "Lacked knowledge of clause (x); some wrote clause (ix) on loans/borrowings instead"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Audit of Items of FS - sales (measurement assertion)",
+       "mistakes": [
+        "Wrote general sales verification and tests of controls instead of procedures for the measurement assertion"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Risk Assessment - tests of control over sales (debtors)",
+       "mistakes": [
+        "Wrote general vouching of debtors; focused on tests of details instead of tests of controls"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Written Representations - SA 580 other representations",
+       "mistakes": [
+        "Wrote management's required representations instead of 'other representations' that supplement them"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Risk Assessment - internal control of a multiplex cinema",
+       "mistakes": [
+        "Explained internal control of an organisation in general instead of the cinema-hall context"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Audit of Items of FS - CSR disclosure in notes",
+       "mistakes": [
+        "Wrote audit procedures instead of verification of disclosure requirements"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Audit Planning - SA 300 audit strategy",
+       "mistakes": [
+        "Could not explain need for audit strategy or the factors to consider",
+        "Simply concluded the planned inquiry was in line with SA 300 without discussing legal/regulatory framework and compliance"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Audit of Items of FS - segment information",
+       "mistakes": [
+        "Failed to explain auditor's key responsibilities",
+        "Could not specify procedures to check presentation methods comply with the framework"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Risk Assessment - control environment and fraud",
+       "mistakes": [
+        "Could not justify why a satisfactory control environment is not an absolute deterrent to fraud",
+        "Answered on inherent limitations of internal control instead of control environment"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Nature of Audit - historical vs prospective financial information",
+       "mistakes": [
+        "Gave general differences; irrelevant discussion of types of assurance",
+        "Could not state the level of assurance on prospective financial information (only a few said moderate)"
+       ],
+       "type": [
+        "interpretation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "Audit Evidence - sufficiency",
+       "mistakes": [
+        "Some could not explain the factors determining sufficiency"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Audit of Items of FS - intangible assets (Schedule III, additions)",
+       "mistakes": [
+        "Could not explain audit procedures for additions to intangible assets"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Completion and Review - going concern and cash flow forecast",
+       "mistakes": [
+        "Identified going concern but could not explain auditor's purpose in the situation",
+        "Wrote general answers on procedures for the cash flow forecast"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Audit Report - disclaimer of opinion",
+       "mistakes": [
+        "Did not amend heading to 'Basis for Disclaimer of Opinion'",
+        "Could not state items not to be included in the report when opinion is disclaimed"
+       ],
+       "type": [
+        "format",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Audit Report - Emphasis of Matter",
+       "mistakes": [
+        "Identified EOM but could not state matters to be included in the EOM paragraph",
+        "Unnecessarily wrote CARO, KAM and Other Matter provisions"
+       ],
+       "type": [
+        "incomplete",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Audit Documentation - strategy, plan, significant changes",
+       "mistakes": [
+        "Wrote meaning of strategy/plan/changes instead of their documentation"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Completion and Review - those charged with governance",
+       "mistakes": [
+        "Gave only one or two of five expected points",
+        "Some wrote matters to be communicated to TCWG instead of who TCWG are"
+       ],
+       "type": [
+        "incomplete",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Special entities - co-operative society investment of funds",
+       "mistakes": [
+        "Lacked knowledge of section 32 of the Central Act; correct conclusion but no justification from the provisions"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Special entities - verification of fees collected (educational institution)",
+       "mistakes": [
+        "Listed items/records in isolation; did not explain procedures (tracing, comparing, totalling, confirming, cross-checking, authorising)"
+       ],
+       "type": [
+        "presentation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Audit Report - comparative financial statements",
+       "mistakes": [
+        "Could not state matters in the modification paragraph",
+        "Referred to 'Other Matter paragraph' but could not state its contents"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Audit Evidence - types of audit tests",
+       "mistakes": [
+        "Few attempted; could not give factors deciding which tests to apply"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Completion and Review - SA 560 (facts known after report, before issue)",
+       "mistakes": [
+        "Could not conclude that the auditor has no obligation to perform procedures after the report date",
+        "Mentioned new report without stating its date must not be earlier than approval of amended FS"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "Audit Evidence - sample selection methods",
+       "mistakes": [
+        "Identified methods but explanations wrong; mixed up stratified with random, and block with interval sampling"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q1(d)",
+       "chapter": "CARO 2020 - clause 3(vii)(a) and (b) statutory dues",
+       "mistakes": [
+        "Could not state reporting requirements for undisputed arrears and disputed statutory dues"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Risk Assessment - tests of control (inquiry, re-performance)",
+       "mistakes": [
+        "Could not explain test of control procedures; did not identify re-performance as applicable"
+       ],
+       "type": [
+        "concept",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "Audit of Items of FS - ratios under Schedule III",
+       "mistakes": [
+        "Could not mention the required ratios; listed GP ratio, liquidity ratio and others not mandated",
+        "Could not explain disclosure rules for ratios"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(d)",
+       "chapter": "Audit Planning - audit strategy vs audit plan",
+       "mistakes": [
+        "Explained each separately instead of the relationship between them"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Risk Assessment - components of internal control",
+       "mistakes": [
+        "Could not identify the correct component for each case",
+        "Confused 'monitoring of controls' with 'monitoring activities'",
+        "Listed all components generally, or copied the question"
+       ],
+       "type": [
+        "concept",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Audit Documentation - items not part of documentation",
+       "mistakes": [
+        "Correct conclusion on draft inventory sheet but did not list excluded items; some listed items that are included"
+       ],
+       "type": [
+        "incomplete",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Audit of Banks - out of order cash credit account",
+       "mistakes": [
+        "Could not explain out-of-order conditions; gave general NPA conditions"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Audit Report - unmodified opinion phrases",
+       "mistakes": [
+        "Gave irrelevant points on modified opinion",
+        "Mentioned 'true and fair view' but missed 'present fairly in all material respects'"
+       ],
+       "type": [
+        "interpretation",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q4(d)",
+       "chapter": "Special entities - co-operative society special report to Registrar",
+       "mistakes": [
+        "Discussed irregularities generally instead of specific special-report matters"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "Audit Planning - periodic review of audit programme",
+       "mistakes": [
+        "Correct conclusion on reusing last year's programme but no discussion of periodic review",
+        "Wrote general advantages/disadvantages of audit programme"
+       ],
+       "type": [
+        "incomplete",
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Audit Evidence - SA 620 using actuary-expert",
+       "mistakes": [
+        "Missed obtaining an understanding of the expert's work (competence and objectivity were covered)"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "Nature of Audit - digital technology in audit",
+       "mistakes": [
+        "General benefits of digital technology instead of how it helps auditors"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Audit of Banks - provisions and contingencies",
+       "mistakes": [
+        "Could not describe specific points for different situations"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(a) Alternative",
+       "chapter": "Risk Assessment - deficiency and communication of significant deficiency",
+       "mistakes": [
+        "Very few gave meaning of deficiency; discussion of communication of significant deficiency incorrect"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Audit Evidence - positive confirmation requests",
+       "mistakes": [
+        "Did not discuss 'exception' where response shows a difference"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(d)",
+       "chapter": "Audit of Items of FS - lease agreement",
+       "mistakes": [
+        "Misread question and wrote conditions of financial lease"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "Audit Planning - audit programme",
+       "mistakes": [
+        "Correct conclusion but could not explain matters considered while preparing an audit programme"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "Audit Report - IFC reporting under Companies Act, 2013",
+       "mistakes": [
+        "Answered internal control instead of internal financial controls",
+        "Unaware of responsibilities of independent directors and audit committee on IFC"
+       ],
+       "type": [
+        "interpretation",
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "Audit Evidence - inquiries of management and others",
+       "mistakes": [
+        "General points instead of specific inquiries of marketing and IS personnel"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q2(c)",
+       "chapter": "Nature of Audit - inherent limitations",
+       "mistakes": [
+        "Listed limitations in bullet points without explanation"
+       ],
+       "type": [
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q2(d)",
+       "chapter": "Audit Planning - directing engagement team",
+       "mistakes": [
+        "Partial (one or two factors) or general points instead of specific factors"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "Audit Planning",
+       "mistakes": [
+        "General planning points instead of aspects prior to identifying and assessing RMM"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "Written Representations - SA 580",
+       "mistakes": [
+        "Could not relate that representation date should be before the date of the auditor's report"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q3(c)",
+       "chapter": "Risk Assessment - manual vs automated elements",
+       "mistakes": [
+        "Covered only judgement/discretion; missed other specific points"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q3(d)",
+       "chapter": "Risk Assessment - SA 610 coordination with internal audit",
+       "mistakes": [
+        "Discussed evaluating and relying on internal auditor's work instead of coordination"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "Audit Evidence - selecting specific items",
+       "mistakes": [
+        "Wrote sampling methods instead of factors and specific items to select"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "Audit Evidence - SA 600 work of other auditor",
+       "mistakes": [
+        "Wrote evaluation of other auditor instead of procedures for sufficient evidence"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "Audit of Items of FS - loans to promoters, directors, KMP, related parties",
+       "mistakes": [
+        "No idea of Companies Act disclosure requirements; wrote security/interest points"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q4(d)",
+       "chapter": "Audit Evidence - analytical procedures for purchases",
+       "mistakes": [
+        "Wrote types of analytical procedures instead of specific procedures for purchases"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "Audit of Items of FS - costs not part of PPE",
+       "mistakes": [
+        "Gave wrong examples such as depreciation and borrowing cost"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(d)",
+       "chapter": "CARO 2020 - Nidhi company clause",
+       "mistakes": [
+        "Missed prescribed ratio and percentage parameters and default in interest/principal repayment"
+       ],
+       "type": [
+        "legal provision",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "Quality Control - SA 220 engagement partner and EQCR",
+       "mistakes": [
+        "Wrote qualities of engagement partner instead of responsibilities for EQCR"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(a) Alternative",
+       "chapter": "Special entities - NGO corpus and revolving fund",
+       "mistakes": [
+        "Treated corpus as capital contribution; could not explain revolving fund",
+        "Related terms to specific/general use of funds"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "Audit of Banks - prudential norms on government-guaranteed advances",
+       "mistakes": [
+        "Did not distinguish State and Central government guarantees; missed invocation of Central Government guarantee"
+       ],
+       "type": [
+        "legal provision"
+       ]
+      },
+      {
+       "q": "Q6(c)",
+       "chapter": "Audit Documentation - misstatements",
+       "mistakes": [
+        "Wrote procedures on misstatements instead of required documentation"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q6(d)",
+       "chapter": "Audit of Items of FS - finance lease (AS 19)",
+       "mistakes": [
+        "Some did not state the option to buy at the end of lease term"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "Wrote general/generic points on the topic instead of the specific requirement of the question",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Answered an adjacent topic: e.g. procedures instead of documentation/disclosure, tests of details instead of tests of controls, meaning instead of documentation, relying on internal audit instead of reduced use/coordination",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Did not apply the answer to the case facts given (entity, amounts, scenarios)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Right conclusion without the provisions/reasoning behind it, or no clear conclusion for each part",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "presentation"
+    },
+    {
+     "point": "Listed key terms/points or records in isolation (bullets) without explanation or a logical sequence",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "presentation"
+    },
+    {
+     "point": "CARO 2020 clause requirements stated incompletely or mixed up with another clause (3(ii)(a), applicability limits, (x) vs (ix), (vii), Nidhi clause)",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Confusion between EOM, Other Matter and KAM paragraphs; could not state their contents",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-01"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "EQCR applicability (listed vs others) and engagement partner responsibilities under SA 220 / SQC 1 unclear",
+     "attempts": [
+      "2026-01",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Sampling: sampling methods confused (stratified/random, block/interval, haphazard/judgemental vs random) or methods written instead of what was asked",
+     "attempts": [
+      "2025-09",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "SA 580 written representations: content missed or required vs other representations confused; date before auditor's report",
+     "attempts": [
+      "2026-01",
+      "2025-05",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "SA 560 subsequent events: obligations and new-report dating/reporting unclear",
+     "attempts": [
+      "2026-01",
+      "2024-09"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Bank audit: NPA/asset classification, out-of-order accounts, take-out finance, provisioning percentages and guarantees not known",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Internal control deficiency vs significant deficiency confused",
+     "attempts": [
+      "2025-09",
+      "2024-09"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "SA 610: wrote about relying on internal audit instead of coordination / circumstances for less use",
+     "attempts": [
+      "2026-01",
+      "2024-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "PPE costs: wrong items treated as cost (inauguration, depreciation, borrowing cost); recognition criteria omitted",
+     "attempts": [
+      "2026-01",
+      "2024-05"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Audit planning/strategy answers generic; strategy-plan relationship, documentation and SA 300 application missed",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Schedule III requirements (ratios, inventory classification, intangibles) replaced by audit procedures or irrelevant items",
+     "attempts": [
+      "2025-09",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "legal provision"
+    },
+    {
+     "point": "Wrong standard quoted or wrong/missing heading (SRS 4410, SAE 3400, 'Basis for Disclaimer of Opinion')",
+     "attempts": [
+      "2026-01",
+      "2025-01"
+     ],
+     "type": "format"
+    }
+   ]
+  },
+  {
+   "paper": "Intermediate Paper 6 Financial Management and Strategic Management",
+   "attempts": [
+    {
+     "attempt": "2026-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "FM: Ratio Analysis (closing inventory, working capital, basic defense interval)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "FM: Management of Working Capital (effective cost of factoring)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FM: Dividend Decision (Gordon's model, MM hypothesis)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "FM: Leverages (EBIT, combined leverage, zero-EBIT sales)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "FM: Investment Decisions (ARR, NPV)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "FM: External funds requirement and sources of funds (chapter not named in report)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "FM: Leverages (financial leverage as double-edged sword - theory)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "FM: Types of Financing (seed capital assistance)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "FM: Management of Working Capital (virtual banking)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "FM: Introduction to Financial Management (financial distress)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c) OR",
+       "chapter": "FM: Ratio Analysis (current ratio after transactions)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "SM: Strategic Analysis - External Environment (Strategic Group Mapping)",
+       "performance": "Average",
+       "mistakes": [
+        "Could not identify the Strategic Group Mapping tool",
+        "Could not explain the procedural steps for implementing it",
+        "Answers lacked depth, structure and conceptual clarity"
+       ],
+       "type": [
+        "concept",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "SM: Strategic Choices (Turnaround strategy)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "SM: Strategic Analysis - External Environment (Competitor analysis)",
+       "performance": "Average",
+       "mistakes": [
+        "Identified competitor analysis but could not explain steps systematically",
+        "Vague, unstructured answers"
+       ],
+       "type": [
+        "incomplete",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "SM: Strategy Implementation (Corporate culture)",
+       "performance": "Poor",
+       "mistakes": [
+        "Could not explain corporate culture or its sources"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "SM: Strategic Choices (Cost leadership)",
+       "performance": "Average",
+       "mistakes": [
+        "Defined it but could not explain key conditions and disadvantages; generic answers"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "SM: Strategy Evaluation (Strategic performance measures)",
+       "performance": "Poor",
+       "mistakes": [
+        "Limited understanding; could not explain factors and their significance in selecting measures"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "SM: Strategic Choices (Innovation)",
+       "performance": "Average",
+       "mistakes": [
+        "Could not explain what innovation offers and its risks; lacked depth"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "SM: Strategic Analysis - External Environment (competitive pressures)",
+       "performance": "Average",
+       "mistakes": [
+        "Identified market areas but did not link explanation to competitive pressure"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q8(b)",
+       "chapter": "SM: Introduction (objectives / concept of strategy)",
+       "performance": "Good (option 1) / Average (option 2)",
+       "mistakes": [
+        "Option 2: inadequate understanding of the concept of strategy"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "FM: Cost of Capital (Ke, irredeemable preference, WACC)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "FM: Ratio Analysis",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FM: Investment Decisions (NPV of new machine)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "FM: Leverages (EBIT, fixed cost, EPS, MPS, interest rate)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "FM: Dividend Decision (Gordon's model, optimum payout)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "FM: Capital Structure (EPS-based choice)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "FM: Cost of Capital (issue price of debenture, revised Kd)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "FM: Dividend Decision (stock split - theory)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "FM: Types of Financing (types of bonds)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "FM: Introduction to Financial Management (functions)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c) OR",
+       "chapter": "FM: Introduction to Financial Management (limitations of profit maximisation)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "SM: Strategic Choices (Best-cost provider strategy)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not identify the strategy; could not explain ways of implementing it; lacked depth and clarity"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "SM: Strategic Choices (Divestment)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "SM: Introduction to Strategic Management (functions of strategic management)",
+       "performance": "Poor",
+       "mistakes": [
+        "Could not identify the function, so could not describe its elements; vague, unstructured answers"
+       ],
+       "type": [
+        "concept",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "SM: Introduction (vision and mission)",
+       "performance": "Average",
+       "mistakes": [
+        "Explained meaning but not their significance in strategic planning"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (experience curve)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (SWOT)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not explain why SWOT should be done; superficial answers"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "SM: Strategic Choices (mergers)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Could not elaborate the impact of each type of merger"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "SM: Strategic Analysis - External Environment (business environment)",
+       "performance": "Average",
+       "mistakes": [
+        "Defined it but did not explain how environmental factors affect operations and decisions"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q8(b)",
+       "chapter": "SM: Strategy Implementation (formulation vs implementation; hourglass structure)",
+       "performance": "Good (option 1) / Average (option 2)",
+       "mistakes": [
+        "Option 2: inadequate understanding of hourglass structure and its advantages"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "FM: Ratio Analysis (balance sheet)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "FM: Dividend Decision (Gordon's model)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FM: Leverages (income statement)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "FM: Cost of Capital (Ke, Kp, Kd, bank loan rate)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "FM: Dividend Decision (Walter's model)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "FM: Investment Decisions (NPV, PI, discounted payback, MIRR)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "FM: Capital Structure (MM approach)",
+       "performance": "Below Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "FM: Introduction to Financial Management (agency cost)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "FM: Types of Financing (bridge finance)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "FM: Capital Structure (pecking order theory)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c) OR",
+       "chapter": "FM: Leverages (combined leverage - theory)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Attempted by very few"
+       ],
+       "type": [
+        "other"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "SM: Introduction (strategic intent)",
+       "performance": "Average",
+       "mistakes": [
+        "Could not identify strategic intent, so missed its meaning, importance and elements"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "SM: Strategic Choices (strategy identification)",
+       "performance": "Poor",
+       "mistakes": [
+        "Did not attempt or identified the wrong strategy, so second part was misdirected"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "SM: Strategic Choices (Retrenchment / divestment)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "SM: Introduction (values)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Did not attempt or did not explain importance of values; no examples; did not distinguish values from intent"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (resources and capabilities)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (value chain support activities)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Some lacked depth on the overall concept"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "SM: Strategic Choices (Differentiation)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "SM: Strategic Analysis - External Environment (Key success factors)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not explain the meaning and role of key success factors"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q8(b)",
+       "chapter": "SM: Strategic Choices / Implementation (expansion strategy; leadership in strategy execution)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Option 1: poor understanding of expansion strategy, incomplete answers",
+        "Option 2: could not interpret the statement; weak, poorly structured answers"
+       ],
+       "type": [
+        "concept",
+        "interpretation",
+        "presentation"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2025-01",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "FM: Management of Working Capital (cash budget)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Some did not arrive at the correct short-term loan required"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "FM: Leverages (EPS, OL, FL, CL)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FM: Dividend Decision (Walter's model)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "FM: Cost of Capital (WACC at market value weights)",
+       "performance": "Average",
+       "mistakes": [
+        "Wrong cost of equity using CAPM and wrong cost of convertible debentures, so WACC wrong"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "FM: Management of Working Capital (operating cycle method)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "FM: Investment Decisions (NPV, PI)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not compute correct cash inflows and outflows; lack of conceptual clarity on capital budgeting"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "FM: Ratio Analysis (balance sheet)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "FM: Types of Financing (ESG-linked bonds)",
+       "performance": "Poor",
+       "mistakes": [
+        "Poor knowledge of the topic"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "FM: Introduction to Financial Management (wealth maximisation)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "FM: Management of Working Capital (virtual banking)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c) OR",
+       "chapter": "FM: Investment Decisions (exclusion of financing cost principle)",
+       "performance": "Good",
+       "mistakes": [
+        "Attempted by very few"
+       ],
+       "type": [
+        "other"
+       ]
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "SM: Strategy Implementation (Matrix structure)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not identify matrix structure; could not explain its advantages and disadvantages"
+       ],
+       "type": [
+        "concept",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "SM: Strategic Choices (strategic approaches / competitive advantage)",
+       "performance": "Average",
+       "mistakes": [
+        "Could not outline the company's future strategies for competitive advantage"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (BCG 'Star')",
+       "performance": "Average",
+       "mistakes": [
+        "Identified 'Star' but could not explain the appropriate strategies"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "SM: Strategic Analysis - External Environment (internationalisation; strategic planning steps)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Vague; focused on cost aspect instead of internationalisation",
+        "Steps of strategic planning not in proper sequence"
+       ],
+       "type": [
+        "concept",
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (Mendelow's matrix)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "SM: Introduction (strategic levels)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "SM: Strategy Evaluation (Strategic performance measures)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Did not understand strategic performance measures; vague, irrelevant answers"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "SM: Strategic Analysis - External Environment (Porter's five forces - rivalry)",
+       "performance": "Average",
+       "mistakes": [
+        "Some could not relate rivalry to the force in the question"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q8(b)",
+       "chapter": "SM: Strategic Choices / Internal Environment (Ansoff's matrix; strategic drivers)",
+       "performance": "Above Average (option 1) / Poor (option 2)",
+       "mistakes": [
+        "Option 2: did not understand strategic drivers vs other concepts such as key success factors"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-09",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "FM: contribution and margin of safety (chapter not named in report)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "FM: Management of Working Capital (operating cycle method)",
+       "performance": "Average",
+       "mistakes": [
+        "Lacked knowledge of calculating the operating cycle",
+        "Could not identify which operating expenses to include for working capital requirement"
+       ],
+       "type": [
+        "concept",
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FM: Ratio Analysis (balance sheet)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "FM: Cost of Capital (WACC at market value weights)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Did not use the YTM method required for cost of debentures"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "FM: Types of Financing (angel financing)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Lack of knowledge of the concept"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "FM: Management of Working Capital (credit policy)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Ignored savings from extra credit given by creditors when computing net opportunity cost of receivables"
+       ],
+       "type": [
+        "calculation",
+        "concept"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "FM: Capital Structure (best capital-raising option)",
+       "performance": "Poor",
+       "mistakes": [
+        "Ignored present earnings in computing EPS and market price under the two options"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "FM: Types of Financing (debentures)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "FM: Dividend Decision (Gordon's model assumptions)",
+       "performance": "Poor",
+       "mistakes": [
+        "Could not explain the assumptions properly"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "FM: Types of Financing (leveraged lease)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(c) OR",
+       "chapter": "FM: Capital Structure (remedies for over-capitalisation)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "SM: Strategy Implementation (Network structure)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Identified it but could not explain merits and demerits"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "SM: Strategic Choices (Turnaround strategy)",
+       "performance": "Average",
+       "mistakes": [
+        "Could not describe the stages of the action plan in correct sequence"
+       ],
+       "type": [
+        "presentation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "SM: Strategic Choices (strategy identification)",
+       "performance": "Poor",
+       "mistakes": [
+        "Could not identify the strategy, so could not explain advantages and disadvantages; vague answers"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "SM: Introduction (characteristics of objectives)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "SM (topic not stated in report)",
+       "performance": "Above Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "SM (topic not stated in report)",
+       "performance": "Poor",
+       "mistakes": [
+        "Did not understand the question; vague and irrelevant answers"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "SM: Strategic Choices (Stability strategy)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Agreed with the statement but could not explain when stability strategy is meaningful"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "SM: Strategic Analysis - External Environment (barriers to entry)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q8(b)",
+       "chapter": "SM: Strategy Evaluation / Implementation (performance measures; digital transformation)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Option 2: some wrongly treated navigating change as part of the general management process"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    },
+    {
+     "attempt": "2024-05",
+     "items": [
+      {
+       "q": "Q1(a)",
+       "chapter": "FM: Ratio Analysis",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not calculate the gross profit ratio correctly"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q1(b)",
+       "chapter": "FM: Leverages (change in EPS)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q1(c)",
+       "chapter": "FM: Management of Receivables (effective cost of factoring)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Could not calculate interest savings from shorter collection period or interest on factor's advance"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(a)",
+       "chapter": "FM: Cost of Capital (equity, preference, debentures, retained earnings, term loan)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Could not calculate the redemption value needed for cost of debentures"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q2(b)",
+       "chapter": "FM: Capital Structure (arbitrage process)",
+       "performance": "Average",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q3(a)",
+       "chapter": "FM: Investment Decisions (replacement decision)",
+       "performance": "Poor",
+       "mistakes": [
+        "Could not calculate incremental depreciation, so incremental CFAT was wrong"
+       ],
+       "type": [
+        "calculation"
+       ]
+      },
+      {
+       "q": "Q3(b)",
+       "chapter": "FM: Dividend Decision (dividend discount model)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Did not apply the correct dividend discount model formula"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q4(a)",
+       "chapter": "FM: True/false with reasons",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q4(b)",
+       "chapter": "FM: Sources of Finance (forms of bank credit)",
+       "performance": "Average",
+       "mistakes": [
+        "Could not explain the forms of bank credit properly"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(c)",
+       "chapter": "FM: Investment Decisions (payback reciprocal)",
+       "performance": "Poor",
+       "mistakes": [
+        "Did not answer properly"
+       ],
+       "type": [
+        "theory"
+       ]
+      },
+      {
+       "q": "Q4(c) OR",
+       "chapter": "FM: Sources of Finance (crowd funding)",
+       "performance": "Poor",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q5(a)",
+       "chapter": "SM: Strategy Implementation (McKinsey 7S)",
+       "performance": "Above Average",
+       "mistakes": [
+        "Identified model and elements but could not explain limitations"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q5(b)",
+       "chapter": "SM: Introduction (strategic levels; benefits of strategic management)",
+       "performance": "Average",
+       "mistakes": [
+        "Did not connect benefits of strategic management to the case"
+       ],
+       "type": [
+        "interpretation"
+       ]
+      },
+      {
+       "q": "Q5(c)",
+       "chapter": "SM: Strategic Analysis - External Environment (interaction with business environment)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Lacked knowledge; vague answers; could not explain benefits of interaction with environment"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q6(a)",
+       "chapter": "SM (topic not stated in report; disagreement with a statement)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q6(b)",
+       "chapter": "SM: Introduction (managing strategic uncertainty)",
+       "performance": "Below Average",
+       "mistakes": [
+        "Lacked conceptual clarity on managing strategic uncertainties"
+       ],
+       "type": [
+        "concept"
+       ]
+      },
+      {
+       "q": "Q7(a)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (business products)",
+       "performance": "Good",
+       "mistakes": [],
+       "type": []
+      },
+      {
+       "q": "Q7(b)",
+       "chapter": "SM: Introduction (mission statement)",
+       "performance": "Average",
+       "mistakes": [
+        "Significance explained only partly"
+       ],
+       "type": [
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q8(a)",
+       "chapter": "SM: Strategic Analysis - Internal Environment (channel analysis)",
+       "performance": "Average",
+       "mistakes": [
+        "Explained channel analysis incorrectly; only brief descriptions of channel types"
+       ],
+       "type": [
+        "concept",
+        "incomplete"
+       ]
+      },
+      {
+       "q": "Q8(b)",
+       "chapter": "SM: Strategic Choices (forward vs backward integration); Strategic group mapping",
+       "performance": "Below Average (option 1) / Good (option 2)",
+       "mistakes": [
+        "Option 1: could not differentiate forward and backward integration"
+       ],
+       "type": [
+        "concept"
+       ]
+      }
+     ]
+    }
+   ],
+   "recurring": [
+    {
+     "point": "FM theory questions (Q4: types of financing, dividend theory, FM objectives) often rated Poor",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "theory"
+    },
+    {
+     "point": "Dividend Decision with Gordon's model / DDM: Below Average or Poor (wrong formula, assumptions not explained)",
+     "attempts": [
+      "2025-09",
+      "2025-05",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Cost of capital: individual component costs wrong (CAPM Ke, convertible debentures, YTM not used, redemption value), so WACC wrong",
+     "attempts": [
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Capital budgeting: wrong cash flows / incremental depreciation and CFAT, so NPV/PI wrong",
+     "attempts": [
+      "2025-09",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Effective cost of factoring Below Average (interest savings and interest on factor advance miscalculated)",
+     "attempts": [
+      "2026-01",
+      "2024-05"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "Working capital/receivables: relevant items missed (operating expenses in operating cycle, savings from creditor credit)",
+     "attempts": [
+      "2024-09"
+     ],
+     "type": "calculation"
+    },
+    {
+     "point": "SM case-based questions: could not identify the strategy/tool/structure from the case, so the rest of the answer failed",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "SM: identified the concept but could not explain steps, advantages/disadvantages, limitations or significance",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "incomplete"
+    },
+    {
+     "point": "SM answers vague, unstructured, lacking depth and conceptual clarity",
+     "attempts": [
+      "2026-01",
+      "2025-09",
+      "2025-05",
+      "2025-01",
+      "2024-09",
+      "2024-05"
+     ],
+     "type": "presentation"
+    },
+    {
+     "point": "SM answers not linked to the case or to the force/pressure asked",
+     "attempts": [
+      "2026-01",
+      "2025-01",
+      "2024-05"
+     ],
+     "type": "interpretation"
+    },
+    {
+     "point": "Strategic performance measures poorly understood",
+     "attempts": [
+      "2026-01",
+      "2025-01"
+     ],
+     "type": "concept"
+    },
+    {
+     "point": "Steps/stages not written in correct sequence (turnaround action plan, strategic planning steps)",
+     "attempts": [
+      "2025-01",
+      "2024-09"
+     ],
+     "type": "presentation"
+    }
+   ]
+  }
+ ]
+}
