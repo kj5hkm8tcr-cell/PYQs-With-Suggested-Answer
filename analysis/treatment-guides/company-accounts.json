@@ -1,0 +1,1148 @@
+{
+ "chapter": "Chapter 11: Company Accounts (CA Foundation Paper 1 Accounting, SM May 2027 edition)",
+ "units": [
+  {
+   "unit": "Unit 1: Introduction to Company Accounts",
+   "intro": "How a company's balances are presented under Schedule III. No practical question is set on this unit alone; the layout is tested inside Unit 2, 4 and 5 answers.",
+   "items": [
+    {
+     "name": "Where company balances go in the Balance Sheet (Schedule III)",
+     "treatment": "Share capital goes under Shareholders' Funds - Share Capital (details in a note). Securities Premium, Capital Reserve, Capital Redemption Reserve, Debenture Redemption Reserve, General Reserve and the P&L balance all go under Reserves and Surplus. Debentures are Long-term borrowings (non-current liabilities); DRR investments are Non-current investments.",
+     "where": "Balance Sheet - Shareholders' Funds (Share Capital; Reserves and Surplus); Non-current liabilities - Long-term borrowings; Non-current assets - Non-current investments",
+     "mistake": "Securities premium is never shown inside Share Capital; it is a reserve (SM para 2.7.1).",
+     "refs": [
+      "PYQ May 2026 Q5(c)",
+      "PYQ Sep 2026 Q6(a)",
+      "SM Unit 2 Illustration 15",
+      "SM Unit 6 Illustration 4"
+     ]
+    },
+    {
+     "name": "Share Capital note - only paid-up capital is totalled",
+     "treatment": "The Share Capital note shows Authorised, Issued, Subscribed and Called-up & Paid-up capital one below the other, but only the paid-up figure is carried to the Balance Sheet total. Authorised, issued and subscribed amounts are information only.",
+     "where": "Notes to Accounts - Share Capital",
+     "example": "Authorised Rs 10,00,000; issued & subscribed 60,000 shares of Rs 10; Rs 9 called; calls unpaid Rs 10,000 -> Balance Sheet shows Share Capital Rs 5,30,000 only (SM Ill. 1).",
+     "refs": [
+      "PYQ Jan 2026 Q5(c)",
+      "PYQ Nov 2022 Q6(a)",
+      "SM Unit 2 Illustration 1"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Unit 2: Issue, Forfeiture and Re-issue of Shares",
+   "intro": "Recording a share issue in instalments, over- and under-subscription, calls in arrears/advance, forfeiture and re-issue.",
+   "items": [
+    {
+     "name": "Issue of shares payable in instalments (application, allotment, calls)",
+     "treatment": "Money received with applications first goes to Share Application A/c; on allotment it is transferred to Share Capital. Each later instalment (allotment, each call) is first made 'due' by debiting the instalment account and crediting Share Capital, then the cash received is credited to that instalment account. Application money must be at least 5% of nominal value (Sec 39); SEBI requires at least 25% of issue price.",
+     "where": "Share Capital A/c (Notes - Share Capital); Bank",
+     "entry": "Bank A/c Dr. / To Equity Share Application A/c; Equity Share Application A/c Dr. / To Equity Share Capital A/c; Equity Share Allotment A/c Dr. / To Equity Share Capital A/c; Bank A/c Dr. / To Equity Share Allotment A/c; Equity Share First Call A/c Dr. / To Equity Share Capital A/c",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks. (May 2026 T/F: minimum application money is 5% of nominal value under Sec 39, not 25% of issue price.)",
+     "refs": [
+      "PYQ Dec 2023 Q6(a)",
+      "PYQ May 2026 Q1(a)(iv)",
+      "SM Unit 2 Illustration 2"
+     ]
+    },
+    {
+     "name": "Application & allotment money payable together",
+     "treatment": "When the prospectus asks for one combined amount 'on application & allotment', use a single Share Application & Allotment A/c. On allotment it is debited in full and credited to Share Capital, Securities Premium, Bank (refund to rejected applicants) and the call account (any surplus).",
+     "where": "Journal; Share Capital and Securities Premium",
+     "entry": "Bank A/c Dr. / To Share Application & Allotment A/c; Share Application & Allotment A/c Dr. / To Share Capital A/c / To Securities Premium A/c / To Bank A/c (refund) / To Share First & Final Call A/c (surplus)",
+     "example": "R Ltd: 2,50,000 applied @ Rs 6 = 15,00,000 -> Capital 4,00,000; Premium 2,00,000; refund 6,00,000; to final call 3,00,000 (PYQ May 2025 Q6(a)).",
+     "refs": [
+      "PYQ May 2025 Q6(a)",
+      "SM Unit 2 Illustration 17",
+      "SM Unit 2 Illustration 18"
+     ]
+    },
+    {
+     "name": "Shares issued at premium",
+     "treatment": "Premium is never share capital: credit it to Securities Premium A/c in the instalment with which it is called (usually allotment, sometimes application). The rest of that instalment goes to Share Capital. Securities Premium is shown under Reserves and Surplus.",
+     "where": "Reserves and Surplus - Securities Premium",
+     "entry": "Equity Share Allotment A/c Dr. / To Equity Share Capital A/c / To Securities Premium A/c",
+     "example": "Rs 10 share at Rs 12; allotment Rs 5 including Rs 2 premium on 1,20,000 shares: Allotment Dr 6,00,000 / Capital 3,60,000 / Securities Premium 2,40,000 (PYQ Sep 2025 Q6(a)).",
+     "refs": [
+      "PYQ Sep 2026 Q5(c)",
+      "PYQ Sep 2025 Q6(a)",
+      "PYQ Dec 2023 Q6(a)",
+      "SM Unit 2 Illustration 6"
+     ]
+    },
+    {
+     "name": "Under-subscription",
+     "treatment": "Pass the normal entries, but on the number of shares actually applied for and allotted, not the number offered. Shares can be allotted only if minimum subscription (90% of the offer under SEBI) is received.",
+     "where": "Journal - normal issue entries on shares allotted",
+     "example": "43,000 shares offered, 40,000 applied and allotted: application Rs 20 x 40,000 = 8,00,000 (SM Ill. 3).",
+     "refs": [
+      "SM Unit 2 Illustration 3"
+     ]
+    },
+    {
+     "name": "Over-subscription - rejected applications refunded",
+     "treatment": "Money received on applications that are rejected (letters of regret) is refunded in full. ICAI either passes a separate refund entry or includes 'To Bank' in the transfer entry.",
+     "where": "Journal / Cash Book - credit side (refund)",
+     "entry": "Equity Share Application A/c Dr. / To Bank A/c",
+     "example": "29,000 applied @ Rs 50 for 25,000 shares; 4,000 rejected: refund 2,00,000 (PYQ Dec 2023 Q6(a)).",
+     "refs": [
+      "PYQ Dec 2023 Q6(a)",
+      "PYQ Sep 2026 Q5(c)",
+      "PYQ Jun 2023 Q6(a)",
+      "SM Unit 2 Illustration 4"
+     ]
+    },
+    {
+     "name": "Pro-rata allotment - excess application money adjusted towards allotment",
+     "treatment": "When fewer shares are allotted than applied for, the extra application money is not refunded but kept against the allotment money. Debit Share Application with the whole amount; credit Share Capital with application money on shares allotted, Share Allotment with the excess (up to the allotment due) and Bank with any balance refunded. Cash received on allotment = allotment due minus excess adjusted.",
+     "where": "Journal; Share Allotment A/c",
+     "entry": "Equity Share Application A/c Dr. / To Equity Share Capital A/c / To Equity Share Allotment A/c / To Bank A/c (refund, if any)",
+     "example": "8,00,000 applied @ Rs 3 for 6,00,000 shares: Application 24,00,000 -> Capital 18,00,000, Allotment 6,00,000; allotment due 30,00,000, cash received 24,00,000 (PYQ Sep 2024 Q6(a)).",
+     "mistake": "Examiners (May 2025): wrong entries for utilisation of application money.",
+     "refs": [
+      "PYQ Sep 2024 Q6(a)",
+      "PYQ Sep 2025 Q6(a)",
+      "PYQ Jun 2023 Q6(a)",
+      "SM Unit 2 Illustration 7"
+     ]
+    },
+    {
+     "name": "Pro-rata by categories - working table for adjustment and refund",
+     "treatment": "When applicants are put in categories with different allotment ratios, work out each category separately in ICAI's table: shares applied, allotted, money received on application, money required on application, amount adjusted on allotment (never more than allotment due), refund = received - required - adjusted, allotment due, cash received on allotment. The totals of the table feed the journal entries.",
+     "where": "Working note supporting the application and allotment entries",
+     "example": "Orange Ltd category C: 4,00,000 applied, 80,000 allotted @ Rs 2 -> received 8,00,000, required 1,60,000, adjusted on allotment 3,20,000 (= full allotment due), refund 3,20,000 (PYQ May 2026 Q6(a)).",
+     "mistake": "Examiners (May 2025): marks lost for not showing workings - always show the working table/note.",
+     "refs": [
+      "PYQ May 2026 Q6(a)",
+      "PYQ Jun 2023 Q6(a)"
+     ]
+    },
+    {
+     "name": "Excess application money adjusted towards calls (or calls in advance)",
+     "treatment": "If excess application money is more than what is due on allotment, or allotment is combined with application, the surplus is carried to the next call: credit the Call A/c (ICAI also accepts Calls-in-Advance A/c, later debited when the call is made).",
+     "where": "Journal; Share Call A/c or Calls in Advance A/c",
+     "entry": "Share Application A/c Dr. / To Share First & Final Call A/c (or To Calls in Advance A/c)",
+     "example": "Excess Rs 3,00,000 credited to First & Final Call; call due 6,00,000 so only 2,94,000 cash expected after a default (PYQ May 2025 Q6(a)).",
+     "mistake": "Examiners (May 2025): wrong entries for utilisation of application money; calls-in-arrears for a pro-rata allottee is (call due - excess already adjusted).",
+     "refs": [
+      "PYQ May 2025 Q6(a)",
+      "SM Unit 2 Illustration 17"
+     ]
+    },
+    {
+     "name": "Calls-in-arrears account",
+     "treatment": "Money called but not paid is debited to Calls-in-Arrears A/c when the instalment is received. In the Balance Sheet it is deducted from called-up capital. ICAI accepts answers with or without this account unless the question says 'open calls-in-arrears'.",
+     "where": "Notes - Share Capital (deducted from called-up capital)",
+     "entry": "Bank A/c Dr. / Calls-in-Arrears A/c Dr. / To Equity Share First and Final Call A/c",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): wrong calls-in-arrears/amount received, wrong amount credited to Share Forfeiture A/c and wrong transfer to Capital Reserve.",
+     "refs": [
+      "PYQ Jun 2023 Q6(a)",
+      "PYQ Sep 2024 Q6(a)",
+      "PYQ Nov 2022 Q6(a)",
+      "SM Unit 2 Illustration 8"
+     ]
+    },
+    {
+     "name": "Calls-in-advance",
+     "treatment": "Money received before a call is made is credited to Calls-in-Advance A/c (not Share Capital). When the call is made, debit Calls-in-Advance and credit the call account along with the cash received from others.",
+     "where": "Journal / Cash Book; Calls-in-Advance A/c",
+     "entry": "Bank A/c Dr. / To Calls-in-Advance A/c; later Calls-in-Advance A/c Dr. / Bank A/c Dr. / To Equity Share First Call A/c",
+     "example": "Naresh paid both calls (Rs 3 + Rs 3) on 20,000 shares with allotment: Calls-in-Advance 1,20,000, adjusted 60,000 at each call (PYQ Jan 2025 Q6(a)).",
+     "refs": [
+      "PYQ Jan 2025 Q6(a)",
+      "PYQ Sep 2026 Q5(c)",
+      "SM Unit 2 Illustration 9"
+     ]
+    },
+    {
+     "name": "Interest on calls-in-arrears (Table F, max 10% p.a.)",
+     "treatment": "The company charges interest from the date the call was due to the date the money is actually received. It is income: debit Shareholders A/c, credit Interest on Calls-in-Arrears A/c; then record cash received.",
+     "where": "P&L - income; Journal",
+     "entry": "Shareholders A/c Dr. / To Interest on Calls-in-Arrears A/c; Bank A/c Dr. / To Calls-in-Arrears A/c / To Shareholders A/c",
+     "example": "Rs 15,000 final call paid 2 months late: 15,000 x 10% x 2/12 = Rs 250 (PYQ Jan 2025 Q6(a)).",
+     "mistake": "Period runs from the due date of the call to the date of payment - not from allotment.",
+     "refs": [
+      "PYQ Jan 2025 Q6(a)",
+      "PYQ Sep 2026 Q5(c)",
+      "SM Unit 2 Illustration 9"
+     ]
+    },
+    {
+     "name": "Interest on calls-in-advance (Table F, max 12% p.a.)",
+     "treatment": "The company pays interest from the date the advance was received to the date the call actually falls due. It is an expense: debit Interest on Calls-in-Advance A/c, credit Shareholders A/c; then pay it.",
+     "where": "P&L - expense; Journal",
+     "entry": "Interest on Calls-in-Advance A/c Dr. / To Shareholders A/c; Shareholders A/c Dr. / To Bank A/c",
+     "example": "Rs 40,000 final call received on 1 July, call made 1 Nov: 40,000 x 12% x 4/12 = Rs 1,600 (PYQ Sep 2026 Q5(c)). Two calls in advance: interest separately for each call's period (PYQ Jan 2025: 2,400 + 3,600).",
+     "refs": [
+      "PYQ Jan 2025 Q6(a)",
+      "PYQ Sep 2026 Q5(c)",
+      "SM Unit 2 Illustration 9"
+     ]
+    },
+    {
+     "name": "Cash Book / Bank Account for share issue",
+     "treatment": "When a Cash Book is asked, every receipt and refund goes into its bank column (application money received in full on the debit side, refunds on the credit side, allotment/calls net of adjustments and defaults); the journal then carries only the non-cash entries (transfer of application money, calls made due, forfeiture, re-issue discount).",
+     "where": "Cash Book (bank column) + Journal",
+     "mistake": "Examiners (all three attempts, across chapters): misread the requirement or prepared what was not asked - if the question says 'Cash Book', do not put bank entries only in the journal.",
+     "refs": [
+      "PYQ Sep 2025 Q6(a)",
+      "PYQ Dec 2023 Q6(a)",
+      "PYQ Sep 2026 Q5(c)",
+      "PYQ Sep 2024 Q6(a)"
+     ]
+    },
+    {
+     "name": "Forfeiture - shares issued at par",
+     "treatment": "Debit Share Capital with the amount called up on the forfeited shares; credit the unpaid instalment accounts (or Calls-in-Arrears) with what was not paid, and Forfeited Shares A/c with what was actually received.",
+     "where": "Journal; Forfeited Shares A/c (Notes - Share Capital until re-issued)",
+     "entry": "Equity Share Capital A/c Dr. / To Equity Share Allotment A/c / To Equity Share Final Call A/c (or To Calls-in-Arrears A/c) / To Forfeited Shares A/c",
+     "example": "3,000 shares of Rs 10: paid Rs 3 application, failed Rs 3 allotment and Rs 4 final call -> Capital Dr 30,000 / Allotment 9,000 / Final call 12,000 / Forfeited 9,000 (RTP May 2026 Q14(a)(i)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): wrong calls-in-arrears/amount received, wrong amount credited to Share Forfeiture A/c and wrong transfer to Capital Reserve.",
+     "refs": [
+      "PYQ Jun 2024 Q5(c)",
+      "RTP May 2026 Q14(a)",
+      "MTP Model Test Paper 6 Q6(a)",
+      "SM Unit 2 Illustration 10"
+     ]
+    },
+    {
+     "name": "Forfeiture of partly called-up shares",
+     "treatment": "Debit Share Capital only with the amount called up so far (not the face value), because only that much was credited to capital.",
+     "where": "Journal",
+     "example": "2,000 shares of Rs 10, Rs 7 called, Rs 5 paid: Capital Dr 14,000 / First call 4,000 / Forfeited 10,000 (RTP May 2026 Q14(a)(ii)).",
+     "refs": [
+      "RTP May 2026 Q14(a)",
+      "SM Unit 2 Illustration 11"
+     ]
+    },
+    {
+     "name": "Forfeiture - premium not received (Securities Premium debited)",
+     "treatment": "If the defaulter never paid the premium, the premium credited earlier is cancelled by debiting Securities Premium A/c, along with Share Capital. Forfeited Shares gets only what was received towards capital.",
+     "where": "Journal; Reserves and Surplus - Securities Premium reduced",
+     "entry": "Equity Share Capital A/c Dr. / Securities Premium A/c Dr. / To Equity Share Allotment A/c / To Equity Share Call A/c / To Forfeited Shares A/c",
+     "example": "X holds 1,000 shares, paid only Rs 3 application, unpaid allotment Rs 5 (incl. Rs 2 premium) and call Rs 4: Capital 10,000 + Premium 2,000 Dr / Allotment 5,000 / Call 4,000 / Forfeited 3,000 (PYQ Jan 2026 Q5(c)).",
+     "mistake": "Examiners (Jan 2026): students passed the issue entries when only forfeiture and re-issue entries were asked.",
+     "refs": [
+      "PYQ Jan 2026 Q5(c)",
+      "PYQ Nov 2022 Q6(a)",
+      "PYQ Dec 2023 Q6(a)",
+      "SM Unit 2 Illustration 12"
+     ]
+    },
+    {
+     "name": "Forfeiture - premium already received (Securities Premium not reversed)",
+     "treatment": "Once premium has been received it stays in Securities Premium even if the shares are later forfeited. Debit only Share Capital; Forfeited Shares gets the amount received less the premium portion.",
+     "where": "Journal",
+     "entry": "Equity Share Capital A/c Dr. / To Calls-in-Arrears A/c / To Forfeited Shares A/c",
+     "example": "Mohan paid Rs 2 + Rs 4 (incl. Rs 2 premium) on 1,000 shares, failed Rs 6 call: Capital 10,000 Dr / Calls-in-arrear 6,000 / Forfeited 4,000 (PYQ May 2026 Q6(a)).",
+     "refs": [
+      "PYQ May 2026 Q6(a)",
+      "PYQ Sep 2026 Q5(c)",
+      "PYQ Jun 2023 Q6(a)",
+      "PYQ May 2025 Q6(a)"
+     ]
+    },
+    {
+     "name": "Forfeiture of a pro-rata allottee",
+     "treatment": "First find the shares he was allotted (applied x allotted/applied ratio of his category). His excess application money has already reduced his allotment due, so unpaid allotment = allotment due - excess. The excess is applied first to the capital part and then to premium, so any unpaid premium is cancelled in full; Forfeited Shares = total application money he paid.",
+     "where": "Journal + working note",
+     "example": "T allotted 4,800 (applied 5,760, paid 11,520): excess 1,920; allotment due 24,000 -> unpaid 22,080; forfeiture Capital 33,600 + Premium 9,600 Dr / Calls-in-arrear 31,680 / Forfeited 11,520 (PYQ Sep 2025 Q6(a)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): wrong calls-in-arrears/amount received, wrong amount credited to Share Forfeiture A/c and wrong transfer to Capital Reserve. Examiners (May 2025): marks lost for not showing workings - always show the working table/note.",
+     "refs": [
+      "PYQ Sep 2025 Q6(a)",
+      "PYQ May 2026 Q6(a)",
+      "PYQ May 2025 Q6(a)",
+      "SM Unit 2 Illustration 13"
+     ]
+    },
+    {
+     "name": "Forfeiture at different stages (after allotment / first call / final call)",
+     "treatment": "Debit Share Capital only with what had been called up on those shares at the date of forfeiture. Shares forfeited before a later call are not part of that later call, so the later call is made on the remaining shares only.",
+     "where": "Journal",
+     "example": "T forfeited after first call: Capital Dr 4,800 x Rs 7; second call then made on 1,15,200 shares only (PYQ Sep 2025 Q6(a)).",
+     "refs": [
+      "PYQ Sep 2025 Q6(a)",
+      "SM Unit 2 Illustration 16"
+     ]
+    },
+    {
+     "name": "Forfeiture of shares originally issued at discount",
+     "treatment": "Old-law situation (Sec 53 now bans issue at discount except sweat equity and specified cases). On forfeiture the discount allowed on those shares is cancelled by crediting Discount on Issue of Shares A/c; on re-issue as fully paid the discount is debited again.",
+     "where": "Journal",
+     "entry": "Equity Share Capital A/c Dr. / To Share Final Call A/c / To Discount on Issue of Shares A/c / To Forfeited Shares A/c",
+     "example": "1,000 shares, Rs 6 called, issued at 10% discount, Rs 2 paid: Capital 6,000 Dr / Final call 3,000 / Discount 1,000 / Forfeited 2,000 (RTP May 2026 Q14(a)(iii)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks. (Sep 2025 T/F: a company cannot issue shares at a discount except sweat equity - Sec 53.)",
+     "refs": [
+      "RTP May 2026 Q14(a)",
+      "PYQ Sep 2025 Q1(a)(vi)"
+     ]
+    },
+    {
+     "name": "Forfeiture & re-issue of preference shares",
+     "treatment": "Exactly the same entries as equity shares, using Preference Share Capital / Allotment / Call accounts.",
+     "where": "Journal",
+     "example": "10,000 pref shares Rs 70 called, allotment and first call Rs 20 each unpaid: Capital 7,00,000 Dr / Allotment 2,00,000 / First call 2,00,000 / Forfeited 3,00,000 (MTP 6 Q6(a)(ii)).",
+     "refs": [
+      "MTP Model Test Paper 6 Q6(a)",
+      "SM Unit 2 Illustration 14"
+     ]
+    },
+    {
+     "name": "Re-issue at a discount - surplus to Capital Reserve",
+     "treatment": "Re-issue is a sale, not an allotment. Credit Share Capital with the paid-up value of the re-issued shares, debit Bank with cash and Forfeited Shares with the discount (discount can never exceed the forfeited amount on those shares). What is left in Forfeited Shares on the re-issued shares is a capital profit and is transferred to Capital Reserve.",
+     "where": "Journal; Reserves and Surplus - Capital Reserve",
+     "entry": "Bank A/c Dr. / Forfeited Shares A/c Dr. / To Equity Share Capital A/c; Forfeited Shares A/c Dr. / To Capital Reserve A/c",
+     "example": "1,000 forfeited shares (Rs 4 forfeited each) re-issued at Rs 9 fully paid: Bank 9,000 + Forfeited 1,000 / Capital 10,000; then Forfeited 3,000 / Capital Reserve 3,000 (PYQ May 2026 Q6(a)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): wrong calls-in-arrears/amount received, wrong amount credited to Share Forfeiture A/c and wrong transfer to Capital Reserve.",
+     "refs": [
+      "PYQ May 2026 Q6(a)",
+      "PYQ Jan 2026 Q5(c)",
+      "PYQ May 2025 Q6(a)",
+      "SM Unit 2 Illustration 15"
+     ]
+    },
+    {
+     "name": "Re-issue above face value - Securities Premium",
+     "treatment": "If re-issued for more than face value, the excess over face value is credited to Securities Premium. The whole forfeited amount on those shares then goes to Capital Reserve.",
+     "where": "Journal; Securities Premium and Capital Reserve",
+     "entry": "Bank A/c Dr. / To Equity Share Capital A/c / To Securities Premium A/c; Forfeited Shares A/c Dr. / To Capital Reserve A/c",
+     "example": "10,000 shares re-issued @ Rs 11: Bank 1,10,000 / Capital 1,00,000 / Premium 10,000; Forfeited 80,000 to Capital Reserve (PYQ Jun 2024 Q5(c)).",
+     "refs": [
+      "PYQ Jun 2023 Q6(a)",
+      "PYQ Jun 2024 Q5(c)",
+      "SM Unit 2 Illustration 16"
+     ]
+    },
+    {
+     "name": "Partial re-issue - balance stays in Forfeited Shares A/c",
+     "treatment": "Transfer to Capital Reserve only the profit on the shares actually re-issued. The forfeited amount on shares not yet re-issued stays in Forfeited Shares A/c and is shown under Share Capital.",
+     "where": "Notes - Share Capital ('Add: Forfeited shares')",
+     "example": "3,000 forfeited, 2,500 re-issued: Y's 500 shares x Rs 6 = 3,000 remain as Forfeited Shares in the Share Capital note (PYQ Jan 2026 Q5(c)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): wrong calls-in-arrears/amount received, wrong amount credited to Share Forfeiture A/c and wrong transfer to Capital Reserve.",
+     "refs": [
+      "PYQ Jan 2026 Q5(c)",
+      "PYQ Sep 2025 Q6(a)",
+      "RTP May 2026 Q14(a)",
+      "MTP Model Test Paper 6 Q6(a)"
+     ]
+    },
+    {
+     "name": "Re-issue from lots with different forfeited amounts",
+     "treatment": "Work out the forfeited amount per share for each defaulter separately. If the question says the re-issue includes all of one person's shares, take those first. Capital Reserve = for each lot, (forfeited per share - discount per share) x shares re-issued from that lot.",
+     "where": "Working note for Capital Reserve",
+     "example": "X: Rs 3 forfeited, Y: Rs 6; 2,500 re-issued @ Rs 8 (all 1,000 of X + 1,500 of Y): 1,000 x (3-2) + 1,500 x (6-2) = Rs 7,000 to Capital Reserve (PYQ Jan 2026 Q5(c)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): wrong calls-in-arrears/amount received, wrong amount credited to Share Forfeiture A/c and wrong transfer to Capital Reserve. Examiners (May 2025): marks lost for not showing workings - always show the working table/note.",
+     "refs": [
+      "PYQ Jan 2026 Q5(c)",
+      "PYQ Nov 2022 Q6(a)",
+      "PYQ Sep 2025 Q6(a)",
+      "SM Unit 2 Illustration 15"
+     ]
+    },
+    {
+     "name": "Re-issue as partly paid-up shares",
+     "treatment": "Credit Share Capital only with the paid-up value stated for the new holder. The discount = paid-up value - cash received, debited to Forfeited Shares; the rest of the forfeited amount on those shares goes to Capital Reserve.",
+     "where": "Journal",
+     "example": "8,000 pref shares re-issued @ Rs 60 as Rs 70 paid: Bank 4,80,000 + Forfeited 80,000 / Capital 5,60,000; Capital Reserve 8,000 x (30 - 10) = 1,60,000 (MTP 6 Q6(a)(ii)).",
+     "refs": [
+      "MTP Model Test Paper 6 Q6(a)",
+      "RTP May 2026 Q14(a)",
+      "SM Unit 2 Illustration 14"
+     ]
+    },
+    {
+     "name": "Balance Sheet / Notes - forfeited shares under Share Capital",
+     "treatment": "In the Share Capital note show subscribed, called-up and paid-up capital on the shares still held, then 'Add: Forfeited shares' for the balance on shares not yet re-issued. Securities Premium is reduced by premium cancelled on forfeiture; Capital Reserve shows the re-issue profit.",
+     "where": "Notes - Share Capital; Reserves and Surplus",
+     "example": "49,500 shares x Rs 10 = 4,95,000 + forfeited shares 3,000 = 4,98,000; Securities Premium 1,00,000 - 2,000 = 98,000 (PYQ Jan 2026 Q5(c)).",
+     "refs": [
+      "PYQ Jan 2026 Q5(c)",
+      "PYQ Nov 2022 Q6(a)",
+      "SM Unit 2 Illustration 15"
+     ]
+    },
+    {
+     "name": "Balance Sheet / Notes - subscribed not fully paid, calls-in-arrears deducted",
+     "treatment": "Show called-up capital (shares x amount called) and deduct calls unpaid to arrive at paid-up capital.",
+     "where": "Notes - Share Capital",
+     "example": "60,000 shares, Rs 9 called = 5,40,000; less calls unpaid 5,000 x Rs 2 = 10,000 -> 5,30,000 (SM Ill. 1).",
+     "refs": [
+      "SM Unit 2 Illustration 1",
+      "PYQ Jun 2024 Q5(c)"
+     ]
+    },
+    {
+     "name": "Shares issued for consideration other than cash (vendor)",
+     "treatment": "Record the asset bought and the amount owed to the vendor, then discharge the vendor by issuing shares. Number of shares = purchase consideration / issue price. The note must say these shares were allotted as fully paid-up without payment in cash.",
+     "where": "Journal; Notes - Share Capital (disclosure)",
+     "entry": "Land & Buildings A/c Dr. / To Vendor A/c; Vendor A/c Dr. / To Equity Share Capital A/c (and To Securities Premium A/c if issued at premium)",
+     "example": "Land Rs 4,00,000 paid in Rs 10 shares at par -> 40,000 shares (SM Ill. 18).",
+     "refs": [
+      "SM Unit 2 Illustration 18"
+     ]
+    },
+    {
+     "name": "Uses of Securities Premium (Sec 52)",
+     "treatment": "Securities premium can be used only for: fully paid bonus shares, writing off preliminary expenses, writing off issue expenses/commission/discount on securities, premium on redemption of preference shares or debentures, and buy-back. Companies following prescribed Accounting Standards (Sec 133) cannot use it for preliminary expenses or redemption premium.",
+     "where": "Reserves and Surplus - Securities Premium (theory / T&F)",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks.",
+     "refs": [
+      "PYQ Jan 2026 Q1(a)(vi)",
+      "MTP Model Test Paper 3 Q1(a)(ii)",
+      "SM Unit 2 para 2.7.1"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Unit 3: Issue of Debentures",
+   "intro": "Issue of debentures at par, premium or discount, redemption terms, collateral issue, and debenture interest.",
+   "items": [
+    {
+     "name": "Debentures issued at par",
+     "treatment": "Money received goes to Debenture Application A/c and is transferred to the Debentures A/c on allotment. Debentures are a liability (Long-term borrowings).",
+     "where": "Balance Sheet - Non-current liabilities: Long-term borrowings",
+     "entry": "Bank A/c Dr. / To Debenture Application A/c; Debenture Application A/c Dr. / To __% Debentures A/c",
+     "refs": [
+      "RTP Sep 2024 Q15",
+      "SM Unit 3 Illustration 1"
+     ]
+    },
+    {
+     "name": "Over-subscription of debentures - refund",
+     "treatment": "Money on debentures not allotted is refunded; ICAI includes 'To Bank' in the transfer entry.",
+     "where": "Journal",
+     "entry": "Debenture Application A/c Dr. / Discount on Issue of Debentures A/c Dr. (if at discount) / To __% Debentures A/c / To Bank A/c (refund)",
+     "example": "5,00,000 debentures @ Rs 95 offered, 6,00,000 applied: refund 1,00,000 x 95 (RTP Sep 2025 Q15).",
+     "refs": [
+      "RTP Sep 2025 Q15",
+      "RTP Sep 2024 Q15"
+     ]
+    },
+    {
+     "name": "Debentures payable in instalments (application & allotment)",
+     "treatment": "Same pattern as shares: application money transferred to Debentures A/c on allotment; allotment money made due (with the discount/loss entries) and then received.",
+     "where": "Journal",
+     "entry": "Debenture Allotment A/c Dr. / Discount on Issue of Debentures A/c Dr. / To __% Debentures A/c; Bank A/c Dr. / To Debenture Allotment A/c",
+     "refs": [
+      "RTP Sep 2026 Q17",
+      "RTP May 2025 Q16",
+      "SM Unit 3 Illustration 2"
+     ]
+    },
+    {
+     "name": "Debentures issued at discount",
+     "treatment": "Debentures are always credited at face value. The shortfall (face value - issue price) is debited to Discount on Issue of Debentures A/c - a capital loss to be written off over the life of the debentures.",
+     "where": "Balance Sheet - asset (other non-current / current assets) until written off; P&L as written off",
+     "entry": "Debenture Application A/c Dr. / Discount on Issue of Debentures A/c Dr. / To __% Debentures A/c",
+     "refs": [
+      "PYQ Sep 2024 Q5(c)",
+      "RTP Sep 2025 Q15",
+      "RTP Jun 2023 Q19",
+      "SM Unit 3 Illustration 2"
+     ]
+    },
+    {
+     "name": "Debentures issued at premium",
+     "treatment": "The premium on issue is credited to Securities Premium A/c; Debentures A/c is credited with face value only.",
+     "where": "Reserves and Surplus - Securities Premium",
+     "entry": "Debenture Application A/c Dr. / To __% Debentures A/c / To Securities Premium A/c",
+     "refs": [
+      "RTP Sep 2026 Q17",
+      "SM Unit 3 TYK Practical Q1",
+      "SM Unit 3 Illustration 3"
+     ]
+    },
+    {
+     "name": "Redeemable at premium - premium on redemption recognised at issue",
+     "treatment": "If debentures are to be repaid at a premium, provide for that premium at the time of issue (prudence): debit Loss on Issue of Debentures, credit Premium on Redemption of Debentures A/c. Premium on Redemption is a personal (liability) account payable to debentureholders.",
+     "where": "Premium on Redemption of Debentures - liability; Loss on Issue - asset until written off",
+     "entry": "Bank A/c Dr. / Loss on Issue of Debentures A/c Dr. / To __% Debentures A/c / To Premium on Redemption of Debentures A/c",
+     "refs": [
+      "PYQ Sep 2024 Q5(c)",
+      "MTP Model Test Paper 4 Q6(b)",
+      "RTP May 2025 Q16",
+      "SM Unit 3 Illustration 13"
+     ]
+    },
+    {
+     "name": "Issued at discount and redeemable at premium",
+     "treatment": "Total loss = discount on issue + premium payable on redemption. ICAI accepts one combined 'Discount/Loss on Issue of Debentures A/c' or separate Discount and Loss accounts.",
+     "where": "Journal; asset until written off",
+     "example": "6,000 debentures of Rs 100 at 5% discount, redeemable at 10% premium: loss 30,000 + 60,000 = 90,000; Bank 5,70,000 + Loss 90,000 / Debentures 6,00,000 / Premium on Redemption 60,000 (PYQ Sep 2024 Q5(c)).",
+     "refs": [
+      "PYQ Sep 2024 Q5(c)",
+      "RTP Sep 2026 Q17",
+      "MTP Model Test Paper 4 Q6(b)",
+      "RTP May 2025 Q16"
+     ]
+    },
+    {
+     "name": "Redeemable at discount",
+     "treatment": "The future gain from paying back less is not recorded at issue (conservatism). Only the discount on issue, if any, is recorded.",
+     "where": "Journal - no entry for the redemption discount",
+     "refs": [
+      "RTP May 2025 Q16",
+      "SM Unit 3 para 3.6.1"
+     ]
+    },
+    {
+     "name": "Issued at premium and redeemable at premium",
+     "treatment": "Credit the issue premium to Securities Premium and, separately, provide the redemption premium by debiting Loss on Issue and crediting Premium on Redemption. The two premiums are not set off.",
+     "where": "Securities Premium (reserve); Premium on Redemption (liability); Loss on Issue (asset until written off)",
+     "entry": "Debenture Application A/c Dr. / Loss on Issue of Debentures A/c Dr. / To Securities Premium A/c / To __% Debentures A/c / To Premium on Redemption A/c",
+     "example": "Rs 10,000('000) debentures at 5% premium, redeemable at 10% premium: Application 10,500 + Loss 1,000 / SP 500 / Debentures 10,000 / Premium on Redemption 1,000 (SM U3 TYK Q1).",
+     "refs": [
+      "SM Unit 3 TYK Practical Q1"
+     ]
+    },
+    {
+     "name": "Debentures issued for consideration other than cash / business purchase",
+     "treatment": "Record the assets and liabilities taken over and the vendor's claim; any excess of purchase consideration over net assets is goodwill (as in ICAI's solution). Then pay the vendor in debentures. Number of debentures = purchase consideration / issue price (par, par + premium, or par - discount).",
+     "where": "Journal; Long-term borrowings",
+     "entry": "Sundry Assets A/c Dr. / Goodwill A/c Dr. / To Sundry Liabilities A/c / To Vendor A/c; Vendor A/c Dr. / To __% Debentures A/c / To Securities Premium A/c",
+     "example": "Purchase consideration 26,40,000 paid in Rs 100 debentures at 10% premium -> 24,000 debentures (Debentures 24,00,000 + SP 2,40,000) (RTP Sep 2026 Q17).",
+     "refs": [
+      "RTP Sep 2026 Q17",
+      "RTP Jun 2023 Q19",
+      "SM Unit 3 Illustration 10"
+     ]
+    },
+    {
+     "name": "Debentures issued as collateral security - note method (preferred)",
+     "treatment": "No entry is passed. The fact that debentures are held as collateral is disclosed in the note below the loan they secure. SM advises this method.",
+     "where": "Notes - Long-term borrowings (below the secured loan)",
+     "example": "'IDBI Loan 1,00,00,000 (collaterally secured by issue of 1,50,00,000 14% First Mortgage Debentures)' (SM Ill. 8).",
+     "refs": [
+      "RTP Jun 2023 Q19",
+      "SM Unit 3 Illustration 8",
+      "SM Unit 3 Illustration 10"
+     ]
+    },
+    {
+     "name": "Collateral security - Debenture Suspense A/c method",
+     "treatment": "Debit Debenture Suspense and credit Debentures with the nominal value; reverse the entry when the loan is repaid. Debenture Suspense is an asset item, never a liability.",
+     "where": "Balance Sheet - Debenture Suspense under non-current assets (per SM text and ICAI T/F answers); Debentures under Long-term borrowings",
+     "entry": "Debenture Suspense A/c Dr. / To __% Debentures A/c",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks. (RTP Sep 2025 / MTP 8 T/F: Debenture Suspense appears on the asset side, not the liability side.)",
+     "refs": [
+      "SM Unit 3 Illustration 9",
+      "RTP Sep 2025 Q1(h)",
+      "MTP Model Test Paper 8 Q1(a)(vi)"
+     ]
+    },
+    {
+     "name": "Discount/loss written off equally (lump-sum redemption)",
+     "treatment": "If all debentures are redeemed together at the end of the term, write off the discount/loss in equal amounts each year over the life.",
+     "where": "P&L - debit each year",
+     "entry": "Profit and Loss A/c Dr. / To Discount (Loss) on Issue of Debentures A/c",
+     "example": "Discount 6,00,000, 5-year debentures: 1,20,000 a year (SM Ill. 11).",
+     "refs": [
+      "RTP Sep 2025 Q15",
+      "MTP Model Test Paper 4 Q6(b)",
+      "SM Unit 3 Illustration 11",
+      "RTP May 2026 Q17"
+     ]
+    },
+    {
+     "name": "Discount written off in ratio of outstanding debentures (annual drawings)",
+     "treatment": "If debentures are redeemed in instalments, write off the discount in the ratio of debentures outstanding each year (e.g. 5:4:3:2:1).",
+     "where": "P&L - debit each year",
+     "example": "Discount 1,20,000, 1/5 redeemed yearly: 40,000; 32,000; 24,000; 16,000; 8,000 (SM Ill. 12).",
+     "refs": [
+      "SM Unit 3 Illustration 12"
+     ]
+    },
+    {
+     "name": "Entire loss on issue written off in year of issue",
+     "treatment": "Follow the question: if it says to write off the whole loss in the first year, debit P&L with the full discount + redemption premium in that year.",
+     "where": "P&L - debit in year 1",
+     "example": "Loss 90,000 written off on 31-3-2022 in full (PYQ Sep 2024 Q5(c)).",
+     "refs": [
+      "PYQ Sep 2024 Q5(c)",
+      "RTP Sep 2026 Q17"
+     ]
+    },
+    {
+     "name": "Debenture interest with TDS",
+     "treatment": "Interest is a charge against profit, payable even in a loss year, at the coupon rate on face value. Make it due to debentureholders net of TDS, pay them, pay TDS to the government, and close Interest A/c to P&L.",
+     "where": "P&L - debenture interest (finance cost); TDS payable until deposited",
+     "entry": "Debenture Interest A/c Dr. / To Debentureholders A/c / To TDS Payable A/c; Debentureholders A/c Dr. / To Bank A/c; TDS Payable A/c Dr. / To Bank A/c; Profit and Loss A/c Dr. / To Debenture Interest A/c",
+     "example": "5,00,000 debentures x Rs 100 x 12% = 60,000('00); TDS 10% = 6,000; paid 54,000 (RTP Sep 2025 Q15).",
+     "refs": [
+      "RTP Sep 2025 Q15",
+      "MTP Model Test Paper 4 Q6(b)",
+      "SM Unit 3 Illustration 13"
+     ]
+    },
+    {
+     "name": "Half-yearly debenture interest",
+     "treatment": "Compute face value x rate x 6/12 for each half-year and pass the due/payment entries on each date.",
+     "where": "P&L - debenture interest",
+     "example": "40,00,000 x 12% x 6/12 = 2,40,000 each half-year; TDS 24,000 (MTP 4 Q6(b)).",
+     "mistake": "Interest is on nominal (face) value, not on the discounted issue price (SM para 3.10).",
+     "refs": [
+      "MTP Model Test Paper 4 Q6(b)",
+      "SM Unit 3 Illustration 13"
+     ]
+    },
+    {
+     "name": "Ledger - Discount on Issue, Interest and Debentureholders accounts",
+     "treatment": "Discount A/c: debit at issue, credit P&L each year, carry balance down. Interest A/c: debit with interest due, credit P&L. Debentureholders A/c: credit with interest due, debit with Bank and TDS.",
+     "where": "Ledger accounts",
+     "refs": [
+      "RTP Sep 2025 Q15"
+     ]
+    },
+    {
+     "name": "Debentures - nature (theory)",
+     "treatment": "Fixed charge is on specific assets; floating charge covers assets generally, including future ones. Perpetual (irredeemable) debentures are repaid only on liquidation. Debentureholders have no voting rights and interest is paid before any dividend.",
+     "where": "Theory / True & False",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks.",
+     "refs": [
+      "PYQ Nov 2022 Q1(a)(vi)",
+      "PYQ Jun 2023 Q1(a)(v)",
+      "PYQ Jun 2023 Q1(b)(iv)"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Unit 4: Bonus Issue and Right Issue",
+   "intro": "Capitalising reserves through bonus shares, and offering new shares to existing holders (rights).",
+   "items": [
+    {
+     "name": "Bonus issue - sources and entries",
+     "treatment": "Fully paid bonus shares can be issued out of free reserves (General Reserve, P&L), Securities Premium and Capital Redemption Reserve. First debit the reserves and credit Bonus to Shareholders A/c, then debit Bonus to Shareholders and credit Equity Share Capital. Number of bonus shares = shares held x ratio. For a listed company, only premium collected in cash can be used (SEBI).",
+     "where": "Journal; Notes - Share Capital and Reserves and Surplus",
+     "entry": "Capital Redemption Reserve A/c Dr. / Securities Premium A/c Dr. / General Reserve A/c Dr. / Profit and Loss A/c Dr. / To Bonus to Shareholders A/c; Bonus to Shareholders A/c Dr. / To Equity Share Capital A/c",
+     "refs": [
+      "PYQ May 2025 Q5(c)",
+      "PYQ Jun 2024 Q5(c)",
+      "PYQ May 2026 Q5(c)",
+      "SM Unit 4 Illustration 1"
+     ]
+    },
+    {
+     "name": "Bonus - minimum use of free reserves / P&L",
+     "treatment": "When asked to use the minimum of free reserves or P&L, use capital-type balances first (capital reserve realised in cash, Capital Redemption Reserve, Securities Premium), then General Reserve, and take only the remaining shortfall from P&L.",
+     "where": "Journal",
+     "example": "Bonus 90 lakh: CRR 25 + SP 30 + GR 25 + P&L 10 (only the balance) (PYQ May 2025 Q5(c)).",
+     "refs": [
+      "PYQ May 2025 Q5(c)",
+      "PYQ Jun 2024 Q5(c)",
+      "SM Unit 4 Illustration 1"
+     ]
+    },
+    {
+     "name": "Revaluation reserve not available for bonus",
+     "treatment": "Reserves created by revaluation of assets cannot be used for bonus shares (Sec 63 proviso); leave the revaluation reserve untouched and show it in Reserves and Surplus.",
+     "where": "Reserves and Surplus - Revaluation Reserve unchanged",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks. (Sep 2026 T/F: revenue and capital reserves may be used, but not revaluation reserve.)",
+     "refs": [
+      "PYQ Sep 2026 Q1(a)(vi)",
+      "PYQ May 2025 Q5(c)",
+      "SM Unit 4 Illustration 3"
+     ]
+    },
+    {
+     "name": "Capital reserve realised in cash used for bonus",
+     "treatment": "A capital reserve that has been realised in cash (e.g. profit on re-issue of forfeited shares, profit on sale of fixed assets realised in cash) may be used for bonus; ICAI uses it first when minimum P&L use is required.",
+     "where": "Journal",
+     "example": "Capital Reserve 60,000 + 80,000 (from re-issue) = 1,40,000 used first (PYQ Jun 2024 Q5(c)).",
+     "refs": [
+      "PYQ Jun 2024 Q5(c)",
+      "MTP Model Test Paper 6 Q5(b)"
+     ]
+    },
+    {
+     "name": "Final call on partly paid shares before bonus",
+     "treatment": "Bonus cannot be issued while partly paid shares are outstanding (Sec 63(2)(e)). Make the final call, record its receipt, and only then compute bonus on the total (now fully paid) shares.",
+     "where": "Journal",
+     "entry": "Equity Share Final Call A/c Dr. / To Equity Share Capital A/c; Bank A/c Dr. / To Equity Share Final Call A/c",
+     "example": "Call Rs 30 on 1,50,000 shares (Rs 70 paid) = 45,00,000, received before the bonus (PYQ May 2025 Q5(c)).",
+     "refs": [
+      "PYQ May 2025 Q5(c)",
+      "PYQ Jun 2024 Q5(c)",
+      "SM Unit 4 Illustration 3",
+      "SM Unit 4 Illustration 4"
+     ]
+    },
+    {
+     "name": "Bonus applied to make partly paid shares fully paid",
+     "treatment": "Free reserves (General Reserve / P&L) can be used to pay up unpaid amounts on existing shares; Securities Premium and CRR cannot. Make the call due and set it off against Bonus to Shareholders.",
+     "where": "Journal",
+     "entry": "General Reserve A/c Dr. / To Bonus to Shareholders A/c; Share Final Call A/c Dr. / To Equity Share Capital A/c; Bonus to Shareholders A/c Dr. / To Share Final Call A/c",
+     "example": "50,000 shares Rs 7.50 paid: bonus 1,25,000 from General Reserve applied to the Rs 2.50 call (SM Ill. 2).",
+     "refs": [
+      "SM Unit 4 Illustration 2"
+     ]
+    },
+    {
+     "name": "Increase in authorised capital for bonus",
+     "treatment": "If issued capital after bonus would exceed authorised capital, authorised capital must be increased by resolution in general meeting; show the increased figure in the Share Capital note.",
+     "where": "Notes - Share Capital (Authorised)",
+     "example": "Issued 13,00,000 + bonus 6,50,000 = 19,50,000 -> authorised raised to at least this (PYQ Jun 2024 Q5(c)).",
+     "refs": [
+      "PYQ Jun 2024 Q5(c)",
+      "SM Unit 4 Illustration 3",
+      "SM Unit 4 Illustration 4"
+     ]
+    },
+    {
+     "name": "Notes / Balance Sheet extract after bonus (and rights)",
+     "treatment": "Share Capital note shows the increased number of fully paid shares with a line 'of the above, __ shares issued as fully paid bonus shares'. Reserves and Surplus shows each reserve 'Less: utilised for bonus issue'; Securities Premium adds premium on any rights issue.",
+     "where": "Notes - Share Capital; Reserves and Surplus",
+     "refs": [
+      "PYQ May 2025 Q5(c)",
+      "SM Unit 4 Illustration 3",
+      "SM Unit 4 Illustration 4"
+     ]
+    },
+    {
+     "name": "Rights issue - journal entries",
+     "treatment": "A rights issue is recorded like any issue of shares for cash: Bank debited, Share Capital and Securities Premium credited. ICAI also routes it through Equity Shareholders A/c / Share Application A/c.",
+     "where": "Journal",
+     "entry": "Bank A/c Dr. / To Equity Share Capital A/c / To Securities Premium A/c",
+     "refs": [
+      "PYQ May 2025 Q5(c)",
+      "PYQ May 2026 Q5(c)",
+      "SM Unit 4 para 4.2.2"
+     ]
+    },
+    {
+     "name": "Rights entitlement on post-bonus holding",
+     "treatment": "If rights are offered on shares held 'on that date' after a bonus, compute the rights on the holding including bonus shares.",
+     "where": "Working note",
+     "example": "1,50,000 + 90,000 bonus = 2,40,000; rights 1 for 5 = 48,000 shares @ Rs 110 = 52,80,000 (PYQ May 2025 Q5(c)).",
+     "refs": [
+      "PYQ May 2025 Q5(c)"
+     ]
+    },
+    {
+     "name": "Rights on pre-bonus holding; bonus on post-rights holding",
+     "treatment": "Read the order: if rights are 'on shares held prior to bonus', compute rights first; if bonus is on 'shares held' after rights, include the rights shares. Premium received on the rights issue can then be used for the bonus.",
+     "where": "Working note + Journal",
+     "example": "Rights 2 for 5 on 30,000 = 12,000 @ Rs 15 (SP 60,000); bonus 1 for 6 on 42,000 = 7,000 shares = SP 60,000 + P&L 10,000 (PYQ May 2026 Q5(c)).",
+     "refs": [
+      "PYQ May 2026 Q5(c)"
+     ]
+    },
+    {
+     "name": "Value of right and ex-right price",
+     "treatment": "Ex-right price = (cum-right price x existing shares + issue price x rights shares) / (existing + rights shares). Value of a right = cum-right price - ex-right price.",
+     "where": "Calculation",
+     "example": "1 for 4 at Rs 125, cum-right Rs 150: ex-right = (150x4 + 125)/5 = Rs 145; value of right = Rs 5 (SM Ill. 5).",
+     "refs": [
+      "SM Unit 4 Illustration 5"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Unit 5: Redemption of Preference Shares",
+   "intro": "Redeeming preference shares under Sec 55 from fresh issue proceeds and/or divisible profits (CRR).",
+   "items": [
+    {
+     "name": "Amount payable on redemption",
+     "treatment": "Only fully paid preference shares can be redeemed, out of divisible profits or the proceeds of a fresh issue of shares (Sec 55). Transfer capital (and any premium) to Preference Shareholders A/c, then pay them.",
+     "where": "Journal",
+     "entry": "__% Preference Share Capital A/c Dr. / Premium on Redemption of Preference Shares A/c Dr. / To Preference Shareholders A/c; Preference Shareholders A/c Dr. / To Bank A/c",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks.",
+     "refs": [
+      "PYQ Sep 2026 Q6(a)",
+      "PYQ Jan 2025 Q1(a)(iv)",
+      "SM Unit 5 Illustration 7"
+     ]
+    },
+    {
+     "name": "Redemption out of profits - transfer to CRR",
+     "treatment": "Transfer to Capital Redemption Reserve from divisible profits (General Reserve, P&L, other free reserves): CRR = face value of shares redeemed - face value (capital part) of fresh shares issued for the purpose.",
+     "where": "Reserves and Surplus - Capital Redemption Reserve",
+     "entry": "General Reserve A/c Dr. / Profit and Loss A/c Dr. / To Capital Redemption Reserve A/c",
+     "example": "Redeemed 3,00,000; fresh issue face value 1,50,000 -> CRR 1,50,000 from General Reserve (PYQ Sep 2025 Q5(c)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025): wrong amount transferred to CRR; General Reserve not transferred for the part not covered by the fresh issue.",
+     "refs": [
+      "PYQ Sep 2026 Q6(a)",
+      "PYQ Jan 2026 Q6(a)",
+      "PYQ Sep 2025 Q5(c)",
+      "SM Unit 5 Illustration 7"
+     ]
+    },
+    {
+     "name": "Premium on redemption of preference shares written off",
+     "treatment": "The premium payable on redemption must be written off, either from profits (P&L / General Reserve) or from Securities Premium. The study material uses profits (it assumes companies following Accounting Standards cannot use Securities Premium for this), while ICAI's Jan 2026 exam answer debits 'General Reserve / Securities Premium'. Either way, the entry must be passed.",
+     "where": "Reserves and Surplus - P&L / General Reserve reduced",
+     "entry": "Profit and Loss A/c (or General Reserve / Securities Premium A/c) Dr. / To Premium on Redemption of Preference Shares A/c",
+     "mistake": "Examiners (Jan 2026): students did not write off the premium on redemption at all.",
+     "refs": [
+      "PYQ Jan 2026 Q6(a)",
+      "PYQ Sep 2026 Q6(a)",
+      "PYQ Sep 2025 Q5(c)",
+      "MTP Model Test Paper 8 Q5(c)"
+     ]
+    },
+    {
+     "name": "Fresh issue of shares at par for redemption",
+     "treatment": "Proceeds of a fresh issue at par are counted in full for redemption; the CRR covers only the gap.",
+     "where": "Journal",
+     "entry": "Bank A/c Dr. / To Equity Share Capital A/c",
+     "refs": [
+      "MTP Model Test Paper 6 Q6(b)",
+      "RTP Jun 2024 Q17",
+      "SM Unit 5 Illustration 1"
+     ]
+    },
+    {
+     "name": "Fresh issue at premium - premium excluded from proceeds",
+     "treatment": "Only the amount credited to Share Capital counts as 'proceeds'; the premium on the new issue is ignored when computing CRR.",
+     "where": "Working note for CRR",
+     "example": "1,500 shares of Rs 100 at 10% premium: proceeds for CRR = 1,50,000, not 1,65,000 (PYQ Sep 2025 Q5(c)).",
+     "refs": [
+      "PYQ Sep 2025 Q5(c)",
+      "MTP Model Test Paper 8 Q5(c)",
+      "SM Unit 5 Illustration 2"
+     ]
+    },
+    {
+     "name": "Rights issue partly called-up to finance redemption",
+     "treatment": "If the new shares are only partly called by the redemption date, count only the capital actually called and received (application + allotment, excluding premium).",
+     "where": "Working note for CRR",
+     "example": "4,000 shares, Rs 25 + Rs 35 capital called (premium Rs 10 excluded) = 2,40,000; CRR = 6,00,000 - 2,40,000 = 3,60,000 (PYQ Sep 2026 Q6(a)).",
+     "refs": [
+      "PYQ Sep 2026 Q6(a)",
+      "PYQ Jan 2026 Q6(a)",
+      "PYQ Jun 2024 Q6(a)",
+      "SM Unit 5 Illustration 9"
+     ]
+    },
+    {
+     "name": "Debenture issue proceeds not counted",
+     "treatment": "Money raised by issuing debentures may fund the payment but is not 'proceeds of a fresh issue of shares' for Sec 55; it does not reduce the CRR.",
+     "where": "Working note for CRR",
+     "example": "Redeem 10,00,000; issue equity 8,00,000 + debentures 4,00,000 -> CRR 2,00,000 (RTP Jun 2024 Q17).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks.",
+     "refs": [
+      "PYQ Jan 2025 Q1(a)(iv)",
+      "RTP Jun 2024 Q17",
+      "SM Unit 5 Illustration 7"
+     ]
+    },
+    {
+     "name": "Minimum fresh issue to comply with Sec 55",
+     "treatment": "Minimum proceeds = face value of shares to be redeemed - divisible profits available (after keeping aside what is needed for premium on redemption). Divide by face value per share and round up to the next whole share (or required multiple).",
+     "where": "Working note",
+     "example": "Redeem 9,00,000; General Reserve 7,00,000 -> issue 2,00,000 = 20,000 shares of Rs 10 (MTP 6 Q6(b)).",
+     "refs": [
+      "MTP Model Test Paper 6 Q6(b)",
+      "SM Unit 5 Illustration 4",
+      "SM Unit 5 Illustration 8"
+     ]
+    },
+    {
+     "name": "Minimum fresh issue to provide funds (bank balance to be retained)",
+     "treatment": "Funds needed = amount payable (incl. premium) - sale proceeds of investments - bank balance available after keeping the required minimum. Divide by issue price per share.",
+     "where": "Working note",
+     "example": "71,500 payable - 15,000 investments - (31,000 - 12,000) = 37,500 -> 750 shares of Rs 50 (SM Ill. 5).",
+     "refs": [
+      "SM Unit 5 Illustration 5"
+     ]
+    },
+    {
+     "name": "Reserve restrictions - part of a reserve not free / minimum General Reserve to retain",
+     "treatment": "Use only the free part of each reserve: exclude amounts the question says must be retained or are not free for dividend, and set aside P&L needed for redemption premium first.",
+     "where": "Working note for CRR",
+     "example": "GR 80,000 - 20,000 retained = 60,000; P&L 20,000 - 10,000 for premium = 10,000; IAR 10,000 - 5,000 not free = 5,000 -> 75,000 available (SM Ill. 8).",
+     "refs": [
+      "SM Unit 5 Illustration 8"
+     ]
+    },
+    {
+     "name": "Capital reserve / securities premium not usable for CRR",
+     "treatment": "Only divisible profits can be transferred to CRR. Securities Premium, Capital Reserve and the forfeited shares balance cannot be used.",
+     "where": "Working note for CRR",
+     "refs": [
+      "MTP Model Test Paper 8 Q5(c)",
+      "MTP Model Test Paper 6 Q6(b)",
+      "SM Unit 5 Illustration 6"
+     ]
+    },
+    {
+     "name": "Sale of investments to fund redemption",
+     "treatment": "Debit Bank with sale price, credit Investments with book value; profit is credited to P&L (or Profit on Sale of Investments A/c), loss debited to P&L.",
+     "where": "Journal; P&L",
+     "entry": "Bank A/c Dr. / Profit and Loss A/c Dr. (loss) / To Investments A/c / To Profit and Loss A/c (profit)",
+     "example": "Face 40,000, cost 45,000, sold at 110% = 44,000 -> loss 1,000 (PYQ Sep 2025 Q5(c)).",
+     "mistake": "Examiners (Sep 2025): wrong entries for sale of investments used for the redemption.",
+     "refs": [
+      "PYQ Sep 2026 Q6(a)",
+      "PYQ Sep 2025 Q5(c)",
+      "SM Unit 5 Illustration 5"
+     ]
+    },
+    {
+     "name": "Partly called-up preference shares - final call before redemption",
+     "treatment": "Partly paid shares cannot be redeemed, so make the final call and receive it first; then redeem.",
+     "where": "Journal",
+     "entry": "Preference Share Final Call A/c Dr. / To Preference Share Capital A/c; Bank A/c Dr. / To Preference Share Final Call A/c",
+     "refs": [
+      "PYQ Sep 2026 Q6(a)",
+      "PYQ Jan 2026 Q6(a)",
+      "PYQ Jun 2024 Q6(a)",
+      "SM Unit 5 Illustration 9"
+     ]
+    },
+    {
+     "name": "Forfeiture of preference shares in default before redemption",
+     "treatment": "If holders do not pay the final call, forfeit those shares; the number to be redeemed falls accordingly. Since they will not be re-issued, transfer the Forfeited Shares balance to Capital Reserve.",
+     "where": "Journal; Capital Reserve",
+     "entry": "Preference Share Capital A/c Dr. / To Calls-in-Arrears A/c / To Shares Forfeited A/c; Shares Forfeited A/c Dr. / To Capital Reserve A/c",
+     "example": "4,000 shares Rs 70 paid, Rs 30 call unpaid: Capital 4,00,000 / Calls-in-arrears 1,20,000 / Forfeited 2,80,000 -> Capital Reserve; redeem 96,000 shares (PYQ Jan 2026 Q6(a)).",
+     "mistake": "Examiners (Jan 2026): share forfeiture amount not transferred to Capital Reserve.",
+     "refs": [
+      "PYQ Jan 2026 Q6(a)",
+      "MTP Model Test Paper 6 Q6(b)",
+      "SM Unit 5 Illustration 10"
+     ]
+    },
+    {
+     "name": "Fully called but partly paid preference shares (calls-in-arrears)",
+     "treatment": "If arrears are received before redemption, record Bank / Calls-in-Arrears and redeem all shares. If not (e.g. holders not traceable), forfeit those shares and redeem only the rest.",
+     "where": "Journal",
+     "entry": "Bank A/c Dr. / To Calls-in-Arrears A/c",
+     "refs": [
+      "MTP Model Test Paper 6 Q6(b)",
+      "SM Unit 5 para 5.7"
+     ]
+    },
+    {
+     "name": "Partly paid preference shares not redeemed",
+     "treatment": "If the company has both fully paid and partly paid preference shares, redeem only the fully paid ones and leave the partly paid shares as they are.",
+     "where": "Working note",
+     "refs": [
+      "MTP Model Test Paper 8 Q5(c)",
+      "SM Unit 5 para 5.6"
+     ]
+    },
+    {
+     "name": "Untraceable preference shareholders",
+     "treatment": "Pass the redemption entry for all shares (so CRR is on the full face value), but pay only the traceable holders. The unpaid amount stays as a liability in Preference Shareholders A/c.",
+     "where": "Balance Sheet - current liability (Preference Shareholders A/c)",
+     "example": "3,000 shares at 10% premium = 3,30,000 due; 500 holders untraceable -> paid 2,75,000; 55,000 remains payable (PYQ Sep 2025 Q5(c)).",
+     "refs": [
+      "PYQ Sep 2025 Q5(c)",
+      "MTP Model Test Paper 8 Q5(c)"
+     ]
+    },
+    {
+     "name": "Bonus issue out of CRR after redemption",
+     "treatment": "CRR can be used only for fully paid bonus shares. If the question says new shares issued for redemption are not eligible, compute bonus on the old shares only. Bonus shares bring no cash, so they do not count as proceeds for CRR.",
+     "where": "Journal",
+     "entry": "Capital Redemption Reserve A/c Dr. / To Bonus to Shareholders A/c; Bonus to Shareholders A/c Dr. / To Equity Share Capital A/c",
+     "example": "60,000 old shares x 2/5 = 24,000 bonus shares = 2,40,000 out of CRR (MTP 8 Q5(c)).",
+     "refs": [
+      "MTP Model Test Paper 8 Q5(c)"
+     ]
+    },
+    {
+     "name": "Notes to accounts after redemption",
+     "treatment": "Share Capital: preference capital removed; new equity shown with amount called/paid. Reserves and Surplus: Securities Premium + premium on new issue; CRR + transfer; General Reserve - CRR transfer - premium written off; P&L + profit on sale of investments.",
+     "where": "Notes - Share Capital; Reserves and Surplus",
+     "example": "General Reserve 5,50,000 - 3,60,000 CRR - 60,000 premium = 1,30,000 (PYQ Sep 2026 Q6(a)).",
+     "refs": [
+      "PYQ Sep 2026 Q6(a)",
+      "PYQ Jun 2024 Q6(a)"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Unit 6: Redemption of Debentures",
+   "intro": "DRR and DRR investment rules, redemption in lump sum or instalments, and conversion of debentures.",
+   "items": [
+    {
+     "name": "DRR creation - 10% of outstanding debentures (unlisted company)",
+     "treatment": "An unlisted company (other than AIFIs, banks, NBFCs, HFCs) keeps Debenture Redemption Reserve equal to 10% of outstanding debentures, out of profits available for dividend. Listed companies, AIFIs, banks and listed NBFC/HFCs need no DRR.",
+     "where": "Reserves and Surplus - DRR",
+     "entry": "Profit and Loss A/c Dr. / To Debenture Redemption Reserve A/c",
+     "example": "6,00,000 debentures -> DRR 60,000 (PYQ Sep 2024 Q5(c)).",
+     "mistake": "Examiners (Jan 2026, Sep 2025, May 2025): in True/False, marks are for the reason - a bare True/False without the correct reason gets no marks. (Sep 2026 T/F: DRR is 10% of outstanding debentures, not 15%.)",
+     "refs": [
+      "PYQ Sep 2026 Q1(a)(iv)",
+      "PYQ Sep 2024 Q5(c)",
+      "PYQ Jan 2025 Q5(c)",
+      "SM Unit 6 Illustration 2"
+     ]
+    },
+    {
+     "name": "DRR investment - 15% of debentures maturing",
+     "treatment": "By 30 April each year, invest/deposit at least 15% of the debentures maturing by next 31 March in specified securities/deposits. This applies to listed and unlisted companies (except AIFIs, banks, other FIs).",
+     "where": "Non-current investments - DRR Investment",
+     "entry": "Debenture Redemption Reserve Investment A/c Dr. / To Bank A/c",
+     "example": "2,00,000 debentures maturing next year -> invest 30,000 (PYQ Sep 2024 Q5(c)).",
+     "refs": [
+      "PYQ Sep 2024 Q5(c)",
+      "PYQ Jan 2025 Q5(c)",
+      "PYQ May 2026 Q5(c)",
+      "SM Unit 6 para 6.3.4"
+     ]
+    },
+    {
+     "name": "DRR only on non-convertible portion",
+     "treatment": "For partly convertible debentures, DRR (and DRR investment) is computed only on the part to be redeemed in cash.",
+     "where": "Working note",
+     "example": "20,00,000 debentures, 30% convertible: DRR 10% of 14,00,000 = 1,40,000; DRRI 15% = 2,10,000 (PYQ Jan 2025 Q5(c)).",
+     "refs": [
+      "PYQ Jan 2025 Q5(c)",
+      "SM Unit 6 TYK Practical Q2"
+     ]
+    },
+    {
+     "name": "Top-up of DRR to the required 10% before redemption",
+     "treatment": "If the existing DRR is below 10% of outstanding debentures, transfer the shortfall from P&L before redemption.",
+     "where": "Reserves and Surplus - DRR",
+     "example": "Required 10% of 7,50,000 = 75,000; existing 25,000 -> transfer 50,000 (SM Ill. 2).",
+     "refs": [
+      "SM Unit 6 Illustration 2",
+      "SM Unit 6 Illustration 1"
+     ]
+    },
+    {
+     "name": "Top-up of DRR investment to 15% before redemption",
+     "treatment": "If existing DRR investment is below 15% of debentures maturing, invest the shortfall.",
+     "where": "Non-current investments",
+     "example": "Required 15% of 75,00,000 = 11,25,000; existing 7,50,000 -> invest 3,75,000 more (RTP May 2026 Q16).",
+     "refs": [
+      "RTP May 2026 Q16"
+     ]
+    },
+    {
+     "name": "Interest on DRR investment",
+     "treatment": "Interest received on DRR investments is income credited to P&L (not added to DRR), because it is received in cash and not re-invested.",
+     "where": "P&L - income",
+     "entry": "Bank A/c Dr. / To Interest on DRR Investment A/c; Interest on DRR Investment A/c Dr. / To Profit and Loss A/c",
+     "example": "1,12,500 x 10% = 11,250 (SM Ill. 2).",
+     "refs": [
+      "SM Unit 6 Illustration 2",
+      "SM Unit 6 Illustration 1"
+     ]
+    },
+    {
+     "name": "Encashment of DRR investment",
+     "treatment": "At redemption, sell the DRR investments and use the cash to pay debentureholders.",
+     "where": "Journal",
+     "entry": "Bank A/c Dr. / To Debenture Redemption Reserve Investment A/c",
+     "refs": [
+      "PYQ Jan 2025 Q5(c)",
+      "PYQ May 2026 Q5(c)",
+      "PYQ Sep 2024 Q5(c)",
+      "SM Unit 6 Illustration 2"
+     ]
+    },
+    {
+     "name": "Redemption at par",
+     "treatment": "Transfer debentures to Debentureholders A/c and pay them.",
+     "where": "Journal",
+     "entry": "__% Debentures A/c Dr. / To Debentureholders A/c; Debentureholders A/c Dr. / To Bank A/c",
+     "refs": [
+      "RTP May 2026 Q16"
+     ]
+    },
+    {
+     "name": "Redemption at premium (lump sum)",
+     "treatment": "Debit Debentures with face value and Premium on Redemption with the premium; credit Debentureholders with the total; then pay.",
+     "where": "Journal",
+     "entry": "__% Debentures A/c Dr. / Premium on Redemption of Debentures A/c Dr. / To Debentureholders A/c; Debentureholders A/c Dr. / To Bank A/c",
+     "refs": [
+      "PYQ Jan 2025 Q5(c)",
+      "PYQ May 2026 Q5(c)",
+      "SM Unit 6 Illustration 2",
+      "SM Unit 6 Illustration 1"
+     ]
+    },
+    {
+     "name": "Premium on redemption of debentures charged to P&L",
+     "treatment": "If the redemption premium was not provided at issue, charge it to P&L at redemption.",
+     "where": "P&L - debit",
+     "entry": "Profit and Loss A/c Dr. / To Premium on Redemption of Debentures A/c",
+     "refs": [
+      "PYQ Jan 2025 Q5(c)",
+      "PYQ May 2026 Q5(c)",
+      "SM Unit 6 Illustration 1"
+     ]
+    },
+    {
+     "name": "DRR transferred to General Reserve after redemption",
+     "treatment": "Once the debentures are redeemed, the DRR is no longer needed and is transferred to General Reserve (for instalments, the proportion relating to debentures redeemed).",
+     "where": "Reserves and Surplus - General Reserve",
+     "entry": "Debenture Redemption Reserve A/c Dr. / To General Reserve A/c",
+     "refs": [
+      "PYQ Jan 2025 Q5(c)",
+      "PYQ Sep 2024 Q5(c)",
+      "PYQ May 2026 Q5(c)",
+      "SM Unit 6 Illustration 2"
+     ]
+    },
+    {
+     "name": "Redemption in annual instalments (DRR/DRRI each year)",
+     "treatment": "Each year: invest 15% of that year's instalment, pay interest on the debentures still outstanding, encash the investment and redeem the instalment (with premium), and transfer the DRR relating to that instalment to General Reserve.",
+     "where": "Journal - year by year",
+     "example": "6,00,000 redeemed in 3 equal instalments: DRRI 30,000 each year; interest 72,000, 48,000, 24,000; DRR 20,000 to General Reserve each year (PYQ Sep 2024 Q5(c)).",
+     "refs": [
+      "PYQ Sep 2024 Q5(c)"
+     ]
+    },
+    {
+     "name": "Accrued debenture interest paid on mid-year redemption",
+     "treatment": "If debentures are redeemed in the middle of the year, pay interest from the last interest date to the redemption date (and record interest earned on the DRR investment for the same period).",
+     "where": "P&L - debenture interest; Bank",
+     "example": "10,00,000 at 6% for Jan-Feb = 10,000; interest on investment 1,50,000 x 4% x 2/12 = 1,000 (SM Ill. 1).",
+     "refs": [
+      "SM Unit 6 Illustration 1"
+     ]
+    },
+    {
+     "name": "Ledger - Debentures, DRR, DRR Investment, Bank, Debentureholders, Interest accounts",
+     "treatment": "Prepare each account from the entries above: Debentures closed to Debentureholders/Bank; DRR closed to General Reserve; DRR Investment closed to Bank; Interest A/c closed to P&L.",
+     "where": "Ledger accounts",
+     "refs": [
+      "RTP May 2026 Q16",
+      "SM Unit 6 Illustration 2"
+     ]
+    },
+    {
+     "name": "Conversion option - number of shares and cash payable",
+     "treatment": "Shares to be issued = value of debentures converted / conversion price per share. Whether the value is face value or redemption value (with premium) depends on the terms: SM Illustration 3 and RTP Sep 2025 Q16 use redemption value; PYQ Jan 2025, where only the remaining debentures carry the premium, uses face value.",
+     "where": "Working note",
+     "example": "6,000 debentures x Rs 100 / Rs 20 = 30,000 shares (PYQ Jan 2025); 40 debentures x Rs 105 / Rs 20 = 210 shares (SM Ill. 3).",
+     "refs": [
+      "PYQ Jan 2025 Q5(c)",
+      "RTP Sep 2025 Q16",
+      "SM Unit 6 Illustration 3"
+     ]
+    },
+    {
+     "name": "Partly convertible debentures - conversion + redemption entries",
+     "treatment": "Transfer all debentures (and premium on the redeemable part) to Debentureholders; then discharge the convertible part by issuing shares (capital + premium) and pay the rest in cash. ICAI also accepts one combined entry.",
+     "where": "Journal",
+     "entry": "Debentureholders A/c Dr. / To Equity Share Capital A/c / To Securities Premium A/c / To Bank A/c",
+     "example": "Debentureholders 20,70,000 -> Share Capital 3,00,000 + SP 3,00,000 + Bank 14,70,000 (PYQ Jan 2025 Q5(c)).",
+     "refs": [
+      "PYQ Jan 2025 Q5(c)"
+     ]
+    },
+    {
+     "name": "Partly convertible debentures - issue, interest from allotment, conversion (listed company)",
+     "treatment": "Interest runs from the date of allotment. After conversion, interest is paid only on the remaining debentures. A listed company needs no DRR, but ICAI still invests 15% of the non-convertible portion.",
+     "where": "Journal",
+     "entry": "15% Debentures A/c Dr. / To Equity Share Capital A/c / To Securities Premium A/c",
+     "example": "1,20,00,000 converted at Rs 60 (face Rs 10): Capital 20,00,000 + SP 1,00,00,000; half-year interest = 80,00,000 x 15% x 6/12 + 1,20,00,000 x 15% x 1/12 = 7,50,000 (SM U6 TYK Q2).",
+     "refs": [
+      "SM Unit 6 TYK Practical Q2"
+     ]
+    }
+   ]
+  }
+ ]
+}
