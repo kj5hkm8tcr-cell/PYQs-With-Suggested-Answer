@@ -30,12 +30,51 @@ def pyq_key(qid):
     return m.group(1) if m else None
 
 
-def whole_pages(doc, pdf_path, pages):
+def markers(qid):
+    """Line patterns where this question starts and where the next one starts."""
+    m = re.search(r"Illustration\s+(\d+)", qid)
+    if m:
+        n = int(m.group(1))
+        return rf"^\s*Illustration\s+{n}\b", rf"^\s*(Illustration\s+{n + 1}\b|Illustration\s+\d+|SUMMARY|TEST YOUR KNOWLEDGE)"
+    m = re.search(r"(?:TYK|Practical)[^Q]*Q\s*(\d+)|\bQ(\d+)", qid)
+    if m:
+        n = int(m.group(1) or m.group(2))
+        return rf"^\s*(Question\s+)?{n}\s*[.)]?\s", rf"^\s*(Question\s+)?{n + 1}\s*[.)]?\s"
+    return None, None
+
+
+def runs(pages):
+    """[3, 4, 9, 10] -> [[3, 4], [9, 10]]: the question, then its solution printed elsewhere."""
+    out = []
+    for p in pages:
+        if out and p == out[-1][-1] + 1:
+            out[-1].append(p)
+        else:
+            out.append([p])
+    return out
+
+
+def whole_pages(doc, pdf_path, pages, qid=""):
+    """Copy the pages, cropped to this question: from its number to the next question's number
+    (searched on the first and last page of each run of pages); whole pages when not found."""
+    start, end = markers(qid)
     with pdfplumber.open(pdf_path) as pdf:
-        heights = {i: float(pdf.pages[i - 1].height) for i in pages if 0 < i <= len(pdf.pages)}
-    for i in pages:
-        if i in heights:
-            doc.region(pdf_path, i - 1, 30, heights[i] - 30)
+        for run in runs([i for i in pages if 0 < i <= len(pdf.pages)]):
+            for k, i in enumerate(run):
+                page = pdf.pages[i - 1]
+                height = float(page.height)
+                top, bottom = 30.0, height - 30
+                lines = sorted(page.extract_text_lines(), key=lambda l: l["top"]) if start else []
+                if k == 0 and start:
+                    hit = next((l for l in lines if re.match(start, l["text"])), None)
+                    if hit:
+                        top = max(0.0, hit["top"] - 6)
+                if k == len(run) - 1 and end:
+                    nxt = next((l for l in lines if l["top"] > top + 8 and re.match(end, l["text"])), None)
+                    if nxt:
+                        bottom = nxt["top"] - 4
+                if bottom - top > 10:
+                    doc.region(pdf_path, i - 1, top, bottom)
 
 
 def main():
@@ -87,11 +126,11 @@ def main():
             if not ans_pdf:
                 pages += [x for x in q.get("answer_pages", []) if x not in pages]
             doc.label("ICAI QUESTION AND SOLUTION")
-            whole_pages(doc, src, pages)
+            whole_pages(doc, src, pages, q["id"])
             if ans_pdf:  # answers printed in a separate ICAI file
                 ans = ans_pdf if Path(ans_pdf).is_absolute() else str(ROOT / ans_pdf)
                 doc.label("ICAI SOLUTION", highlight=True)
-                whole_pages(doc, ans, q.get("answer_pages_in_answer_pdf") or q.get("answer_pages", []))
+                whole_pages(doc, ans, q.get("answer_pages_in_answer_pdf") or q.get("answer_pages", []), q["id"])
     doc.save(out)
     print(f"wrote {out} ({total} questions)")
 
