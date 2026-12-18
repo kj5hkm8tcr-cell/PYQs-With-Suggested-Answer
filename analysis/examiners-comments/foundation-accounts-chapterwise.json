@@ -2,67 +2,451 @@
  "title": "CA Foundation Accounting: mistakes ICAI's examiners flagged, chapter-wise",
  "source": "ICAI Examiners' Comments on the Performance of the Examinees: May 2025, Sep 2025, Jan 2026 (the only Foundation reports ICAI has published since the new syllabus)",
  "chapters": [
-  {"chapter": "True & False and theory questions", "sections": [{"points": [
-    {"text": "Could not give the correct reason in 2–3 sub-parts of the True & False question Q1(a). Marks are for the reason, not just True/False.", "attempts": ["2026-01", "2025-09", "2025-05"]},
-    {"text": "Accounting Standards: could not explain what they are, wrote the objectives wrongly, and gave generic advantages and limitations.", "attempts": ["2026-01", "2025-05"]},
-    {"text": "Measurement: could not state the three elements of measurement, the measurement bases or the four valuation principles; some did not understand what was asked.", "attempts": ["2025-09", "2025-05"]},
-    {"text": "Could not differentiate between a liability and a contingent liability.", "attempts": ["2025-05"]},
-    {"text": "Principal books of account: most could not give the rules for posting journal entries into the ledger.", "attempts": ["2026-01"]}]}]},
-  {"chapter": "Journal entries and subsidiary books", "sections": [{"points": [
-    {"text": "GST entries: did not write ‘Input’ with CGST/SGST/IGST, and some wrote ‘Output’ where ‘Input’ was needed.", "attempts": ["2026-01"]},
-    {"text": "Purchase Book: prepared a Purchases Account instead of the Purchase Book.", "attempts": ["2025-09"]},
-    {"text": "Purchase Book: recorded purchase of furniture and cash purchases, which do not go through the Purchase Book.", "attempts": ["2025-09"]}]}]},
-  {"chapter": "Rectification of errors", "sections": [{"points": [
-    {"text": "Rectification in the next accounting period: lacked clarity on the entries.", "attempts": ["2026-01"]},
-    {"text": "Did not transfer the balance of Profit & Loss Adjustment A/c and Suspense A/c to the proprietor’s Capital A/c.", "attempts": ["2026-01"]},
-    {"text": "Revised profit: made the adjustments for prepaid expenses and outstanding commission in reverse.", "attempts": ["2025-05"]},
-    {"text": "Charged depreciation on a vehicle bought on the closing date, which needs none.", "attempts": ["2025-05"]}]}]},
-  {"chapter": "Bank reconciliation statement", "sections": [{"points": [
-    {"text": "Did not understand an overdrawn (debit) bank balance, so every item went on the wrong side of the BRS.", "attempts": ["2026-01"]},
-    {"text": "Did not show the final overdraft as a credit balance.", "attempts": ["2026-01"]}]}]},
-  {"chapter": "Inventories", "sections": [{"points": [
-    {"text": "Goods sent on approval basis: cost not added back / wrongly treated.", "attempts": ["2025-09", "2025-05"]},
-    {"text": "Did not deduct unsold stock of goods received on consignment.", "attempts": ["2025-05"]},
-    {"text": "Wrong treatment of abnormal inventory; could not reach the correct final figure.", "attempts": ["2025-09"]}]}]},
-  {"chapter": "Depreciation", "sections": [{"points": [
-    {"text": "Sum of digits method: counted the number of years wrongly, so every year’s depreciation was wrong.", "attempts": ["2025-09"]}]}]},
-  {"chapter": "Final accounts of sole proprietors", "sections": [{"points": [
-    {"text": "Wrong closing stock, provision for doubtful debts and provision for discount on trade receivables.", "attempts": ["2026-01"]}]}]},
-  {"chapter": "Not-for-profit organisations", "sections": [{"points": [
-    {"text": "Could not calculate the opening Capital Fund or prepare the opening Balance Sheet.", "attempts": ["2026-01"]},
-    {"text": "Confused the salaries and electricity amounts to be shown in the Receipts and Payments A/c.", "attempts": ["2026-01"]}]}]},
-  {"chapter": "Partnership", "sections": [
-    {"heading": "Goodwill and change in profit-sharing ratio", "points": [
-      {"text": "Goodwill at various dates: worked out each change separately but not the combined (net) effect at year end, so the single adjusting entry was wrong.", "attempts": ["2025-09"]},
-      {"text": "Did not calculate the correct hidden goodwill.", "attempts": ["2025-09"]}]},
-    {"heading": "Admission", "points": [
-      {"text": "Wrong sacrificing ratio, giving wrong closing capital balances.", "attempts": ["2026-01", "2025-05"]},
-      {"text": "Memorandum revaluation: loss not transferred to partners in the new profit-sharing ratio, so capitals and Balance Sheet were wrong.", "attempts": ["2025-09"]},
-      {"text": "Prepared a Revaluation Account where a Memorandum Revaluation Account was required.", "attempts": ["2025-09"]},
-      {"text": "Goodwill brought in cash by the new partner not credited properly, so cash/bank balance was wrong.", "attempts": ["2025-05"]},
-      {"text": "Outstanding liabilities wrongly taken to Revaluation A/c or debited to Capital A/c.", "attempts": ["2025-05"]}]},
-    {"heading": "Retirement", "points": [
-      {"text": "Wrong gaining ratio, so goodwill was allocated wrongly to the remaining partners.", "attempts": ["2026-01", "2025-05"]},
-      {"text": "Retirement after a retrospective change in ratio: revaluation profit shared in the old ratio instead of the new ratio.", "attempts": ["2025-05"]},
-      {"text": "Goodwill: added current-year profit without reducing a partner’s bonus.", "attempts": ["2025-05"]},
-      {"text": "Bank A/c not prepared correctly.", "attempts": ["2026-01"]},
-      {"text": "Wrong account heads in the Partners’ Capital A/c.", "attempts": ["2025-05"]},
-      {"text": "Prepared the Balance Sheet after retirement although it was not asked.", "attempts": ["2026-01"]}]},
-    {"heading": "Death", "points": []}]},
-  {"chapter": "Company accounts", "sections": [
-    {"heading": "Issue, forfeiture and re-issue of shares", "points": [
-      {"text": "Wrong amounts of calls in arrears / amounts received, wrong amount to Share Forfeiture A/c and wrong transfer to Capital Reserve.", "attempts": ["2026-01", "2025-09", "2025-05"]},
-      {"text": "Wrong entries for utilisation of application money.", "attempts": ["2025-05"]},
-      {"text": "Passed entries for the issue of shares when only forfeiture and re-issue entries were asked.", "attempts": ["2026-01"]},
-      {"text": "Did not show proper workings, and lost marks for it.", "attempts": ["2025-05"]}]},
-    {"heading": "Redemption of preference shares", "points": [
-      {"text": "Wrong amount transferred to Capital Redemption Reserve; General Reserve not transferred for the part not covered by the fresh issue.", "attempts": ["2026-01", "2025-09"]},
-      {"text": "Premium on redemption not written off from General Reserve / Securities Premium.", "attempts": ["2026-01"]},
-      {"text": "Share forfeiture amount not transferred to Capital Reserve.", "attempts": ["2026-01"]},
-      {"text": "Wrong entries for sale of investments used to fund the redemption.", "attempts": ["2025-09"]}]}]},
-  {"chapter": "Across all chapters", "sections": [{"points": [
-    {"text": "Misread the requirement: answered something else, or prepared statements/entries that were not asked.", "attempts": ["2026-01", "2025-09", "2025-05"]},
-    {"text": "Used the wrong book, account or heading: Purchases A/c for Purchase Book, Revaluation A/c for Memorandum Revaluation A/c, wrong Capital A/c heads, GST Input/Output labels.", "attempts": ["2026-01", "2025-09", "2025-05"]},
-    {"text": "Did not show workings.", "attempts": ["2025-05"]}]}]}
+  {
+   "chapter": "True & False and theory questions",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "Wrote only “True” or “False”, or gave a weak or wrong reason, in 2–3 of the six statements.",
+       "fix": "Every statement needs a short reason that quotes the rule or concept, e.g. “False: trade discount is never recorded in the books; the cash book’s discount column records only cash discount.” The marks are for the reason.",
+       "attempts": [
+        "2026-01",
+        "2025-09",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Accounting Standards: could not say what they are; wrote vague, general advantages and limitations, and some wrote the objectives wrongly.",
+       "fix": "Define them as written policy documents issued by ICAI/the Government on recognition, measurement, presentation and disclosure. Then give the specific advantages (uniformity, less choice of methods, comparability) and limitations (difficulty choosing between methods, rigidity, cannot override law) from the study material.",
+       "attempts": [
+        "2026-01",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Measurement: did not understand what was asked, so did not write the three elements of measurement, the measurement bases or the four valuation principles.",
+       "fix": "Write the three elements: identifying the objects and events to be measured, choosing the standard or scale, and the unit of measurement. Then the four valuation principles: historical cost, current cost, realisable value and present value, each with one line.",
+       "attempts": [
+        "2025-09",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Could not explain the difference between a liability and a contingent liability.",
+       "fix": "A liability is a present obligation and goes in the Balance Sheet. A contingent liability depends on a future event (e.g. bills discounted, disputed claims) and is only disclosed in the notes to accounts.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Principal books of account: explained the meaning, but most did not write the rules for posting journal entries into the ledger.",
+       "fix": "Write the steps: open the account debited in the journal and write the amount on its debit side, “To <the account credited>”; open the account credited and write the amount on its credit side, “By <the account debited>”; then add the date and the journal folio.",
+       "attempts": [
+        "2026-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Journal entries and subsidiary books",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "GST entries: wrote just “CGST A/c Dr.” on purchases, or even “Output CGST” where the tax was paid on a purchase.",
+       "fix": "On purchases, debit “Input CGST / Input SGST / Input IGST A/c”. On sales, credit “Output CGST / Output SGST / Output IGST A/c”. The words Input and Output must be written.",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Purchase Book: drew a ledger-style Purchases Account (Dr./Cr. sides) instead of the Purchase Book.",
+       "fix": "The Purchase Book is a register with columns: Date, Name of supplier, Invoice no., L.F., Amount. Only credit purchases of goods are entered in it.",
+       "attempts": [
+        "2025-09"
+       ]
+      },
+      {
+       "text": "Purchase Book: also entered the furniture bought and the cash purchases.",
+       "fix": "Leave them out and give a note below the book: cash purchases go in the Cash Book, and furniture is a fixed asset, so it is recorded through the Journal Proper.",
+       "attempts": [
+        "2025-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Rectification of errors",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "Rectification in the next accounting period: passed the entries as if the error were found in the same year, e.g. debiting or crediting Sales, Purchases, Wages or Returns directly.",
+       "fix": "Once the books are closed, every nominal account is replaced by “Profit & Loss Adjustment A/c (prior period items)”. E.g. goods dispatched but not invoiced: Customer A/c Dr. To P&L Adjustment A/c (not To Sales A/c). Errors on one side only go through Suspense A/c.",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Stopped after the rectification entries, leaving balances in the P&L Adjustment A/c and Suspense A/c.",
+       "fix": "Pass two closing entries: (i) A’s Capital A/c Dr. To P&L Adjustment A/c (or the reverse) for the net balance; (ii) Suspense A/c Dr. To A’s Capital A/c for the balance of the Suspense A/c. In Jan 2026 the difference had been written off to P&L the year before, so it goes to Capital. Show both accounts as workings.",
+       "attempts": [
+        "2026-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Bank reconciliation statement",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "The bank statement showed a debit balance (overdraft), but students treated it as a normal favourable balance, so every item went on the opposite side.",
+       "fix": "With an overdraft, start from “Overdraft as per pass book”. Add the items that make the cash book’s overdraft bigger (cheques issued but not presented, bank interest or direct deposits not in the cash book, credit side over-cast) and subtract the items that make it smaller (cheques deposited but not yet credited, dishonoured cheques, EMI debited by the bank).",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Showed the final answer as an ordinary (debit) cash book balance.",
+       "fix": "Label the answer “Overdraft as per Cash Book (credit balance)”. In the Jan 2026 question it was ₹50,000 Cr.",
+       "attempts": [
+        "2026-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Inventories",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "Goods sent on sale or return: did not add back their cost, or added the sale value instead of the cost.",
+       "fix": "Goods the customer has not yet approved still belong to the trader. Add back their cost, not their sale value. May 2025: sale value ₹30,000, 25% returned and the rest approved after the year end, so the cost of ₹22,500 at 80% = ₹18,000 was added.",
+       "attempts": [
+        "2025-09",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Goods received on consignment: forgot to deduct the unsold part.",
+       "fix": "Goods held on consignment belong to the consignor, so deduct the unsold consignment goods (May 2025: 25% of ₹10,000 = ₹2,500) when working back to the year-end inventory.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Abnormal item: included it with normal stock and normal sales, so the gross-profit working and the final inventory were wrong.",
+       "fix": "Take the abnormal item out of both sides: deduct its book value from opening stock (₹70,000 − ₹7,500 written off = ₹62,500) and its sale (₹65,000) from sales. Apply the normal gross-profit rate to the remaining sales only.",
+       "attempts": [
+        "2025-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Depreciation",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "Sum of years’ digits: counted the years wrongly. Students started from the original life every year and did not use the revised remaining life, so every year’s depreciation was wrong.",
+       "fix": "Sum of digits = n(n+1)/2 (8 years → 36). Year 1 takes 8/36, year 2 takes 7/36, and so on. When the remaining life is revised (M2 revised to 3 years), restart with the new life: (WDV − scrap) × 3/6, then 2/6, then 1/6.",
+       "attempts": [
+        "2025-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Final accounts of sole proprietors",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "Closing stock not worked out from the overdraft information, and the provisions for doubtful debts and for discount calculated wrongly.",
+       "fix": "Closing stock = overdraft ₹3,20,000 + margin (20/80) = ₹4,00,000, then ÷ 80% = ₹5,00,000. For doubtful debts, debit P&L with only the increase (5% of ₹4,80,000 = ₹24,000, less the existing ₹12,800). Work out the discount provision on the debtors left after the doubtful-debt provision (2.5% of ₹4,56,000), again charging only the increase.",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Revised profit: added the forgotten outstanding commission to the profit and deducted the prepaid expense, which is the reverse of the correct treatment.",
+       "fix": "Outstanding commission is an extra expense, so deduct it (₹43,750). Prepaid expense was over-charged, so add it back (₹18,750). Revised profit: ₹8,37,500 − ₹43,750 + ₹18,750 = ₹8,12,500.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Charged depreciation on a vehicle bought on 31st March, the last day of the year.",
+       "fix": "An asset bought on the closing date was not used during the year, so no depreciation is charged on it. Show it at cost under fixed assets.",
+       "attempts": [
+        "2025-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Not-for-profit organisations",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "Did not prepare the opening Balance Sheet, so the opening Capital Fund was wrong.",
+       "fix": "List every opening asset (ground, equipment, investments, subscription outstanding, cash) and every opening liability (subscription in advance, salary and audit fee outstanding, bank loan). The balancing figure is the opening Capital Fund (₹4,81,960 in Jan 2026).",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Salaries and electricity: copied the Income & Expenditure figures (₹1,14,000 and ₹10,800) straight into the Receipts & Payments A/c.",
+       "fix": "The Receipts & Payments A/c shows the cash actually paid. Salary paid = ₹1,14,000 + ₹9,600 (last year’s outstanding, paid now) − ₹10,800 (this year’s outstanding, not yet paid) = ₹1,12,800. Electricity paid = ₹10,800 + ₹1,440 prepaid = ₹12,240.",
+       "attempts": [
+        "2026-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Partnership",
+   "sections": [
+    {
+     "heading": "Goodwill and change in profit-sharing ratio",
+     "points": [
+      {
+       "text": "Goodwill at several dates during the year: worked out the effect of each admission and retirement separately but did not net them, so the single adjusting entry at year end was wrong.",
+       "fix": "Make a table: for each partner, add up the amounts receivable and payable from every change. Then pass one combined entry: partners with a net amount payable Dr., partners with a net amount receivable Cr.",
+       "attempts": [
+        "2025-09"
+       ]
+      },
+      {
+       "text": "Did not calculate the correct hidden goodwill.",
+       "fix": "Total capital implied by the new partner = ₹80,000 × 5 = ₹4,00,000. Actual capital of all partners including General Reserve = ₹3,70,000. Hidden goodwill = ₹30,000, and the new partner’s 1/5 share (₹6,000) is credited to the old partners in their sacrificing ratio.",
+       "attempts": [
+        "2025-09"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Admission",
+     "points": [
+      {
+       "text": "Calculated the sacrificing ratio wrongly (often just used the old ratio), so the goodwill credit and the closing capitals came out wrong.",
+       "fix": "Sacrifice = old share − new share for each old partner. May 2025: A and B each gave up 1/15 and C gave up nothing, so the new partner’s goodwill went only to A and B.",
+       "attempts": [
+        "2026-01",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Prepared an ordinary Revaluation Account and changed the asset values, although the partners had agreed to keep the book values.",
+       "fix": "When the question says values will not change in the books, prepare a Memorandum Revaluation Account. In the first half, credit the profit to the old partners in the old ratio; in the second half, reverse it and debit all partners, including the new one, in the new ratio. The Balance Sheet keeps the old book values.",
+       "attempts": [
+        "2025-09"
+       ]
+      },
+      {
+       "text": "Memorandum revaluation: did not debit the reversal (loss) to the partners in the new ratio, so the capitals and the Balance Sheet were wrong.",
+       "fix": "The second half of the Memorandum Revaluation A/c must be shared by all partners in the new profit-sharing ratio (8:12:5 in Sep 2025).",
+       "attempts": [
+        "2025-09"
+       ]
+      },
+      {
+       "text": "Goodwill brought in cash by the new partner: did not credit it in the Capital Accounts, so the cash and bank balance was also short.",
+       "fix": "Bank A/c Dr. To Premium for Goodwill A/c, then Premium for Goodwill A/c Dr. To the sacrificing partners’ Capital A/cs. Closing bank = opening balance + capital + goodwill brought in.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Outstanding liability paid personally by a partner: put it through the Revaluation A/c or debited that partner’s Capital A/c.",
+       "fix": "The firm’s liability falls and the partner who paid it must be repaid by the firm: Outstanding Liabilities A/c Dr. To A’s Capital A/c (credit, not debit). It is not a revaluation item.",
+       "attempts": [
+        "2025-05"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Retirement",
+     "points": [
+      {
+       "text": "Calculated the gaining ratio wrongly (often just used the new ratio), so the retiring partner’s goodwill was charged to the remaining partners wrongly.",
+       "fix": "Gain = new share − old share for each remaining partner. Jan 2026: B 1/2 − 1/3 = 1/6 and C 1/2 − 1/6 = 2/6, so A’s goodwill of ₹1,44,000 was charged 1:2 (₹48,000 and ₹96,000).",
+       "attempts": [
+        "2026-01",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Ratio changed with retrospective effect before retirement: shared the reopened profit adjustments and the revaluation profit in the old ratio.",
+       "fix": "If the ratio is revised from the start of the year, every adjustment for that year (bonus, revaluation profit) is shared in the revised (equal) ratio, and the gaining ratio is worked out from the revised ratio.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Goodwill on average profit: used the current year’s profit as given, without first deducting the partner’s bonus.",
+       "fix": "Adjust the profit before averaging: 2023-24 profit ₹1,50,000 − bonus ₹30,000 = ₹1,20,000. Then take the average of the four years × 3.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Bank A/c not prepared, or missing items.",
+       "fix": "Bank A/c: opening balance + surrender value of the joint life policy + capital brought in by the remaining partners − cash paid to the retiring partner (75% of the amount due), with the rest transferred to his Loan A/c.",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Wrong or missing particulars in the Partners’ Capital A/c columns.",
+       "fix": "Write each line with its exact account head (“To A’s Capital A/c”, “By Revaluation A/c”, “To A’s Loan A/c”, “To Bank A/c”) so the examiner can follow every figure.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Prepared the Balance Sheet after retirement although it was not asked.",
+       "fix": "Prepare only what the question asks for (here the Revaluation A/c, Capital A/cs and Bank A/c). An extra statement earns no marks and costs time.",
+       "attempts": [
+        "2026-01"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Death",
+     "points": []
+    }
+   ]
+  },
+  {
+   "chapter": "Company accounts",
+   "sections": [
+    {
+     "heading": "Issue, forfeiture and re-issue of shares",
+     "points": [
+      {
+       "text": "Worked out the wrong unpaid amounts (calls in arrears, allotment and call money received), so the forfeiture amount and the transfer to Capital Reserve were also wrong.",
+       "fix": "Work it shareholder by shareholder: amount called − amount unpaid = amount forfeited. Then Capital Reserve = amount forfeited on the shares re-issued − discount on re-issue. Show this in a working note.",
+       "attempts": [
+        "2026-01",
+        "2025-09",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Pro-rata allotment: did not adjust the excess application money correctly.",
+       "fix": "Applications rejected are refunded. The excess received from pro-rata applicants is adjusted first against allotment, then against calls. In the entry, credit Share Capital, Securities Premium, Bank (refund) and the Call A/c.",
+       "attempts": [
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Passed entries for the whole issue of shares when the question asked only for the forfeiture and re-issue entries.",
+       "fix": "Read the requirement. Jan 2026 asked only for forfeiture, re-issue and the transfer to Capital Reserve, plus the Balance Sheet extract and notes.",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Did not show workings, and lost marks for it.",
+       "fix": "Give working notes for the pro-rata allotment, calls in arrears and the Capital Reserve figure.",
+       "attempts": [
+        "2025-05"
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Redemption of preference shares",
+     "points": [
+      {
+       "text": "Transferred the wrong amount to Capital Redemption Reserve (CRR), or did not transfer the part not covered by the fresh issue.",
+       "fix": "CRR = nominal value of the shares redeemed − proceeds of the fresh issue (face value only; the premium does not count). Transfer this from General Reserve or P&L: General Reserve A/c Dr. To CRR A/c.",
+       "attempts": [
+        "2026-01",
+        "2025-09"
+       ]
+      },
+      {
+       "text": "Did not write off the premium payable on redemption.",
+       "fix": "Premium on Redemption of Preference Shares A/c Dr. To Preference Shareholders A/c, then Securities Premium A/c (or General Reserve) Dr. To Premium on Redemption A/c.",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Forgot to transfer the amount forfeited on preference shares to Capital Reserve.",
+       "fix": "Forfeited Shares A/c Dr. To Capital Reserve A/c.",
+       "attempts": [
+        "2026-01"
+       ]
+      },
+      {
+       "text": "Sale of investments to fund the redemption: recorded at face value, or missed the profit or loss.",
+       "fix": "Bank A/c Dr. (sale price) and Profit & Loss A/c Dr. (loss) To Investments A/c (book value). Sep 2025: sold for ₹44,000 against a book value of ₹45,000, a loss of ₹1,000.",
+       "attempts": [
+        "2025-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Across all chapters",
+   "sections": [
+    {
+     "points": [
+      {
+       "text": "Misread the requirement: answered something else, or prepared statements/entries that were not asked.",
+       "attempts": [
+        "2026-01",
+        "2025-09",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Used the wrong book, account or heading: Purchases A/c for Purchase Book, Revaluation A/c for Memorandum Revaluation A/c, wrong Capital A/c heads, GST Input/Output labels.",
+       "attempts": [
+        "2026-01",
+        "2025-09",
+        "2025-05"
+       ]
+      },
+      {
+       "text": "Did not show workings.",
+       "attempts": [
+        "2025-05"
+       ]
+      }
+     ]
+    }
+   ]
+  }
  ]
 }
