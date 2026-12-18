@@ -1,0 +1,68 @@
+{
+ "title": "CA Foundation Accounting: mistakes ICAI's examiners flagged, chapter-wise",
+ "source": "ICAI Examiners' Comments on the Performance of the Examinees: May 2025, Sep 2025, Jan 2026 (the only Foundation reports ICAI has published since the new syllabus)",
+ "chapters": [
+  {"chapter": "True & False and theory questions", "sections": [{"points": [
+    {"text": "Could not give the correct reason in 2–3 sub-parts of the True & False question Q1(a). Marks are for the reason, not just True/False.", "attempts": ["2026-01", "2025-09", "2025-05"]},
+    {"text": "Accounting Standards: could not explain what they are, wrote the objectives wrongly, and gave generic advantages and limitations.", "attempts": ["2026-01", "2025-05"]},
+    {"text": "Measurement: could not state the three elements of measurement, the measurement bases or the four valuation principles; some did not understand what was asked.", "attempts": ["2025-09", "2025-05"]},
+    {"text": "Could not differentiate between a liability and a contingent liability.", "attempts": ["2025-05"]},
+    {"text": "Principal books of account: most could not give the rules for posting journal entries into the ledger.", "attempts": ["2026-01"]}]}]},
+  {"chapter": "Journal entries and subsidiary books", "sections": [{"points": [
+    {"text": "GST entries: did not write ‘Input’ with CGST/SGST/IGST, and some wrote ‘Output’ where ‘Input’ was needed.", "attempts": ["2026-01"]},
+    {"text": "Purchase Book: prepared a Purchases Account instead of the Purchase Book.", "attempts": ["2025-09"]},
+    {"text": "Purchase Book: recorded purchase of furniture and cash purchases, which do not go through the Purchase Book.", "attempts": ["2025-09"]}]}]},
+  {"chapter": "Rectification of errors", "sections": [{"points": [
+    {"text": "Rectification in the next accounting period: lacked clarity on the entries.", "attempts": ["2026-01"]},
+    {"text": "Did not transfer the balance of Profit & Loss Adjustment A/c and Suspense A/c to the proprietor’s Capital A/c.", "attempts": ["2026-01"]},
+    {"text": "Revised profit: made the adjustments for prepaid expenses and outstanding commission in reverse.", "attempts": ["2025-05"]},
+    {"text": "Charged depreciation on a vehicle bought on the closing date, which needs none.", "attempts": ["2025-05"]}]}]},
+  {"chapter": "Bank reconciliation statement", "sections": [{"points": [
+    {"text": "Did not understand an overdrawn (debit) bank balance, so every item went on the wrong side of the BRS.", "attempts": ["2026-01"]},
+    {"text": "Did not show the final overdraft as a credit balance.", "attempts": ["2026-01"]}]}]},
+  {"chapter": "Inventories", "sections": [{"points": [
+    {"text": "Goods sent on approval basis: cost not added back / wrongly treated.", "attempts": ["2025-09", "2025-05"]},
+    {"text": "Did not deduct unsold stock of goods received on consignment.", "attempts": ["2025-05"]},
+    {"text": "Wrong treatment of abnormal inventory; could not reach the correct final figure.", "attempts": ["2025-09"]}]}]},
+  {"chapter": "Depreciation", "sections": [{"points": [
+    {"text": "Sum of digits method: counted the number of years wrongly, so every year’s depreciation was wrong.", "attempts": ["2025-09"]}]}]},
+  {"chapter": "Final accounts of sole proprietors", "sections": [{"points": [
+    {"text": "Wrong closing stock, provision for doubtful debts and provision for discount on trade receivables.", "attempts": ["2026-01"]}]}]},
+  {"chapter": "Not-for-profit organisations", "sections": [{"points": [
+    {"text": "Could not calculate the opening Capital Fund or prepare the opening Balance Sheet.", "attempts": ["2026-01"]},
+    {"text": "Confused the salaries and electricity amounts to be shown in the Receipts and Payments A/c.", "attempts": ["2026-01"]}]}]},
+  {"chapter": "Partnership", "sections": [
+    {"heading": "Goodwill and change in profit-sharing ratio", "points": [
+      {"text": "Goodwill at various dates: worked out each change separately but not the combined (net) effect at year end, so the single adjusting entry was wrong.", "attempts": ["2025-09"]},
+      {"text": "Did not calculate the correct hidden goodwill.", "attempts": ["2025-09"]}]},
+    {"heading": "Admission", "points": [
+      {"text": "Wrong sacrificing ratio, giving wrong closing capital balances.", "attempts": ["2026-01", "2025-05"]},
+      {"text": "Memorandum revaluation: loss not transferred to partners in the new profit-sharing ratio, so capitals and Balance Sheet were wrong.", "attempts": ["2025-09"]},
+      {"text": "Prepared a Revaluation Account where a Memorandum Revaluation Account was required.", "attempts": ["2025-09"]},
+      {"text": "Goodwill brought in cash by the new partner not credited properly, so cash/bank balance was wrong.", "attempts": ["2025-05"]},
+      {"text": "Outstanding liabilities wrongly taken to Revaluation A/c or debited to Capital A/c.", "attempts": ["2025-05"]}]},
+    {"heading": "Retirement", "points": [
+      {"text": "Wrong gaining ratio, so goodwill was allocated wrongly to the remaining partners.", "attempts": ["2026-01", "2025-05"]},
+      {"text": "Retirement after a retrospective change in ratio: revaluation profit shared in the old ratio instead of the new ratio.", "attempts": ["2025-05"]},
+      {"text": "Goodwill: added current-year profit without reducing a partner’s bonus.", "attempts": ["2025-05"]},
+      {"text": "Bank A/c not prepared correctly.", "attempts": ["2026-01"]},
+      {"text": "Wrong account heads in the Partners’ Capital A/c.", "attempts": ["2025-05"]},
+      {"text": "Prepared the Balance Sheet after retirement although it was not asked.", "attempts": ["2026-01"]}]},
+    {"heading": "Death", "points": []}]},
+  {"chapter": "Company accounts", "sections": [
+    {"heading": "Issue, forfeiture and re-issue of shares", "points": [
+      {"text": "Wrong amounts of calls in arrears / amounts received, wrong amount to Share Forfeiture A/c and wrong transfer to Capital Reserve.", "attempts": ["2026-01", "2025-09", "2025-05"]},
+      {"text": "Wrong entries for utilisation of application money.", "attempts": ["2025-05"]},
+      {"text": "Passed entries for the issue of shares when only forfeiture and re-issue entries were asked.", "attempts": ["2026-01"]},
+      {"text": "Did not show proper workings, and lost marks for it.", "attempts": ["2025-05"]}]},
+    {"heading": "Redemption of preference shares", "points": [
+      {"text": "Wrong amount transferred to Capital Redemption Reserve; General Reserve not transferred for the part not covered by the fresh issue.", "attempts": ["2026-01", "2025-09"]},
+      {"text": "Premium on redemption not written off from General Reserve / Securities Premium.", "attempts": ["2026-01"]},
+      {"text": "Share forfeiture amount not transferred to Capital Reserve.", "attempts": ["2026-01"]},
+      {"text": "Wrong entries for sale of investments used to fund the redemption.", "attempts": ["2025-09"]}]}]},
+  {"chapter": "Across all chapters", "sections": [{"points": [
+    {"text": "Misread the requirement: answered something else, or prepared statements/entries that were not asked.", "attempts": ["2026-01", "2025-09", "2025-05"]},
+    {"text": "Used the wrong book, account or heading: Purchases A/c for Purchase Book, Revaluation A/c for Memorandum Revaluation A/c, wrong Capital A/c heads, GST Input/Output labels.", "attempts": ["2026-01", "2025-09", "2025-05"]},
+    {"text": "Did not show workings.", "attempts": ["2025-05"]}]}]}
+ ]
+}
