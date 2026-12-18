@@ -1,0 +1,890 @@
+{
+ "chapter": "Chapter 7 - Preparation of Final Accounts of Sole Proprietors (SM May 2027 edition)",
+ "units": [
+  {
+   "unit": "Unit 1: Final Accounts of Non-Manufacturing Entities",
+   "intro": "Preparing the Trading A/c, Profit & Loss A/c and Balance Sheet of a sole trader from a trial balance, with year-end adjustments. Each adjustment outside the trial balance has two effects.",
+   "items": [
+    {
+     "name": "Trading A/c, P&L A/c and Balance Sheet from a trial balance",
+     "treatment": "Every trial-balance item is used once: direct items (opening stock, purchases, wages, carriage/freight inwards) go to the Trading A/c, indirect expenses and other incomes to the P&L A/c, and assets/liabilities/capital to the Balance Sheet. Each adjustment given outside the trial balance is used twice (e.g. in P&L and in Balance Sheet). Write the adjustment effects in rough first, then draw up the accounts.",
+     "where": "Trading A/c, P&L A/c and Balance Sheet",
+     "mistake": "Examiners (May 2025) cut marks where workings were not shown; ICAI's own answers always give working notes for PDD, depreciation, interest and commission.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "PYQ Jan 2025 Q3(a)",
+      "PYQ Jan 2026 Q4(b)",
+      "SM Unit 1 Illustration 13"
+     ]
+    },
+    {
+     "name": "Closing entries in the journal proper",
+     "treatment": "First transfer returns: Returns Outward to Purchases and Sales to Returns Inward. Then close opening stock, net purchases, wages and carriage inwards into the Trading A/c, transfer net sales and closing stock to its credit, and carry the gross profit to the P&L A/c. Finally close expense/income accounts to P&L and transfer net profit to Capital A/c.",
+     "where": "Journal proper (year-end)",
+     "entry": "Returns Outward A/c Dr. / To Purchases A/c; Sales A/c Dr. / To Returns Inward A/c; Trading A/c Dr. / To Opening Inventory, Purchases, Wages, Carriage Inwards A/cs; Sales A/c Dr. / To Trading A/c; Closing Inventory A/c Dr. / To Trading A/c; Trading A/c Dr. / To Gross Profit (P&L) A/c",
+     "example": "MTP 1: Sales 66,00,000 less returns inward 6,00,000 = 60,00,000 transferred; Purchases 40,32,000 less returns outward 4,32,000 = 36,00,000; GP 25,20,000.",
+     "refs": [
+      "MTP 2025 Model Test Paper 1 Q5(b)(i)",
+      "SM Unit 1 Illustration 2",
+      "SM Unit 1 Illustration 5"
+     ]
+    },
+    {
+     "name": "Closing stock (not in trial balance)",
+     "treatment": "Value at cost or net realisable value, whichever is lower. Show it on the credit side of the Trading A/c and as a current asset in the Balance Sheet.",
+     "where": "Trading A/c credit; Balance Sheet - current assets",
+     "entry": "Closing Inventory A/c Dr. / To Trading A/c",
+     "mistake": "Examiners (Jan 2026): wrong closing stock was one of the most common errors in the final-accounts question.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "PYQ May 2026 Q4(b)",
+      "SM Unit 1 para 1.3(6)"
+     ]
+    },
+    {
+     "name": "Closing stock at lower of cost and NRV",
+     "treatment": "If market value (NRV) is below cost, take NRV. Goods lying with customers on approval and goods-in-transit are then added on top of this figure.",
+     "where": "Trading A/c credit; Balance Sheet - closing stock",
+     "example": "PYQ Sep 2026: cost 1,60,000, market 1,23,000 -> 1,23,000 + goods on approval 16,000 + goods-in-transit 21,000 = 1,60,000.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "SM Unit 1 para 1.3(6)"
+     ]
+    },
+    {
+     "name": "Closing stock appearing in the trial balance",
+     "treatment": "It means closing stock has already been deducted from purchases (Closing Stock Dr. / To Purchases). So do not put it in the Trading A/c; show it only in the Balance Sheet. To find actual purchases (e.g. for creditors), add it back to purchases.",
+     "where": "Balance Sheet only (not Trading A/c)",
+     "example": "SM Illus 1: purchases 10,00,000 (stock 3,00,000 already adjusted) -> COGS = 2,00,000 + 10,00,000 = 12,00,000; actual purchases = 13,00,000.",
+     "mistake": "True/False: the mark is for the reason - 'already adjusted against purchases'. Examiners (2025-26) repeatedly note missing or wrong reasons.",
+     "refs": [
+      "PYQ Jun 2024 Q1(a)(i)",
+      "SM Unit 1 Illustration 1",
+      "SM Unit 1 TYK T/F 20"
+     ]
+    },
+    {
+     "name": "Closing stock derived from bank overdraft against hypothecation (margin)",
+     "treatment": "Work backwards from the overdraft: overdraft is 80% of (stock after 20% margin), and that figure is 80% of real stock. So closing stock = overdraft x 100/80 x 100/80.",
+     "where": "Trading A/c credit; Balance Sheet - closing stock",
+     "example": "PYQ Jan 2026: 3,20,000 x 100/80 = 4,00,000; x 100/80 = 5,00,000.",
+     "mistake": "Examiners (Jan 2026) flagged wrong closing stock in exactly this question; applying 100/80 only once gives 4,00,000.",
+     "refs": [
+      "PYQ Jan 2026 Q4(b)",
+      "MTP Jun 2023 Series I Q4(b)",
+      "SM Unit 1 Illustration 14"
+     ]
+    },
+    {
+     "name": "Outstanding expenses",
+     "treatment": "Add the unpaid amount to the expense so the full year's cost is charged, and show it as a current liability. Direct expenses (e.g. factory rent, wages) go to Trading A/c; others to P&L A/c.",
+     "where": "Trading/P&L A/c debit (added to the expense); Balance Sheet - current liabilities",
+     "entry": "Expense A/c Dr. / To Outstanding Expense A/c",
+     "example": "PYQ Jan 2025: rent 66,000 + one month outstanding 6,000 = 72,000; salary 1,15,000 + 12,000 = 1,27,000.",
+     "mistake": "Examiners (May 2025, revised-profit question): outstanding and prepaid adjustments were made in reverse.",
+     "refs": [
+      "PYQ Jan 2025 Q3(a)",
+      "PYQ Sep 2024 Q3(a)",
+      "RTP Jan 2027 Q10",
+      "SM Unit 1 Illustration 13"
+     ]
+    },
+    {
+     "name": "Prepaid expenses (insurance/rent paid beyond year-end)",
+     "treatment": "Work out the part of the payment that covers months after the year-end (by time) and deduct it from the expense; show it as a current asset. Remove any personal portion (e.g. proprietor's life policy) first, then apportion the balance.",
+     "where": "P&L A/c debit (deducted from expense); Balance Sheet - current assets",
+     "entry": "Prepaid Expense A/c Dr. / To Expense A/c",
+     "example": "SM Illus 13: insurance 55,000 - life policy 40,000 = 15,000 for 15 months (1.4 to 30.6 next year) -> prepaid 3/15 = 3,000; P&L 12,000. RTP Sep 2025: rent 1,27,500 for 17 months -> 5 months 37,500 prepaid.",
+     "mistake": "Examiners (May 2025): prepaid and outstanding adjustments made in reverse when revising profit.",
+     "refs": [
+      "PYQ Dec 2023 Q4(a)",
+      "RTP Sep 2025 Q9",
+      "RTP Jan 2027 Q10",
+      "SM Unit 1 Illustration 13"
+     ]
+    },
+    {
+     "name": "Accrued income (interest on investments/deposits, incl. part-year)",
+     "treatment": "Compute the full interest earned for the period the investment was held, deduct what was received, and the difference is accrued income: add it to the income and show it as an asset. Interest from other sources (e.g. from debtors for late payment) is kept separate.",
+     "where": "P&L A/c credit (added to income); Balance Sheet - current assets",
+     "entry": "Accrued Interest A/c Dr. / To Interest A/c",
+     "example": "PYQ Jan 2025: 9% on 50,000 = 4,500 + 10% on 3,00,000 = 30,000 -> 34,500 less received 28,500 = accrued 6,000. RTP Sep 2025: 12% on 18,75,000 from 1 Aug = 8 months = 1,50,000 accrued.",
+     "refs": [
+      "PYQ Jan 2025 Q3(a)",
+      "RTP Sep 2025 Q9",
+      "RTP Jun 2024 Q9",
+      "SM Unit 1 TYK Q1"
+     ]
+    },
+    {
+     "name": "Income received in advance (advance from customers)",
+     "treatment": "Only the part relating to the current year is income. Use an 'Advance from Customers' account: transfer the current-year part of the opening advance to sales, and the closing advance is a liability. Money received = cash sales + advance received in the year (balancing figure).",
+     "where": "P&L/Trading A/c credit (only current-year portion); Balance Sheet - current liabilities",
+     "entry": "Income A/c Dr. / To Income Received in Advance A/c",
+     "example": "MTP 4: income = cash sales 15,00,000 + opening advance for the year 4,50,000 = 19,50,000; advance received = 5,10,000 + 4,50,000 - 6,00,000 = 3,60,000; total cash 18,60,000.",
+     "refs": [
+      "MTP 2025 Model Test Paper 4 Q5(b)(i)",
+      "SM Unit 1 TYK Q4",
+      "SM Unit 1 TYK T/F 14"
+     ]
+    },
+    {
+     "name": "Salaries paid one month in arrears",
+     "treatment": "Charge to P&L the salary for all 12 months of the year at the current rate. Cash paid in the year = last year's final month (old rate) + 11 months of this year. The last month of this year is outstanding.",
+     "where": "P&L A/c debit (12 months); Balance Sheet - outstanding salaries",
+     "example": "MTP 6: 8 x 1,32,000 x 12 + 2 trainees x 63,000 x 6 = 1,34,28,000 charged; paid = 8 x 1,20,000 + 8 x 1,32,000 x 11 + 2 x 63,000 x 5 = 1,32,06,000; outstanding 11,82,000.",
+     "refs": [
+      "MTP 2025 Model Test Paper 6 Q4(b)",
+      "SM Unit 1 TYK Q2"
+     ]
+    },
+    {
+     "name": "Unused stationery carried forward",
+     "treatment": "Stationery still in hand at year-end is not an expense of this year. Deduct it from Printing & Stationery and show it as an asset (ICAI shows it as prepaid expense / stock of stationery).",
+     "where": "P&L A/c debit (reduced); Balance Sheet - current assets",
+     "entry": "Stock of Stationery (Prepaid) A/c Dr. / To Printing & Stationery A/c",
+     "example": "RTP Jun 2023: stationery 72,000, one quarter carried forward -> 18,000 asset; P&L 54,000.",
+     "refs": [
+      "RTP Jun 2023 Q12",
+      "SM Unit 1 para 1.4 Adjustments (5)"
+     ]
+    },
+    {
+     "name": "Bad debts in the trial balance",
+     "treatment": "Already written off from debtors, so only debit them to the P&L A/c; do not deduct again from debtors.",
+     "where": "P&L A/c debit",
+     "entry": "Profit & Loss A/c Dr. / To Bad Debts A/c",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "PYQ Jan 2026 Q4(b)",
+      "RTP Sep 2026 Q9",
+      "SM Unit 1 para 1.4(v)"
+     ]
+    },
+    {
+     "name": "Further bad debts (given outside the trial balance)",
+     "treatment": "Debit to P&L (ICAI routes it through the Provision for Doubtful Debts A/c) and deduct from debtors in the Balance Sheet. The new provision is then calculated on debtors after this write-off.",
+     "where": "P&L A/c debit; Balance Sheet - deducted from debtors",
+     "entry": "Bad Debts A/c Dr. / To Debtors A/c",
+     "example": "PYQ Sep 2024: debtors 4,57,000 - further bad debts 7,000 - PDD 30,000 - P.Disc 8,400 = 4,11,600.",
+     "refs": [
+      "PYQ Sep 2024 Q3(a)",
+      "SM Unit 1 Illustration 4"
+     ]
+    },
+    {
+     "name": "Provision for doubtful debts - new provision vs existing provision",
+     "treatment": "Required provision is on debtors after further bad debts, unrecorded returns and set-offs. Charge to P&L only the difference: required closing provision + bad debts (if routed through provision) - existing provision. Show the full new provision deducted from debtors.",
+     "where": "P&L A/c debit (net increase); Balance Sheet - deducted from debtors",
+     "entry": "Profit & Loss A/c Dr. / To Provision for Doubtful Debts A/c",
+     "example": "PYQ Jan 2026: 5% of 4,80,000 = 24,000 - existing 12,800 = 11,200 to P&L. PYQ Sep 2024 (via provision A/c): 25,000 bad debts + 7,000 further + 30,000 closing - 25,000 opening = 37,000.",
+     "mistake": "Examiners (Jan 2026): wrong provision for doubtful debts. Also SM T/F 11: the provision is debited to P&L, not to debtors.",
+     "refs": [
+      "PYQ Jan 2026 Q4(b)",
+      "PYQ Sep 2024 Q3(a)",
+      "PYQ Jan 2025 Q3(a)",
+      "SM Unit 1 Illustration 13"
+     ]
+    },
+    {
+     "name": "Provision for discount on debtors (on debtors net of PDD)",
+     "treatment": "Calculate it on 'good' debtors only: debtors less bad debts and less the new provision for doubtful debts. Charge it to P&L and deduct it from debtors after the PDD.",
+     "where": "P&L A/c debit; Balance Sheet - deducted from debtors after PDD",
+     "entry": "Profit & Loss A/c Dr. / To Provision for Discount on Debtors A/c",
+     "example": "PYQ Jan 2026: (4,80,000 - 24,000) x 2.5% = 11,400.",
+     "mistake": "Examiners (Jan 2026): provision for discount on trade receivables computed wrongly - usually on gross debtors instead of debtors net of PDD.",
+     "refs": [
+      "PYQ Jan 2026 Q4(b)",
+      "PYQ Sep 2024 Q3(a)",
+      "RTP Sep 2026 Q9",
+      "SM Unit 1 para 1.4(7)"
+     ]
+    },
+    {
+     "name": "Existing provision for discount on debtors adjusted",
+     "treatment": "If a provision for discount already exists in the trial balance, charge P&L only with (new provision - existing); the Balance Sheet shows the full new provision.",
+     "where": "P&L A/c debit (net increase); Balance Sheet - deducted from debtors",
+     "example": "PYQ Jan 2026: 11,400 - 5,500 = 5,900 to P&L.",
+     "refs": [
+      "PYQ Jan 2026 Q4(b)",
+      "MTP Jun 2023 Series I Q4(b)",
+      "RTP Sep 2026 Q9"
+     ]
+    },
+    {
+     "name": "Bad debts recovered",
+     "treatment": "A debt written off earlier and now recovered is a gain: credit Bad Debts Recovered and take it to the credit of P&L. Do not credit the debtor's account.",
+     "where": "P&L A/c credit",
+     "entry": "Bank A/c Dr. / To Bad Debts Recovered A/c; Bad Debts Recovered A/c Dr. / To Profit & Loss A/c",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "PYQ Jan 2026 Q4(b)",
+      "RTP Sep 2026 Q9",
+      "SM Unit 1 TYK T/F 13"
+     ]
+    },
+    {
+     "name": "Set-off of debtor and creditor balances of the same party",
+     "treatment": "When the same person is both a debtor and a creditor, cancel the smaller amount against both. Reduce debtors and creditors by that amount before calculating the provision for doubtful debts.",
+     "where": "Balance Sheet - debtors and creditors both reduced",
+     "entry": "Creditor (party) A/c Dr. / To Debtor (same party) A/c",
+     "example": "PYQ Dec 2023: Goku owes 35,000 and is owed 25,000 -> debtors and creditors each reduced by 25,000; PDD on 12,43,000.",
+     "refs": [
+      "PYQ Dec 2023 Q4(a)",
+      "RTP Jun 2023 Q12",
+      "SM Unit 1 TYK Q1"
+     ]
+    },
+    {
+     "name": "Unrecorded sales returns included in closing stock",
+     "treatment": "Goods returned by customers are already counted in closing stock, so do not add them to stock again. Record the return: add it to sales returns (reduce sales) and deduct it from debtors before computing the PDD.",
+     "where": "Trading A/c credit (sales reduced); Balance Sheet - debtors reduced",
+     "entry": "Sales Returns A/c Dr. / To Debtors A/c",
+     "example": "PYQ Jan 2025: returns 1,10,000 + 25,000 = 1,35,000; debtors 2,35,000 - 25,000 = 2,10,000, PDD 5% = 10,500.",
+     "refs": [
+      "PYQ Jan 2025 Q3(a)",
+      "PYQ Dec 2023 Q4(a)",
+      "SM Unit 1 TYK Q1"
+     ]
+    },
+    {
+     "name": "Depreciation on fixed assets",
+     "treatment": "Charge the given rate on the asset (as adjusted for any capital item found in purchases or sold) to P&L, and show the asset net of depreciation. If depreciation already appears in the trial balance, take it only to P&L.",
+     "where": "P&L A/c debit; Balance Sheet - deducted from the asset",
+     "entry": "Depreciation A/c Dr. / To Asset (or Provision for Depreciation) A/c",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "PYQ Sep 2024 Q3(a)",
+      "SM Unit 1 TYK Q3",
+      "SM Unit 1 TYK T/F 16"
+     ]
+    },
+    {
+     "name": "Depreciation on mid-year additions (time basis)",
+     "treatment": "When a purchase date is given, charge depreciation only for the months the asset was used ('p.a.' rate x months/12). When no date is given (as in PYQ Sep 2024 and SM Illus 13), ICAI charges a full year. An asset bought on the last day needs no depreciation.",
+     "where": "P&L A/c debit; Balance Sheet - deducted from the asset",
+     "example": "PYQ Jan 2025: furniture 25,000 x 10% = 2,500 + addition 10,000 x 10% x 3/12 = 250 -> 2,750. RTP Sep 2025: additions 15,00,000 from 1 Oct x 10% x 6/12 = 75,000.",
+     "mistake": "Examiners (May 2025): depreciation charged on a vehicle bought on the closing date, which needs none.",
+     "refs": [
+      "PYQ Jan 2025 Q3(a)",
+      "PYQ Dec 2023 Q4(a)",
+      "RTP Sep 2025 Q9",
+      "SM Unit 1 TYK Q1"
+     ]
+    },
+    {
+     "name": "Capital item wrongly debited to purchases",
+     "treatment": "Remove it from purchases (Trading A/c) and add it to the asset account, then depreciate it (time basis if a date is given).",
+     "where": "Trading A/c debit (purchases reduced); Balance Sheet - added to the asset",
+     "entry": "Furniture / Plant & Machinery A/c Dr. / To Purchases A/c",
+     "example": "PYQ Sep 2024: plant 3,00,000 in purchases -> purchases reduced, P&M 8,00,000, depreciation 10% = 80,000 (no date, full year).",
+     "refs": [
+      "PYQ Jan 2025 Q3(a)",
+      "PYQ Dec 2023 Q4(a)",
+      "PYQ Sep 2024 Q3(a)",
+      "SM Unit 1 Illustration 13"
+     ]
+    },
+    {
+     "name": "Sale of fixed asset wrongly credited to sales",
+     "treatment": "Remove the proceeds from sales and reduce the asset account; if it was sold at its cost there is no profit or loss. Depreciate only the remaining asset.",
+     "where": "Trading A/c credit (sales reduced); Balance Sheet - asset reduced",
+     "entry": "Sales A/c Dr. / To Furniture A/c",
+     "example": "SM Illus 13: table bought and sold for 14,000 -> sales 23,00,000 - 14,000; furniture 2,14,000 - 14,000 = 2,00,000, depreciation 10% = 20,000.",
+     "refs": [
+      "SM Unit 1 Illustration 13"
+     ]
+    },
+    {
+     "name": "Wages for installation of machinery capitalised",
+     "treatment": "Wages spent installing a fixed asset are part of its cost. Remove them from wages (Trading A/c) and add them to the asset before charging depreciation.",
+     "where": "Trading A/c debit (wages reduced); Balance Sheet - added to Plant & Machinery",
+     "entry": "Plant & Machinery A/c Dr. / To Wages A/c",
+     "example": "MTP Jun 2023: wages 24,330 - 900 = 23,430; P&M 39,100 + 900 = 40,000, depreciation 15% = 6,000.",
+     "refs": [
+      "MTP Jun 2023 Series I Q4(b)",
+      "SM Unit 1 Illustration 14",
+      "SM Unit 1 para 1.3(4)"
+     ]
+    },
+    {
+     "name": "Abnormal loss - stock destroyed by fire, with insurance claim",
+     "treatment": "Take the full cost of goods lost out of purchases (Trading A/c). Show the claim admitted by the insurer as an asset and debit only the unrecovered part to P&L as loss by fire.",
+     "where": "Trading A/c (deducted from purchases); P&L A/c debit (net loss); Balance Sheet - insurance claim receivable (current asset)",
+     "entry": "Loss by Fire A/c Dr. / To Purchases (Trading) A/c; Insurance Claim A/c Dr., Profit & Loss A/c Dr. / To Loss by Fire A/c",
+     "example": "PYQ Sep 2026: goods 20,000 lost, claim 60% = 12,000 asset, 8,000 to P&L (claim received after year-end still shown as receivable).",
+     "mistake": "Examiners (Sep 2025, Inventories): wrong treatment of abnormal inventory.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "PYQ May 2026 Q4(b)",
+      "PYQ Jan 2026 Q4(b)",
+      "SM Unit 1 para 1.5(1)"
+     ]
+    },
+    {
+     "name": "Abnormal loss after the balance sheet date",
+     "treatment": "If the fire/loss happens after the year-end, it belongs to next year. Make no adjustment in this year's accounts.",
+     "where": "No entry this year",
+     "example": "RTP Jan 2027: goods 3,000 destroyed on 7 April 2026 - ignored for year ended 31 March 2026.",
+     "refs": [
+      "RTP Jan 2027 Q10"
+     ]
+    },
+    {
+     "name": "Damaged goods sold below cost; closing stock via gross profit ratio",
+     "treatment": "Apply the normal GP rate only to normal sales (total sales less the damaged-goods sale). The loss on the damaged goods (cost - sale price) reduces gross profit. Closing stock is then the balancing figure of the Trading A/c.",
+     "where": "Trading A/c (GP and closing stock)",
+     "example": "SM Illus 6: GP = (6,25,000 - 5,000) x 20% = 1,24,000 - loss 7,000 = 1,17,000; closing stock (balancing) 1,64,500.",
+     "refs": [
+      "SM Unit 1 Illustration 6"
+     ]
+    },
+    {
+     "name": "Goods sent on approval (sale or return) not yet approved",
+     "treatment": "It is not a sale yet. Reverse the sale at selling price (reduce sales and debtors) and add the goods to closing stock at cost (or lower NRV).",
+     "where": "Trading A/c credit (sales reduced, closing stock increased at cost); Balance Sheet - debtors reduced, stock increased",
+     "entry": "Sales A/c Dr. / To Debtors A/c (at selling price); Stock on Approval A/c Dr. / To Trading A/c (at cost)",
+     "example": "PYQ Sep 2026: sold at 20,000, cost 16,000 -> sales and debtors less 20,000; stock plus 16,000.",
+     "mistake": "Examiners (May 2025, Sep 2025): cost of goods on approval not added back to stock / wrongly treated.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "SM Unit 1 para 1.5(2)"
+     ]
+    },
+    {
+     "name": "Goods-in-transit (invoice recorded, goods not received)",
+     "treatment": "The purchase is already recorded and the goods belong to the business, so include them in closing stock (asset) even though they are not in the godown.",
+     "where": "Trading A/c credit (added to closing stock); Balance Sheet - closing stock",
+     "example": "PYQ Sep 2026: invoice 21,000 recorded on 27 March, goods not received -> closing stock + 21,000.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)"
+     ]
+    },
+    {
+     "name": "Unrecorded purchase whose goods are included in closing stock",
+     "treatment": "The goods are already in stock, so only record the purchase: add it to purchases and to creditors. Do not change closing stock.",
+     "where": "Trading A/c debit (purchases increased); Balance Sheet - creditors increased",
+     "entry": "Purchases A/c Dr. / To Creditors A/c",
+     "example": "RTP Sep 2025: 1,20,000 added to purchases and creditors.",
+     "refs": [
+      "RTP Sep 2025 Q9",
+      "SM Unit 1 para 1.3(2)"
+     ]
+    },
+    {
+     "name": "Omitted credit purchase invoice",
+     "treatment": "Record it: add to purchases and to creditors (after any set-off).",
+     "where": "Trading A/c debit; Balance Sheet - creditors",
+     "entry": "Purchases A/c Dr. / To Creditors A/c",
+     "example": "RTP Jun 2023: purchases + 2,000; creditors 74,000 - set-off 5,000 + 2,000 = 71,000.",
+     "refs": [
+      "RTP Jun 2023 Q12"
+     ]
+    },
+    {
+     "name": "Goods withdrawn / personal purchases by proprietor",
+     "treatment": "Deduct the cost from purchases and treat it as drawings (reduce capital). If GST input credit was taken on them, reverse it too, so drawings = cost + GST.",
+     "where": "Trading A/c (deducted from purchases); Balance Sheet - deducted from capital as drawings",
+     "entry": "Drawings A/c Dr. / To Purchases A/c",
+     "example": "RTP Jun 2023: personal purchases 3,000 in purchases day book -> purchases less 3,000, drawings 1,50,000 + 3,000.",
+     "mistake": "SM T/F 19: credit Purchases A/c, not Capital A/c; T/F 17: deduct from purchases, do not add to sales.",
+     "refs": [
+      "MTP Jun 2023 Series I Q4(b)",
+      "RTP Jan 2027 Q10",
+      "RTP Jun 2023 Q12",
+      "SM Unit 1 TYK T/F 17, 19"
+     ]
+    },
+    {
+     "name": "Goods distributed as free samples",
+     "treatment": "Deduct the cost from purchases and debit it to Advertisement (Free Samples) in P&L.",
+     "where": "Trading A/c (deducted from purchases); P&L A/c debit (advertisement)",
+     "entry": "Advertisement (Free Samples) A/c Dr. / To Purchases A/c",
+     "example": "PYQ Jan 2026: purchases less 3,300; advertisement 13,400 + 3,300 = 16,700.",
+     "refs": [
+      "PYQ Jan 2026 Q4(b)",
+      "MTP Jun 2023 Series I Q4(b)",
+      "SM Unit 1 para 1.5(3)"
+     ]
+    },
+    {
+     "name": "Goods distributed to employees (staff welfare)",
+     "treatment": "Deduct the cost from purchases and charge it to P&L as an employee expense, with GST input reversed if credit was taken. RTP Jan 2027 debits 'Staff Welfare Expenses'; SM T/F 18 says a staff benefit is debited to Salary A/c. Either way it is a P&L charge.",
+     "where": "Trading A/c (deducted from purchases); P&L A/c debit",
+     "entry": "Staff Welfare Expenses A/c Dr. / To Purchases A/c / To Input CGST A/c / To Input SGST A/c",
+     "example": "RTP Jan 2027: goods 3,000 + CGST 180 + SGST 180 = 3,360 staff welfare.",
+     "refs": [
+      "RTP Jan 2027 Q10",
+      "SM Unit 1 TYK T/F 18"
+     ]
+    },
+    {
+     "name": "Goods used for construction, repairs or given as donation (SM only)",
+     "treatment": "Goods not sold are removed from purchases and debited to the account for their use: Building/Machinery (construction), Repairs & Maintenance (maintenance) or Donation.",
+     "where": "Trading A/c (deducted from purchases); asset in Balance Sheet or expense in P&L",
+     "entry": "Building / Repairs & Maintenance / Donation A/c Dr. / To Purchases A/c",
+     "refs": [
+      "SM Unit 1 para 1.5(3)"
+     ]
+    },
+    {
+     "name": "Proprietor's life insurance premium",
+     "treatment": "It is a personal expense. Remove it from insurance and treat it as drawings (deduct from capital).",
+     "where": "P&L A/c (insurance reduced); Balance Sheet - deducted from capital",
+     "entry": "Drawings (Capital) A/c Dr. / To Insurance Premium A/c",
+     "example": "PYQ Jan 2025: insurance 30,000 - 18,000 life policy = 12,000 in P&L; capital less 18,000.",
+     "refs": [
+      "PYQ Jan 2025 Q3(a)",
+      "PYQ Dec 2023 Q4(a)",
+      "SM Unit 1 Illustration 13",
+      "SM Unit 1 TYK T/F 15"
+     ]
+    },
+    {
+     "name": "Interest on capital (incl. additional capital introduced mid-year)",
+     "treatment": "Charge interest on opening capital for the full year and on additional capital only from the date introduced. Debit to P&L and add to capital.",
+     "where": "P&L A/c debit; Balance Sheet - added to capital",
+     "entry": "Interest on Capital A/c Dr. / To Capital A/c",
+     "example": "PYQ Sep 2026: (3,40,000 - 20,000) x 6% = 19,200 + 20,000 x 6% x 6/12 = 600 -> 19,800.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "SM Unit 1 summary of adjustments item 10"
+     ]
+    },
+    {
+     "name": "Interest on drawings",
+     "treatment": "When drawings are made evenly through the year, charge interest for an average of 6 months. Credit to P&L and deduct from capital.",
+     "where": "P&L A/c credit; Balance Sheet - deducted from capital",
+     "entry": "Capital (Drawings) A/c Dr. / To Interest on Drawings A/c",
+     "example": "PYQ Sep 2026: 20,000 x 9% x 6/12 = 900.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "SM Unit 1 summary of adjustments item 11"
+     ]
+    },
+    {
+     "name": "Bank withdrawal debited to drawings but used for business expenses",
+     "treatment": "The part used for the business is a business expense, not drawings. Move it from drawings to expenses.",
+     "where": "P&L A/c debit (expenses increased); Balance Sheet - drawings reduced",
+     "entry": "Expenses A/c Dr. / To Drawings A/c",
+     "example": "RTP Sep 2025: 90,000 of 1,50,000 used in business -> expenses + 90,000; drawings 5,25,000 - 90,000 = 4,35,000.",
+     "refs": [
+      "RTP Sep 2025 Q9"
+     ]
+    },
+    {
+     "name": "Income tax of a sole proprietor (SM only)",
+     "treatment": "Income tax of a proprietor is a personal expense; debit it to Capital (drawings), never to P&L.",
+     "where": "Balance Sheet - deducted from capital",
+     "entry": "Capital A/c Dr. / To Income Tax A/c",
+     "refs": [
+      "SM Unit 1 para 1.4(ii)"
+     ]
+    },
+    {
+     "name": "Personal benefit from firm's assets, e.g. use of firm's car (SM only)",
+     "treatment": "A fair amount for the proprietor's personal use is treated as drawings, and the P&L charge for that expense is reduced by the same amount.",
+     "where": "P&L A/c (expense reduced); Balance Sheet - drawings",
+     "entry": "Drawings A/c Dr. / To Car Expenses A/c",
+     "refs": [
+      "SM Unit 1 para 1.4(i)"
+     ]
+    },
+    {
+     "name": "Interest on loan outstanding (loan taken during the year)",
+     "treatment": "Charge interest only from the date the loan was taken: loan x rate x months/12. Subtract interest already paid; the unpaid part is added to the P&L charge and shown as a liability (ICAI adds it to the loan).",
+     "where": "P&L A/c debit; Balance Sheet - interest accrued/outstanding (with the loan)",
+     "entry": "Interest on Loan A/c Dr. / To Interest Outstanding A/c",
+     "example": "PYQ May 2026: 6,00,000 x 10% x 11/12 = 55,000 - paid 51,000 = 4,000 outstanding. PYQ Jan 2025: 2,00,000 x 12% x 6/12 = 12,000 - 9,000 = 3,000.",
+     "refs": [
+      "PYQ Jan 2025 Q3(a)",
+      "PYQ May 2026 Q4(b)",
+      "RTP Jun 2024 Q9",
+      "SM Unit 1 Illustration 13"
+     ]
+    },
+    {
+     "name": "Loan raised at year-end - no interest for the year",
+     "treatment": "A loan taken on the last day has cost nothing yet, so charge no interest on it. If only part of the loan came at year-end, charge interest only on the earlier part.",
+     "where": "Balance Sheet - loan shown; no P&L charge",
+     "example": "SM TYK Q1: loan 50,000 at 1 April + 50,000 on 31 March -> interest 12% on 50,000 = 6,000 only.",
+     "refs": [
+      "SM Unit 1 TYK Q1",
+      "SM Unit 1 Illustration 10",
+      "SM Unit 1 Illustration 7"
+     ]
+    },
+    {
+     "name": "Loan balance missing - derived from interest",
+     "treatment": "If the trial balance gives interest paid at a stated rate but no loan figure, work out the loan as interest / rate (ICAI assumes the interest is for a full year).",
+     "where": "Balance Sheet - loan (liability)",
+     "example": "RTP Sep 2026: interest 9,000 at 8% -> loan = 9,000 / 8% = 1,12,500.",
+     "refs": [
+      "RTP Sep 2026 Q9"
+     ]
+    },
+    {
+     "name": "Manager's commission on net profit after charging the commission",
+     "treatment": "Find profit before commission (after all other expenses, including interest on capital where given), then commission = profit x rate/(100 + rate). Debit to P&L and show as a liability.",
+     "where": "P&L A/c debit; Balance Sheet - commission payable (current liability)",
+     "entry": "Commission A/c Dr. / To Commission Payable A/c",
+     "example": "PYQ Sep 2026: 1,47,000 x 5/105 = 7,000.",
+     "refs": [
+      "PYQ Sep 2026 Q4(b)",
+      "RTP Sep 2026 Q9",
+      "SM Unit 1 para 1.5(4)"
+     ]
+    },
+    {
+     "name": "Manager's commission on net profit before charging the commission",
+     "treatment": "Commission = profit before commission x rate/100. It is also used in reverse to find missing profit figures.",
+     "where": "P&L A/c debit; Balance Sheet - commission payable",
+     "entry": "Commission A/c Dr. / To Commission Payable A/c",
+     "example": "SM TYK Q5: commission 2,00,000 at 10% -> profit before commission 20,00,000; net profit 18,00,000.",
+     "refs": [
+      "SM Unit 1 TYK Q5",
+      "SM Unit 1 para 1.5(4)"
+     ]
+    },
+    {
+     "name": "GST - CGST/SGST input and output set-off; balance in Balance Sheet",
+     "treatment": "Set off Output CGST against Input CGST and Output SGST against Input SGST. Any excess input is an asset (Input CGST/SGST) in the Balance Sheet; excess output is a liability. GST is not an income or expense in P&L.",
+     "where": "Balance Sheet - Input CGST/SGST (current asset) or Output GST payable (current liability)",
+     "entry": "Output CGST A/c Dr., Output SGST A/c Dr. / To Input CGST A/c, To Input SGST A/c",
+     "example": "RTP Jan 2027: Input 5,000 - Output 3,000 - reversals (240 + 180) = 1,580 each of CGST and SGST shown as assets.",
+     "mistake": "Examiners (Jan 2026): 'Input' not written with CGST/SGST/IGST, or 'Output' written where 'Input' was needed.",
+     "refs": [
+      "RTP Jan 2027 Q10",
+      "MTP 2025 Model Test Paper 7 Q3(b)",
+      "SM Unit 1 Illustration 11"
+     ]
+    },
+    {
+     "name": "GST - IGST output set off against CGST/SGST input credit",
+     "treatment": "After CGST/SGST outputs are set off, the remaining CGST and SGST input credit is used to pay Output IGST. Any IGST still unpaid is a liability; ICAI also accepts assuming it is paid in cash (then no liability and bank is lower).",
+     "where": "Balance Sheet - Output IGST payable (or remaining Input GST as asset)",
+     "example": "MTP 7: IGST 18,000 - CGST credit 6,000 - SGST credit 6,000 = 6,000 Output IGST liability (or bank 5,61,000 if paid). SM Illus 10: IGST 15,000 paid by CGST 9,000 + SGST 6,000; Input SGST 3,000 left as asset.",
+     "refs": [
+      "MTP 2025 Model Test Paper 7 Q3(b)",
+      "SM Unit 1 Illustration 10",
+      "SM Unit 1 Illustration 11"
+     ]
+    },
+    {
+     "name": "GST - reversal of input tax credit on goods withdrawn / distributed",
+     "treatment": "Input credit is not allowed on goods used for personal use or staff welfare. Reverse the CGST/SGST on their cost: the account debited (drawings/staff welfare) gets cost + GST, and Input CGST/SGST are credited.",
+     "where": "Balance Sheet - Input GST reduced; drawings / P&L charge increased",
+     "entry": "Drawings A/c Dr. / To Purchases A/c / To Input CGST A/c / To Input SGST A/c",
+     "example": "RTP Jan 2027: goods 4,000 + CGST 240 + SGST 240 = drawings 4,480.",
+     "refs": [
+      "RTP Jan 2027 Q10"
+     ]
+    },
+    {
+     "name": "Sales returns in purchases / purchase returns in sales",
+     "treatment": "Move each to the correct account: remove sales returns from purchases and show them as returns inward; remove purchase returns from sales and show them as returns outward.",
+     "where": "Trading A/c (both sides corrected)",
+     "entry": "Returns Inward A/c Dr., Sales A/c Dr. / To Purchases A/c, To Returns Outward A/c",
+     "example": "MTP Jun 2023: purchases 3,20,000 - 5,150 - 7,000 - 1,650 = 3,06,200, less returns outward 3,450; sales 4,30,600 - 3,450 = 4,27,150, less returns inward 5,150.",
+     "refs": [
+      "MTP Jun 2023 Series I Q4(b)",
+      "SM Unit 1 Illustration 14"
+     ]
+    },
+    {
+     "name": "Rectification via suspense - purchase returns entered in sales returns journal",
+     "treatment": "The party's account was posted correctly, so only the returns accounts are wrong: credit Purchase Returns and also credit (reduce) Sales Returns, with the double amount debited to Suspense, which clears the suspense balance.",
+     "where": "Trading A/c (purchase returns up, sales returns down); suspense cleared",
+     "entry": "Suspense A/c Dr. (15,000) / To Purchase Returns A/c (7,500) / To Sales Returns A/c (7,500)",
+     "mistake": "Examiners (Jan 2026, rectification): the Suspense balance not cleared properly.",
+     "refs": [
+      "RTP Sep 2025 Q9"
+     ]
+    },
+    {
+     "name": "Final accounts from narrative transactions (capital vs revenue, loan principal vs interest)",
+     "treatment": "Sort each payment: building + renovation and furniture are capital (assets); security deposit is an asset; loan repayments reduce the loan while interest goes to P&L; monthly personal withdrawals are drawings. Derive the bank balance with a Bank A/c.",
+     "where": "Trading/P&L A/c and Balance Sheet; working Bank A/c",
+     "example": "RTP May 2025: building 5,00,000 + renovation 1,00,000 = 6,00,000 (dep 5% = 30,000); loan 3,00,000 - repaid 60,000 = 2,40,000; interest 33,300 to P&L; bank balance (derived) 89,700.",
+     "refs": [
+      "RTP May 2025 Q9"
+     ]
+    },
+    {
+     "name": "Revision of net profit for omitted adjustments; Balance Sheet from opening position",
+     "treatment": "Start from the reported profit: deduct omitted outstanding expenses and add omitted prepaid expenses. Then build the Balance Sheet: capital = opening capital + revised profit - drawings; fixed assets at opening value less depreciation; current items at closing figures.",
+     "where": "Revised P&L; Balance Sheet",
+     "example": "SM Illus 8: 18,30,000 - outstanding 1,80,000 + prepaid 20,000 = 16,70,000.",
+     "mistake": "Examiners (May 2025): adjustments for prepaid expenses and outstanding commission made in reverse.",
+     "refs": [
+      "SM Unit 1 Illustration 8"
+     ]
+    },
+    {
+     "name": "Missing figures in Trading / P&L account",
+     "treatment": "Use the relationships: net profit from the commission clause, selling expenses as a % of sales, sales from that %, GP = sales - COGS, other income = P&L total - GP.",
+     "where": "Trading and P&L A/c",
+     "example": "SM TYK Q5: selling expenses 1,00,000 = 1% of sales -> sales 1,00,00,000; GP 55,00,000; misc. income 5,00,000.",
+     "refs": [
+      "SM Unit 1 TYK Q5"
+     ]
+    },
+    {
+     "name": "Opening entry (incl. provision for doubtful debts)",
+     "treatment": "Debit every asset and credit every liability and capital from last year's Balance Sheet. A provision for doubtful debts deducted from debtors is credited as a separate account in the opening entry; debtors are debited at the gross figure.",
+     "where": "Journal - first entry of the new year",
+     "entry": "Assets A/cs Dr. (incl. Trade Receivables at gross) / To Liabilities A/cs / To Provision for Doubtful Debts A/c / To Capital A/c",
+     "example": "SM Illus 12: debtors Dr. 1,88,000 and Provision for Doubtful Debts Cr. 6,200.",
+     "refs": [
+      "SM Unit 1 Illustration 12",
+      "SM Unit 1 Illustration 9"
+     ]
+    },
+    {
+     "name": "Rebate allowed to customers (SM only)",
+     "treatment": "A year-end allowance to customers whose purchases cross a limit. Debit Rebate A/c, credit the customers, and close Rebate to the debit of P&L.",
+     "where": "P&L A/c debit; debtors reduced",
+     "entry": "Rebate A/c Dr. / To Customer A/c; Profit & Loss A/c Dr. / To Rebate A/c",
+     "refs": [
+      "SM Unit 1 para 1.4(iv)"
+     ]
+    },
+    {
+     "name": "Other provisions for uncertain losses (SM only)",
+     "treatment": "When a loss is expected but its amount is uncertain (e.g. compensation for late delivery), debit P&L and credit a suitably named provision, shown as a liability.",
+     "where": "P&L A/c debit; Balance Sheet - liabilities",
+     "entry": "Profit & Loss A/c Dr. / To Provision for (Compensation) A/c",
+     "mistake": "Theory: a provision is a charge against profit; a reserve is an appropriation of profit (SM Illus 16 and theory Q2).",
+     "refs": [
+      "SM Unit 1 para 1.4(9)",
+      "SM Unit 1 Illustration 16"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "Unit 2: Final Accounts of Manufacturing Entities",
+   "intro": "A manufacturer first prepares a Manufacturing A/c to find the cost of goods manufactured, then the Trading A/c (finished goods), P&L A/c and Balance Sheet.",
+   "items": [
+    {
+     "name": "Layout: Manufacturing A/c -> Trading A/c -> P&L A/c -> Balance Sheet",
+     "treatment": "The Manufacturing A/c finds the cost of goods manufactured, which is transferred to the debit of the Trading A/c. The Trading A/c then deals only with finished goods (opening and closing stock of finished goods, sales). Office, selling and finance items go to P&L.",
+     "where": "Manufacturing A/c; Trading A/c; P&L A/c",
+     "example": "RTP Jan 2025: cost of goods manufactured 35,70,000 -> Trading A/c with opening FG 4,65,000 and closing FG 5,43,000.",
+     "mistake": "Examiners (2025-26): misreading the requirement. PYQ Sep 2025 and PYQ Jun 2024 asked for the Manufacturing A/c only - do not prepare Trading/P&L.",
+     "refs": [
+      "RTP Jan 2025 Q9",
+      "RTP Jun 2024 Q9",
+      "SM Unit 2 Illustration 3"
+     ]
+    },
+    {
+     "name": "Raw material consumed",
+     "treatment": "Raw material consumed = opening stock of raw material + purchases - purchase returns - closing stock of raw material. Debit it to the Manufacturing A/c. If 'raw materials consumed' is given directly, use it as it is.",
+     "where": "Manufacturing A/c debit",
+     "example": "PYQ Jun 2024: 5,85,000 + 18,74,000 - 95,000 - 4,70,000 = 18,94,000.",
+     "mistake": "Trap in PYQ Sep 2025: closing raw material 7,60,000 was given but consumption (32,00,000) was already given, so it is not deducted again.",
+     "refs": [
+      "PYQ Jun 2024 Q5(b)(i)",
+      "PYQ Sep 2025 Q5(b)",
+      "RTP Jun 2024 Q9",
+      "MTP 2025 Model Test Paper 2 Q5(b)(ii)"
+     ]
+    },
+    {
+     "name": "Opening and closing work-in-progress",
+     "treatment": "Opening WIP goes on the debit and closing WIP on the credit of the Manufacturing A/c (with quantities if given). Closing WIP is also a current asset.",
+     "where": "Manufacturing A/c debit (opening) / credit (closing); Balance Sheet - stock",
+     "example": "PYQ Sep 2025: opening WIP 15 tonnes 4,50,000 (Dr.), closing WIP 12 tonnes 3,60,000 (Cr.).",
+     "refs": [
+      "PYQ Sep 2025 Q5(b)",
+      "PYQ Jun 2024 Q5(b)(i)",
+      "RTP Jan 2025 Q9"
+     ]
+    },
+    {
+     "name": "Direct wages contracted per unit, incl. closing WIP",
+     "treatment": "Multiply the contract rate by units completed, and add the separate rate on units still in closing WIP.",
+     "where": "Manufacturing A/c debit (direct wages)",
+     "example": "PYQ Sep 2025: 500 x 400 = 2,00,000 + 12 x 200 = 2,400 -> 2,02,400.",
+     "refs": [
+      "PYQ Sep 2025 Q5(b)",
+      "SM Unit 2 Illustration 2"
+     ]
+    },
+    {
+     "name": "Outstanding factory wages / rent",
+     "treatment": "Add the unpaid factory wages or rent to the Manufacturing A/c and show it as a liability. If the trial balance figure covers fewer than 12 months, work out the monthly rate from it.",
+     "where": "Manufacturing A/c debit; Balance Sheet - current liabilities",
+     "example": "RTP Jun 2024: factory rent 77,000 for 11 months -> one month outstanding 7,000; charge 84,000. RTP Jan 2025: wages 3,90,000 + 60,000 = 4,50,000.",
+     "refs": [
+      "RTP Jan 2025 Q9",
+      "RTP Jun 2024 Q9",
+      "SM Unit 2 Illustration 3"
+     ]
+    },
+    {
+     "name": "Hire charges of machinery per unit produced (direct expense)",
+     "treatment": "Hire charges linked to units produced vary with output, so they are a direct expense: units produced x rate.",
+     "where": "Manufacturing A/c debit (direct expenses)",
+     "example": "PYQ Sep 2025: 500 tonnes x 200 = 1,00,000.",
+     "refs": [
+      "PYQ Sep 2025 Q5(b)",
+      "MTP 2025 Model Test Paper 1 Q5(b)(ii)",
+      "SM Unit 2 Illustration 2"
+     ]
+    },
+    {
+     "name": "Royalty on production (direct expense)",
+     "treatment": "Royalty based on units produced is a direct expense in the Manufacturing A/c (not an overhead, not P&L).",
+     "where": "Manufacturing A/c debit (direct expenses)",
+     "example": "SM Illus 1: 1,00,000 units x 3 = 3,00,000 royalty in manufacturing cost.",
+     "refs": [
+      "MTP 2025 Model Test Paper 2 Q5(b)(ii)",
+      "SM Unit 2 Illustration 1"
+     ]
+    },
+    {
+     "name": "Carriage / freight inwards on raw materials",
+     "treatment": "Cost of bringing raw material to the factory goes to the Manufacturing A/c.",
+     "where": "Manufacturing A/c debit",
+     "example": "RTP Jun 2024: carriage inwards 30,000 in Manufacturing A/c; carriage outwards 25,000 in P&L.",
+     "refs": [
+      "RTP Jan 2025 Q9",
+      "RTP Jun 2024 Q9",
+      "MTP 2025 Model Test Paper 3 Q3(a)"
+     ]
+    },
+    {
+     "name": "Factory overheads - indirect material, indirect wages, power, repairs, factory depreciation",
+     "treatment": "Indirect factory costs (indirect material, indirect wages, power and electricity, coal and fuel, repairs to plant, factory rent/hire of factory shed, depreciation of factory shed and plant) are manufacturing overhead in the Manufacturing A/c. Classify by nature, not by the heading used in the question.",
+     "where": "Manufacturing A/c debit (manufacturing overhead)",
+     "example": "PYQ Jun 2024: power 1,76,000 + indirect wages 82,000 + indirect material 1,88,000 + repairs 2,65,000 + depn shed 1,44,000 + depn P&M 1,62,000 = 10,17,000.",
+     "mistake": "True/False (PYQ Jun 2023 Q1(a)(vi)): overhead = indirect material + indirect wages + indirect expenses, not direct costs. In MTP 2, repairs and depreciation were listed under 'Direct expenses' but ICAI moved them to overhead.",
+     "refs": [
+      "PYQ Jun 2024 Q5(b)(i)",
+      "PYQ Sep 2025 Q5(b)",
+      "MTP 2025 Model Test Paper 2 Q5(b)(ii)",
+      "SM Unit 2 para 2.3"
+     ]
+    },
+    {
+     "name": "Factory vs office classification of expenses",
+     "treatment": "Only factory costs go to the Manufacturing A/c. Salaries, office wages, repairs to office furniture, office electricity, delivery charges to customers, telephone and general expenses go to P&L.",
+     "where": "Manufacturing A/c (factory) / P&L A/c (office, selling)",
+     "example": "MTP 3: wages 3,65,000 - office labour 50,000 = 3,15,000; direct expenses 2,49,000 - office electricity 20,000 - delivery 22,000 = 2,07,000.",
+     "refs": [
+      "RTP Jan 2025 Q9",
+      "RTP Jun 2024 Q9",
+      "MTP 2025 Model Test Paper 3 Q3(a)"
+     ]
+    },
+    {
+     "name": "Apportionment of common expenses between factory and office",
+     "treatment": "Split shared costs (rent, lighting) in the given ratio: factory share to the Manufacturing A/c, office share to P&L.",
+     "where": "Manufacturing A/c debit (factory part); P&L A/c debit (office part)",
+     "example": "RTP Jan 2025: rent 1,80,000 -> 3/4 = 1,35,000 factory, 1/4 = 45,000 office; lighting 40,500 -> 27,000 and 13,500.",
+     "refs": [
+      "RTP Jan 2025 Q9",
+      "SM Unit 2 Illustration 3"
+     ]
+    },
+    {
+     "name": "Depreciation: plant vs office assets",
+     "treatment": "Depreciation on plant/machinery and factory buildings goes to the Manufacturing A/c; on office furniture and other assets to P&L. When the question does not say a building is a factory building, ICAI charged its depreciation to P&L (RTP Jun 2024).",
+     "where": "Manufacturing A/c debit (factory) / P&L A/c debit (office); Balance Sheet - asset net of depreciation",
+     "example": "RTP Jun 2024: machinery 15% = 45,000 (Manufacturing); building 60,000 + furniture 12,500 (P&L).",
+     "refs": [
+      "RTP Jun 2024 Q9",
+      "RTP Jan 2025 Q9",
+      "SM Unit 2 Illustration 3"
+     ]
+    },
+    {
+     "name": "Sale of scrap",
+     "treatment": "Scrap sale reduces the cost of manufacture: credit it to the Manufacturing A/c.",
+     "where": "Manufacturing A/c credit",
+     "example": "PYQ Sep 2025: by sale of scrap 84,000.",
+     "refs": [
+      "PYQ Sep 2025 Q5(b)",
+      "PYQ Jun 2024 Q5(b)(i)",
+      "RTP Jan 2025 Q9"
+     ]
+    },
+    {
+     "name": "By-product",
+     "treatment": "Value it at net realisable value (sale value) and credit it to the Manufacturing A/c to reduce the cost of the main product. Do not credit it to the Trading A/c or show it as miscellaneous income.",
+     "where": "Manufacturing A/c credit",
+     "example": "MTP 2: by-product at selling price 20,000 credited.",
+     "mistake": "True/False traps: 'credited to Trading A/c' (False) and 'valued at lower of cost or NRV' (False - generally NRV).",
+     "refs": [
+      "MTP 2025 Model Test Paper 2 Q5(b)(ii)",
+      "RTP Jun 2023 Q1(iv)",
+      "SM Unit 2 TYK T/F 1"
+     ]
+    },
+    {
+     "name": "Quantity columns (units/tonnes)",
+     "treatment": "Keep a quantity column next to amounts for WIP and units produced so both sides can be checked. The Manufacturing A/c shows raw material and WIP quantities and units manufactured; finished-goods quantities belong in the Trading A/c.",
+     "where": "Manufacturing A/c (units columns)",
+     "example": "PYQ Sep 2025: 15 t opening WIP, 12 t closing WIP, 500 t transferred to Trading A/c.",
+     "mistake": "SM T/F 5: the Trading A/c shows finished-goods quantities only, not raw materials or WIP.",
+     "refs": [
+      "PYQ Sep 2025 Q5(b)",
+      "MTP 2025 Model Test Paper 1 Q5(b)(ii)",
+      "SM Unit 2 para 2.4"
+     ]
+    },
+    {
+     "name": "Finished goods stocks in the Trading A/c",
+     "treatment": "Opening finished goods and the cost of goods manufactured go on the debit, sales (less returns) and closing finished goods on the credit of the Trading A/c. Unless told otherwise, assume FIFO, so closing finished stock comes from this year's production.",
+     "where": "Trading A/c",
+     "example": "RTP Jun 2024: opening FG 4,25,000 + COGM 35,64,000; net sales 43,65,000 + closing FG 4,37,500; GP 8,13,500.",
+     "refs": [
+      "RTP Jan 2025 Q9",
+      "RTP Jun 2024 Q9",
+      "SM Unit 2 para 2.4(d)"
+     ]
+    },
+    {
+     "name": "Provision for doubtful debts as % of sales",
+     "treatment": "If the rate is on sales, compute the required provision on sales (not debtors), charge only the excess over the existing provision to P&L, and deduct the full required provision from debtors.",
+     "where": "P&L A/c debit (net increase); Balance Sheet - deducted from debtors",
+     "example": "RTP Jan 2025: 1% of 50,16,000 = 50,160 - existing 49,500 = 660.",
+     "refs": [
+      "RTP Jan 2025 Q9",
+      "SM Unit 2 Illustration 3"
+     ]
+    },
+    {
+     "name": "Balance Sheet of a manufacturer",
+     "treatment": "Show closing stocks of raw materials, work-in-progress and finished goods separately under closing stock. Outstanding factory wages/rent appear as liabilities.",
+     "where": "Balance Sheet - current assets (stocks) and current liabilities",
+     "example": "RTP Jun 2024: raw materials 5,00,000 + finished goods 4,37,500 = 9,37,500.",
+     "refs": [
+      "RTP Jun 2024 Q9",
+      "SM Unit 2 Illustration 3"
+     ]
+    },
+    {
+     "name": "Revising Manufacturing / Raw Material / Creditors A/cs (missing figures, office items removed, omitted depreciation)",
+     "treatment": "Find credit purchases of raw material as the balancing figure of the Creditors A/c. Remove office items from the Manufacturing A/c, add any omitted factory depreciation, and recompute the transfer to Trading. Raw material consumed and closing raw-material stock then come out as balancing figures.",
+     "where": "Manufacturing A/c, Raw Material A/c, Creditors A/c",
+     "example": "MTP 3: credit purchases = 23,50,000 + 6,60,000 - 15,70,000 = 14,40,000; omitted machine 12,00,000 x 15% = 1,80,000 added; transfer to Trading 18,32,000.",
+     "refs": [
+      "MTP 2025 Model Test Paper 3 Q3(a)",
+      "SM Unit 2 TYK Q2"
+     ]
+    },
+    {
+     "name": "Output transferred to Trading A/c at market price (SM only)",
+     "treatment": "If finished output is transferred at market price instead of cost, the Manufacturing A/c shows a profit or loss on manufacture. This can also be used for production-linked bonus.",
+     "where": "Manufacturing A/c (profit on manufacture)",
+     "refs": [
+      "SM Unit 2 para 2.2(3)"
+     ]
+    }
+   ]
+  }
+ ]
+}
