@@ -1,0 +1,2395 @@
+{
+ "title": "CA Foundation Accounting: standard answer formats, chapter-wise",
+ "source": "ICAI Study Material (May 2027 edition), ICAI suggested answers (May 2024 – Sep 2026), RTPs/MTPs, and ICAI Examiners’ Comments (May 2025, Sep 2025, Jan 2026)",
+ "general": [
+  "Heading on every statement: whose (name of firm/company), which statement, and ‘for the year ended …’ (Trading, P&L, I&E, R&P) or ‘as at/on …’ (Balance Sheet, BRS, Statement of Affairs).",
+  "‘Dr.’ and ‘Cr.’ on accounts; ‘To’ on the debit side, ‘By’ on the credit side; write the other account’s name.",
+  "Narration under every journal entry.",
+  "Working notes numbered (WN 1, WN 2…) and referred to in the main answer, e.g. ‘(WN 2)’.",
+  "Show adjustments inside the line (Add: outstanding, Less: prepaid, Less: depreciation): examiners give step marks for them.",
+  "Prepare only the statements/entries asked for; extra statements earn nothing.",
+  "Rupee sign (₹) on amount columns; totals ruled and equal on both sides."
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "chapter": "Theoretical Framework",
+   "formats": [
+    {
+     "name": "True / False answer",
+     "when": "Q1(a) every attempt: 6 statements, 2 marks each.",
+     "blocks": [
+      {
+       "t": "S",
+       "head": "Answer layout",
+       "cols": [
+        "",
+        ""
+       ],
+       "lines": [
+        [
+         "(i) False: <rule in one line>. <why the statement is wrong / example>.",
+         "",
+         ""
+        ],
+        [
+         "(ii) True: <rule in one line>. <one-line example>.",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Write True or False first, then the reason in the same line.",
+      "The reason must name the concept/standard (e.g. ‘As per Money Measurement concept…’, ‘As per AS 2…’) and say why.",
+      "Two or three lines are enough. Marks are for the reason, not for True/False."
+     ],
+     "refs": [
+      "PYQ May 2025 Q1(a)",
+      "PYQ Sep 2025 Q1(a)",
+      "PYQ Jan 2026 Q1(a)",
+      "SM Ch 1 Units 1–7 (Test Your Knowledge, True/False)"
+     ]
+    },
+    {
+     "name": "Theory answer (definition, features, advantages, limitations)",
+     "when": "Q1(b) / Q6(b): 4–5 marks.",
+     "blocks": [
+      {
+       "t": "S",
+       "head": "Answer layout",
+       "cols": [
+        "",
+        ""
+       ],
+       "lines": [
+        [
+         "Meaning: <ICAI definition in 1–2 lines>",
+         "",
+         ""
+        ],
+        [
+         "Points (with headings): 1. <keyword>: <one line> 2. <keyword>: <one line> …",
+         "",
+         ""
+        ],
+        [
+         "Example / conclusion: <one line>",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Start with the ICAI definition, then give as many headed points as the marks (about 1 point per mark).",
+      "Use the exact ICAI words for lists: three elements of measurement, four valuation principles (historical cost, current cost, realisable value, present value), objectives of Accounting Standards.",
+      "Answer only what is asked (e.g. objectives, not advantages)."
+     ],
+     "refs": [
+      "PYQ May 2025 Q1(b), Q6(b)",
+      "PYQ Sep 2025 Q1(b)",
+      "PYQ Jan 2026 Q1(b)",
+      "SM Ch 1 Unit 6, Unit 7"
+     ]
+    },
+    {
+     "name": "Distinction table",
+     "when": "Capital vs revenue, provision vs reserve, liability vs contingent liability.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Distinction between A and B",
+       "cols": [
+        "Basis",
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "Meaning",
+         "…",
+         "…"
+        ],
+        [
+         "Nature",
+         "…",
+         "…"
+        ],
+        [
+         "Effect on financial statements",
+         "…",
+         "…"
+        ],
+        [
+         "Example",
+         "…",
+         "…"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Always give the basis of distinction in the first column; 4–5 bases for 4–5 marks.",
+      "Capital expenditure goes to the Balance Sheet; revenue expenditure to P&L. Deferred revenue expenditure is written off over years."
+     ],
+     "refs": [
+      "PYQ May 2025 Q1(b)",
+      "SM Ch 1 Unit 3",
+      "SM Ch 1 Unit 4"
+     ]
+    }
+   ],
+   "mistakes": [
+    "No reason, or a vague reason, in 2–3 of the True/False statements (May 25, Sep 25, Jan 26).",
+    "Accounting Standards: could not define them; wrote generic advantages and limitations (May 25, Jan 26).",
+    "Measurement: did not write the three elements or the four valuation principles (May 25, Sep 25).",
+    "Could not differentiate a liability from a contingent liability (May 25)."
+   ]
+  },
+  {
+   "no": 2,
+   "chapter": "Accounting Process",
+   "formats": [
+    {
+     "name": "Journal",
+     "when": "Journal entries, GST entries, rectification entries, opening entry.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Journal of M/s … (in the books of …)",
+       "cols": [
+        "Date",
+        "Particulars",
+        "L.F.",
+        "Dr. (₹)",
+        "Cr. (₹)"
+       ],
+       "rows": [
+        [
+         "20XX Apr 1",
+         "Purchases A/c                 Dr.",
+         "",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "Input CGST A/c               Dr.",
+         "",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "Input SGST A/c               Dr.",
+         "",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "      To Creditor’s (Ram’s) A/c",
+         "",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "(Being goods purchased from Ram on credit, CGST and SGST @ 9% each)",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "The debit account ends with ‘Dr.’; the credit account starts with ‘To’ and is indented.",
+      "Write a narration under every entry: ‘(Being …)’. ICAI answers always have it; questions often say ‘with narrations’.",
+      "GST: purchases → Input CGST/SGST/IGST (Dr.); sales → Output CGST/SGST/IGST (Cr.). Write the words Input/Output.",
+      "Carry totals to the next page with ‘Total c/f’ and ‘Total b/f’."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q1(c)",
+      "SM Ch 2 Unit 1 Illustrations",
+      "RTP Jan 2027"
+     ]
+    },
+    {
+     "name": "Ledger account",
+     "when": "Posting journal entries; any ‘Prepare X Account’.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Ram’s Account",
+       "sub": null,
+       "dr": [
+        "Date | To <account credited in journal> | J.F. | xxx",
+        "     | To Balance b/d | | xxx"
+       ],
+       "cr": [
+        "Date | By <account debited in journal> | J.F. | xxx",
+        "31 Mar | By Balance c/d | | xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Debit side entries start with ‘To’, credit side with ‘By’; write the other account’s name, not this account’s.",
+      "Four columns each side: Date, Particulars, J.F., Amount.",
+      "Close with ‘Balance c/d’ on the shorter side and bring it down as ‘Balance b/d’ on the next date.",
+      "Nominal accounts are closed by transfer to Trading/P&L, not balanced."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q6(b) (rules of posting)",
+      "SM Ch 2 Unit 2 para 2.2–2.3"
+     ]
+    },
+    {
+     "name": "Trial Balance",
+     "when": "Trial balance from ledger balances; find the difference / Suspense.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Trial Balance of M/s … as on 31st March, 20XX",
+       "cols": [
+        "S. No.",
+        "Name of Account",
+        "L.F.",
+        "Dr. (₹)",
+        "Cr. (₹)"
+       ],
+       "rows": [
+        [
+         "1",
+         "Capital A/c",
+         "",
+         "",
+         "xxx"
+        ],
+        [
+         "2",
+         "Drawings A/c",
+         "",
+         "xxx",
+         ""
+        ],
+        [
+         "3",
+         "Purchases A/c",
+         "",
+         "xxx",
+         ""
+        ],
+        [
+         "4",
+         "Sales A/c",
+         "",
+         "",
+         "xxx"
+        ],
+        [
+         "5",
+         "Suspense A/c (difference, on the shorter side)",
+         "",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "Total",
+         "",
+         "xxx",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Assets, expenses, losses, drawings → Dr.; capital, liabilities, incomes, gains, provisions → Cr.",
+      "Closing stock appears only if adjusted through purchases (then it is not shown again in Trading A/c).",
+      "If the totals differ, put the difference in Suspense A/c."
+     ],
+     "refs": [
+      "SM Ch 2 Unit 3",
+      "PYQ Jan 2026 Q2(a) (Suspense)"
+     ]
+    },
+    {
+     "name": "Purchase Book / Sales Book (and Returns Books)",
+     "when": "Record transactions in Purchase/Sales Book.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Purchases Book",
+       "cols": [
+        "Date",
+        "Particulars",
+        "Details (₹)",
+        "Amount (₹)"
+       ],
+       "rows": [
+        [
+         "2 Dec",
+         "M/s Gupta & Co.",
+         "",
+         ""
+        ],
+        [
+         "",
+         "100 Plates @ ₹150",
+         "15,000",
+         ""
+        ],
+        [
+         "",
+         "500 Bowls @ ₹50",
+         "25,000",
+         ""
+        ],
+        [
+         "",
+         "",
+         "40,000",
+         ""
+        ],
+        [
+         "",
+         "Less: Trade discount 10%",
+         "(4,000)",
+         ""
+        ],
+        [
+         "",
+         "Add: Packing charges",
+         "700",
+         "36,700"
+        ],
+        [
+         "",
+         "Total",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Only CREDIT purchases (or sales) of GOODS go in the book. Cash purchases → Cash Book; furniture/asset → Journal Proper (write this as a note below the book).",
+      "Particulars column: supplier’s name, then items, quantity and rate. Deduct trade discount, add packing/freight, then net amount.",
+      "With GST, add columns for Input CGST/SGST/IGST (Purchase Book) or Output GST (Sales Book). GST is on the amount after trade discount.",
+      "Do NOT draw a ledger-style Purchases Account when the Purchase Book is asked."
+     ],
+     "refs": [
+      "PYQ Sep 2025 Q1(c)",
+      "SM Ch 2 Unit 4 para 4.3 and Illustrations"
+     ]
+    },
+    {
+     "name": "Cash Book (three-column: discount, cash, bank)",
+     "when": "Record transactions in a Cash Book with discount and bank columns.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Cash Book (Dr. side | Cr. side)",
+       "cols": [
+        "Date",
+        "Particulars",
+        "L.F.",
+        "Disc.",
+        "Cash",
+        "Bank",
+        "Date",
+        "Particulars",
+        "L.F.",
+        "Disc.",
+        "Cash",
+        "Bank"
+       ],
+       "rows": [
+        [
+         "1 Apr",
+         "To Balance b/d",
+         "",
+         "—",
+         "xxx",
+         "xxx",
+         "3 Apr",
+         "By Purchases A/c",
+         "",
+         "—",
+         "xxx",
+         "—"
+        ],
+        [
+         "5 Apr",
+         "To Ram (cash recd.)",
+         "",
+         "xx",
+         "xxx",
+         "—",
+         "7 Apr",
+         "By Bank A/c (C)",
+         "",
+         "—",
+         "xxx",
+         "—"
+        ],
+        [
+         "7 Apr",
+         "To Cash A/c (C)",
+         "",
+         "—",
+         "—",
+         "xxx",
+         "9 Apr",
+         "By Shyam (cheque)",
+         "",
+         "xx",
+         "—",
+         "xxx"
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         " 30 Apr",
+         "By Balance c/d",
+         "",
+         "—",
+         "xxx",
+         "xxx"
+        ],
+        [
+         "",
+         "",
+         "",
+         "xx",
+         "xxx",
+         "xxx",
+         "",
+         "",
+         "xx",
+         "xxx",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Contra entries (cash deposited/withdrawn) are marked ‘C’ and appear on both sides.",
+      "Discount columns are only totalled, never balanced. Cash and bank columns are balanced.",
+      "Cash cannot have a credit balance; a credit balance in the bank column is an overdraft."
+     ],
+     "refs": [
+      "SM Ch 2 Unit 5 para 5.3–5.4"
+     ]
+    },
+    {
+     "name": "Petty Cash Book (imprest)",
+     "when": "Petty cash book questions.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Petty Cash Book",
+       "cols": [
+        "Receipts",
+        "Date",
+        "V. No.",
+        "Particulars",
+        "Total",
+        "Postage",
+        "Stationery",
+        "Conveyance",
+        "Misc."
+       ],
+       "rows": [
+        [
+         "xxx",
+         "1 Apr",
+         "",
+         "To Cash (imprest)",
+         "",
+         "",
+         "",
+         "",
+         " "
+        ],
+        [
+         "",
+         "2 Apr",
+         "1",
+         "By Postage",
+         "xx",
+         "xx",
+         "",
+         "",
+         " "
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         "Total",
+         "xxx",
+         "xx",
+         "xx",
+         "xx",
+         "xx"
+        ],
+        [
+         "",
+         "",
+         "",
+         " ",
+         "By Balance c/d",
+         "xxx",
+         "",
+         "",
+         "",
+         " "
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Analysis columns total to the Total column; at the end the cashier is reimbursed the amount spent."
+     ],
+     "refs": [
+      "SM Ch 2 Unit 5 para 5.6"
+     ]
+    },
+    {
+     "name": "Rectification entries and Suspense A/c",
+     "when": "Rectification before/after preparing final accounts.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Journal (rectification)",
+       "cols": [
+        "S. No.",
+        "Particulars",
+        "Dr. (₹)",
+        "Cr. (₹)"
+       ],
+       "rows": [
+        [
+         "(i)",
+         "Customer A/c                     Dr.",
+         "5,000",
+         ""
+        ],
+        [
+         "",
+         "      To Profit & Loss Adjustment A/c",
+         "",
+         "5,000"
+        ],
+        [
+         "",
+         "(Being goods sent, invoice not made; rectified in next year)",
+         "",
+         ""
+        ],
+        [
+         "(ix)",
+         "A’s Capital A/c                  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "      To Profit & Loss Adjustment A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "(Being balance of P&L Adjustment A/c transferred)",
+         "",
+         ""
+        ],
+        [
+         "(x)",
+         "Suspense A/c                     Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "      To A’s Capital A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "(Being balance of Suspense A/c transferred)",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "T",
+       "head": "Profit & Loss Adjustment Account (prior period items)",
+       "sub": null,
+       "dr": [
+        "To R’s A/c (purchase omitted)|20,000",
+        "To Customer A/c|4,000"
+       ],
+       "cr": [
+        "By Customer A/c|5,000",
+        "By Machinery A/c|4,500",
+        "By Suspense A/c|540",
+        "By A’s Capital A/c (bal. fig.)|xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Same year (books not closed): correct the actual nominal accounts (Sales, Purchases, Wages…).",
+      "Next year (books closed): every nominal account is replaced by ‘Profit & Loss Adjustment A/c’.",
+      "One-sided errors go through Suspense A/c. At the end, close P&L Adjustment A/c and Suspense A/c to Capital A/c, and show both accounts as workings.",
+      "If asked for ‘effect on profit’, give a statement: profit as per books, add/less each error, corrected profit."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q2(a)",
+      "PYQ May 2025 Q2(a)",
+      "SM Ch 2 Unit 6"
+     ]
+    }
+   ],
+   "mistakes": [
+    "GST: did not write ‘Input’ with CGST/SGST/IGST, or wrote ‘Output’ instead of ‘Input’ (Jan 26).",
+    "Drew a Purchases Account instead of the Purchase Book (Sep 25).",
+    "Entered furniture and cash purchases in the Purchase Book (Sep 25).",
+    "Rectification in the next period: used Sales/Purchases etc. instead of P&L Adjustment A/c (Jan 26).",
+    "Did not transfer P&L Adjustment A/c and Suspense A/c balances to Capital A/c (Jan 26).",
+    "Could not write the rules for posting journal entries into the ledger (Jan 26)."
+   ]
+  },
+  {
+   "no": 3,
+   "chapter": "Bank Reconciliation Statement",
+   "formats": [
+    {
+     "name": "Bank Reconciliation Statement (plus-and-minus)",
+     "when": "Prepare BRS / find the balance as per cash book or pass book.",
+     "blocks": [
+      {
+       "t": "S",
+       "head": "Bank Reconciliation Statement of M/s … as on 30th November, 20XX",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Balance as per Cash Book (Dr.)",
+         "",
+         "xxx"
+        ],
+        [
+         "Add: Cheques issued but not yet presented",
+         "xxx",
+         ""
+        ],
+        [
+         "     Bank interest / direct deposits not in cash book",
+         "xxx",
+         ""
+        ],
+        [
+         "     Errors that understated the cash book",
+         "xxx",
+         "xxx"
+        ],
+        [
+         "",
+         "",
+         "xxx"
+        ],
+        [
+         "Less: Cheques deposited but not yet credited",
+         "xxx",
+         ""
+        ],
+        [
+         "      Bank charges / EMI / dishonoured cheque not in cash book",
+         "xxx",
+         ""
+        ],
+        [
+         "      Errors that overstated the cash book",
+         "xxx",
+         "(xxx)"
+        ],
+        [
+         "Balance as per Pass Book (Cr.)",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Heading must say whose BRS and ‘as on’ which date.",
+      "Start with the balance that is given and end with the one asked. Label both with Dr./Cr.",
+      "Overdraft: start with ‘Overdraft as per Pass Book’. Items that increase the overdraft in the cash book are added; the result is ‘Overdraft as per Cash Book (Cr.)’.",
+      "SM allows two presentations: ‘balance’ (plus-and-minus, above) or a table with ‘+’ and ‘−’ columns."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q5(a)(i)",
+      "SM Ch 3 Illustrations",
+      "SM Ch 3 True/False 15"
+     ]
+    },
+    {
+     "name": "Amended (adjusted) Cash Book, then BRS",
+     "when": "When asked to ‘prepare the adjusted cash book and then the BRS’.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Cash Book (Bank column): amended",
+       "sub": null,
+       "dr": [
+        "To Balance b/d (unadjusted)|xxx",
+        "To Interest credited by bank|xxx",
+        "To Direct deposit by customer|xxx",
+        "To Error corrected|xxx"
+       ],
+       "cr": [
+        "By Bank charges|xxx",
+        "By EMI paid by bank|xxx",
+        "By Dishonoured cheque|xxx",
+        "By Balance c/d (adjusted)|xxx"
+       ],
+       "tot": "xxx"
+      },
+      {
+       "t": "S",
+       "head": "Then: BRS as on … (starting from the ADJUSTED cash book balance)",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Balance as per adjusted Cash Book",
+         "",
+         "xxx"
+        ],
+        [
+         "Add: Cheques issued but not presented",
+         "xxx",
+         "xxx"
+        ],
+        [
+         "Less: Cheques deposited but not credited",
+         "xxx",
+         "(xxx)"
+        ],
+        [
+         "Balance as per Pass Book",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Items the business has not yet recorded (bank charges, interest, direct deposits, dishonour, cash-book errors) go in the amended cash book.",
+      "Only timing items (unpresented and uncredited cheques) and bank’s own errors remain in the BRS."
+     ],
+     "refs": [
+      "SM Ch 3 (amended cash book illustrations)",
+      "PYQ Sep 2025 Q5(a)(i)"
+     ]
+    }
+   ],
+   "mistakes": [
+    "Did not understand an overdrawn (debit) pass book balance; all items went on the wrong side (Jan 26).",
+    "Did not show the final balance as a credit (overdraft) balance in the cash book (Jan 26)."
+   ]
+  },
+  {
+   "no": 4,
+   "chapter": "Inventories",
+   "formats": [
+    {
+     "name": "Statement of valuation of inventory (stock-taking on a later/earlier date)",
+     "when": "Stock taken on 15th April; find stock on 31st March.",
+     "blocks": [
+      {
+       "t": "S",
+       "head": "Statement of Valuation of Inventory as on 31st March, 20XX",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Value of inventory on 15th April (stock-taking date)",
+         "",
+         "xxx"
+        ],
+        [
+         "Add: Cost of sales from 1st to 15th April",
+         "xxx",
+         ""
+        ],
+        [
+         "     (Sales xxx less gross profit @ x%)",
+         "",
+         "xxx"
+        ],
+        [
+         "Add: Cost of goods sent on approval, not yet approved on 31 March",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "",
+         "xxx"
+        ],
+        [
+         "Less: Purchases from 1st to 15th April",
+         "xxx",
+         ""
+        ],
+        [
+         "      Unsold goods received on consignment",
+         "xxx",
+         "(xxx)"
+        ],
+        [
+         "Value of inventory on 31st March",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Stock-taking AFTER the year end: add back cost of sales, deduct purchases and sales returns (at cost) made after the year end.",
+      "Stock-taking BEFORE the year end: the signs reverse.",
+      "Always convert sales to COST (remove gross profit). Goods on approval/sale-or-return are added at cost. Consignment goods belong to the consignor, so deduct them.",
+      "Abnormal items: remove their book value from opening stock and their sale from sales before applying the normal GP rate."
+     ],
+     "refs": [
+      "PYQ May 2025 Q1(c)",
+      "PYQ Sep 2025 Q6(b)",
+      "SM Ch 4 Illustrations"
+     ]
+    },
+    {
+     "name": "Cost formulas: FIFO / Weighted Average (stores ledger)",
+     "when": "Value closing inventory and cost of goods sold.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Stores Ledger (FIFO / Weighted Average)",
+       "cols": [
+        "Date",
+        "Receipts Qty",
+        "Rate",
+        "Amount",
+        "Issues Qty",
+        "Rate",
+        "Amount",
+        "Balance Qty",
+        "Rate",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "1 Apr",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "100",
+         "10",
+         "1,000"
+        ],
+        [
+         "5 Apr",
+         "200",
+         "12",
+         "2,400",
+         "",
+         "",
+         "",
+         "300",
+         "—",
+         "3,400"
+        ],
+        [
+         "9 Apr",
+         "",
+         "",
+         "",
+         "150",
+         "10 / 12",
+         "1,600",
+         "150",
+         "12",
+         "1,800"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Under periodic weighted average, the rate = total cost ÷ total units for the period; under perpetual, recompute after every receipt.",
+      "Closing inventory at lower of cost and NRV (AS 2), item by item."
+     ],
+     "refs": [
+      "SM Ch 4 (AS 2, cost formulas)"
+     ]
+    }
+   ],
+   "mistakes": [
+    "Did not add back the cost of goods sent on approval (May 25, Sep 25).",
+    "Did not deduct the unsold goods received on consignment (May 25).",
+    "Wrong treatment of the abnormal item; wrong final inventory figure (Sep 25)."
+   ]
+  },
+  {
+   "no": 5,
+   "chapter": "Depreciation and Amortisation",
+   "formats": [
+    {
+     "name": "Asset A/c, Provision for Depreciation A/c and Disposal A/c",
+     "when": "‘Prepare Machinery A/c, Provision for Depreciation A/c and Machinery Disposal A/c’.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Machinery Account (at cost)",
+       "sub": null,
+       "dr": [
+        "1 Apr|To Balance b/d|xxx",
+        "1 Oct|To Bank (new machine)|xxx"
+       ],
+       "cr": [
+        "1 Apr|By Machinery Disposal A/c (cost)|xxx",
+        "31 Mar|By Balance c/d|xxx"
+       ],
+       "tot": "xxx"
+      },
+      {
+       "t": "T",
+       "head": "Provision for Depreciation Account",
+       "sub": null,
+       "dr": [
+        "1 Apr|To Machinery Disposal A/c (acc. dep. on sold)|xxx",
+        "31 Mar|To Balance c/d|xxx"
+       ],
+       "cr": [
+        "1 Apr|By Balance b/d|xxx",
+        "31 Mar|By Depreciation A/c (P&L)|xxx"
+       ],
+       "tot": "xxx"
+      },
+      {
+       "t": "T",
+       "head": "Machinery Disposal Account",
+       "sub": null,
+       "dr": [
+        "To Machinery A/c (cost)|xxx",
+        "To P&L A/c (profit on sale)|xxx"
+       ],
+       "cr": [
+        "By Provision for Depreciation A/c|xxx",
+        "By Bank A/c (sale proceeds)|xxx",
+        "By P&L A/c (loss on sale)|xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "When a Provision for Depreciation A/c is kept, the asset stays at cost; depreciation is credited to the provision, not to the asset.",
+      "Without a provision account, depreciation is credited to the asset account itself, and profit/loss on sale is shown in the asset account.",
+      "Give a working note for depreciation year by year and for each machine separately."
+     ],
+     "refs": [
+      "PYQ Sep 2025 Q2(a)",
+      "PYQ Jan 2026 Q2(b)",
+      "SM Ch 5 Illustrations"
+     ]
+    },
+    {
+     "name": "Depreciation working table",
+     "when": "Every depreciation question.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Working: depreciation",
+       "cols": [
+        "Year",
+        "Opening WDV / cost",
+        "Depreciation (rate / fraction)",
+        "Closing WDV"
+       ],
+       "rows": [
+        [
+         "2023-24",
+         "10,80,000",
+         "× 5/36 = 1,50,000",
+         "…"
+        ],
+        [
+         "2024-25",
+         "…",
+         "(revised life) × 3/6",
+         "…"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "SLM: (cost − scrap) ÷ life. WDV: rate on opening WDV. Sum of years’ digits: (cost − scrap) × remaining life ÷ n(n+1)/2.",
+      "Revised useful life: depreciate the remaining (WDV − scrap) over the remaining life from that year.",
+      "Part-year assets: charge for the months used (unless told to charge a full year). Assets bought on the last day get no depreciation."
+     ],
+     "refs": [
+      "PYQ Sep 2025 Q2(a)",
+      "SM Ch 5"
+     ]
+    }
+   ],
+   "mistakes": [
+    "Sum of years’ digits: wrong number of years, so every year’s depreciation was wrong (Sep 25)."
+   ]
+  },
+  {
+   "no": 6,
+   "chapter": "Bills of Exchange and Promissory Notes",
+   "formats": [
+    {
+     "name": "Journal entries in the books of each party",
+     "when": "‘Pass journal entries in the books of T (and J)’, accommodation bills, insolvency.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Journal entries in the books of T (drawer)",
+       "cols": [
+        "Date",
+        "Particulars",
+        "Dr. (₹)",
+        "Cr. (₹)"
+       ],
+       "rows": [
+        [
+         "1 Apr",
+         "Bills Receivable A/c          Dr.",
+         "1,80,000",
+         ""
+        ],
+        [
+         "",
+         "      To J’s A/c",
+         "",
+         "1,80,000"
+        ],
+        [
+         "",
+         "(Being J’s acceptance received)",
+         "",
+         ""
+        ],
+        [
+         "1 Apr",
+         "Bank A/c                      Dr.",
+         "1,72,800",
+         ""
+        ],
+        [
+         "",
+         "Discount A/c                  Dr.",
+         "7,200",
+         ""
+        ],
+        [
+         "",
+         "      To Bills Receivable A/c",
+         "",
+         "1,80,000"
+        ],
+        [
+         "",
+         "(Being bill discounted with bank)",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Write ‘In the books of …’ above each set of entries; give separate entries for drawer and drawee when both are asked.",
+      "Discounting: the drawer debits Bank and Discount. On dishonour of a discounted bill: drawer’s debtor (drawee) is debited and Bank credited (with noting charges).",
+      "Accommodation bills: show the sharing of proceeds and discount in the agreed ratio; on insolvency, record cash received (e.g. 50 paise in the rupee) and write off the balance as bad debt.",
+      "Narration under every entry."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q5(a)(ii)",
+      "SM Ch 6 Illustrations"
+     ]
+    },
+    {
+     "name": "Bills Receivable / Bills Payable Book",
+     "when": "Record bills in subsidiary books.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Bills Receivable Book",
+       "cols": [
+        "S. No.",
+        "Date received",
+        "From whom",
+        "Drawer",
+        "Acceptor",
+        "Where payable",
+        "Date of bill",
+        "Term",
+        "Due date",
+        "L.F.",
+        "Amount",
+        "Remarks"
+       ],
+       "rows": [
+        [
+         "1",
+         "…",
+         "…",
+         "…",
+         "…",
+         "…",
+         "…",
+         "3 months",
+         "… (+3 days grace)",
+         "…",
+         "xxx",
+         "discounted"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Due date = date of bill + term + 3 days of grace; if it is a public holiday, take the previous day (or the next day if it is an emergency holiday)."
+     ],
+     "refs": [
+      "SM Ch 6"
+     ]
+    }
+   ],
+   "mistakes": [
+    "No specific mistakes flagged by ICAI in the May 25–Jan 26 reports."
+   ]
+  },
+  {
+   "no": 7,
+   "chapter": "Final Accounts of Sole Proprietors",
+   "formats": [
+    {
+     "name": "Trading Account",
+     "when": "Final accounts from a trial balance.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Trading Account of … for the year ended 31st March, 20XX",
+       "sub": null,
+       "dr": [
+        "To Opening Stock|xxx",
+        "To Purchases  xxx",
+        "   Less: Returns outward  (xx)|xxx",
+        "To Direct expenses: Wages, Carriage inwards, Freight, Fuel, Royalty on production|xxx",
+        "To Gross Profit c/d (to P&L)|xxx"
+       ],
+       "cr": [
+        "By Sales  xxx",
+        "   Less: Returns inward  (xx)|xxx",
+        "By Closing Stock|xxx",
+        "By Gross Loss c/d (only if loss)|"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Heading: ‘for the year ended …’ (a period). Only one of Gross Profit / Gross Loss appears.",
+      "Show returns as deductions inside the Purchases/Sales lines. Goods drawn, free samples, goods lost by fire are deducted from Purchases."
+     ],
+     "refs": [
+      "SM Ch 7 Unit 1 (format of Trading A/c)",
+      "PYQ Jan 2026 Q4(b)"
+     ]
+    },
+    {
+     "name": "Profit & Loss Account",
+     "when": "Final accounts from a trial balance.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Profit and Loss Account of … for the year ended 31st March, 20XX",
+       "sub": null,
+       "dr": [
+        "To Salaries  xxx  Add: Outstanding  xx|xxx",
+        "To Rent  xxx  Less: Prepaid  (xx)|xxx",
+        "To Advertisement (incl. free samples)|xxx",
+        "To Bad debts  xx  Add: New provision  xx  Less: Old provision (xx)|xxx",
+        "To Depreciation: Machinery xx, Furniture xx|xxx",
+        "To Loss by fire (not covered by insurance)|xxx",
+        "To Net Profit (transferred to Capital A/c)|xxx"
+       ],
+       "cr": [
+        "By Gross Profit b/d|xxx",
+        "By Discount received|xxx",
+        "By Interest received  xx  Add: Accrued  xx|xxx",
+        "By Net Loss (only if loss)|"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Show each adjustment inside the line (‘Add: outstanding’, ‘Less: prepaid’). Examiners check these workings.",
+      "Provisions: charge only the increase (new provision − old provision). Provision for discount is calculated on debtors AFTER the doubtful-debt provision.",
+      "Every adjustment has two effects: one in Trading/P&L and one in the Balance Sheet."
+     ],
+     "refs": [
+      "SM Ch 7 Unit 1 Illustrations",
+      "PYQ Jan 2026 Q4(b)"
+     ]
+    },
+    {
+     "name": "Balance Sheet (sole proprietor, horizontal)",
+     "when": "Final accounts; revised Balance Sheet.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Balance Sheet of … as at 31st March, 20XX",
+       "sub": null,
+       "dr": [
+        "Capital  xxx",
+        "  Add: Net profit  xx",
+        "  Add: Additional capital  xx",
+        "  Less: Drawings  (xx)|xxx",
+        "Loans / Bank overdraft|xxx",
+        "Trade payables|xxx",
+        "Outstanding expenses|xxx",
+        "Income received in advance|xxx"
+       ],
+       "cr": [
+        "Fixed assets: Building, Machinery  xxx",
+        "  Add: Additions  xx  Less: Depreciation  (xx)|xxx",
+        "Closing stock|xxx",
+        "Trade receivables  xxx",
+        "  Less: Provision for doubtful debts  (xx)",
+        "  Less: Provision for discount  (xx)|xxx",
+        "Prepaid expenses / Accrued income|xxx",
+        "Insurance claim receivable|xxx",
+        "Cash at bank, Cash in hand|xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Heading: ‘as at …’ (a date). Liabilities on the left, assets on the right; keep one order (permanence or liquidity) throughout.",
+      "Show capital with net profit, additional capital and drawings inside the line; show assets less depreciation/provisions inside the line.",
+      "An asset bought on the closing date: show at cost with no depreciation."
+     ],
+     "refs": [
+      "SM Ch 7 Unit 1",
+      "PYQ May 2025 Q4(b)",
+      "PYQ Jan 2026 Q4(b)"
+     ]
+    },
+    {
+     "name": "Manufacturing Account",
+     "when": "Manufacturer’s final accounts.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Manufacturing Account for the year ended 31st March, 20XX (with Units and ₹ columns)",
+       "sub": null,
+       "dr": [
+        "To Raw material consumed:",
+        "   Opening stock xx + Purchases xx − Closing stock (xx)|xxx",
+        "To Direct wages|xxx",
+        "To Direct expenses (royalty, hire charges per unit)|xxx",
+        "   = Prime cost",
+        "To Factory overheads (factory rent, power, repairs, depreciation on plant)|xxx",
+        "To Opening work-in-progress|xxx"
+       ],
+       "cr": [
+        "By Sale of scrap|xxx",
+        "By Closing work-in-progress|xxx",
+        "By Cost of production (transferred to Trading A/c)|xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Units column on both sides so the quantities balance.",
+      "Factory expenses → Manufacturing A/c; office and selling expenses → P&L. Split common expenses (rent, depreciation) as given.",
+      "Trading A/c then shows opening and closing stock of FINISHED goods and ‘To Cost of production’ instead of purchases.",
+      "Answer only the accounts asked (some questions ask only the Manufacturing A/c)."
+     ],
+     "refs": [
+      "SM Ch 7 Unit 2 para 2.4",
+      "PYQ Sep 2025 Q5(b)",
+      "PYQ Jun 2024 Q5(b)"
+     ]
+    },
+    {
+     "name": "Revised profit (adjustments forgotten)",
+     "when": "‘Profit was ₹x before these adjustments; prepare the Balance Sheet’.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Profit and Loss Account (Revised)",
+       "sub": null,
+       "dr": [
+        "To Outstanding commission|43,750",
+        "To Net profit (revised)|8,12,500"
+       ],
+       "cr": [
+        "By Balance b/d (profit as given)|8,37,500",
+        "By Prepaid expenses|18,750"
+       ],
+       "tot": "8,56,250"
+      }
+     ],
+     "rules": [
+      "Expenses forgotten → deduct (debit side). Prepaid/accrued forgotten → add (credit side).",
+      "Show the revised P&L as a working note, then use the revised profit in the Balance Sheet."
+     ],
+     "refs": [
+      "PYQ May 2025 Q4(b)"
+     ]
+    }
+   ],
+   "mistakes": [
+    "Wrong closing stock, provision for doubtful debts and provision for discount (Jan 26).",
+    "Adjusted prepaid expenses and outstanding commission in reverse in the revised P&L (May 25).",
+    "Charged depreciation on a vehicle bought on the closing date (May 25)."
+   ]
+  },
+  {
+   "no": 8,
+   "chapter": "Financial Statements of Not-for-Profit Organisations",
+   "formats": [
+    {
+     "name": "Receipts and Payments Account",
+     "when": "Prepare R&P A/c (often from the I&E A/c).",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Receipts and Payments Account of … Club for the year ended 31st March, 20XX",
+       "sub": null,
+       "dr": [
+        "To Balance b/d (cash and bank)|xxx",
+        "To Subscriptions (all years, as received)|xxx",
+        "To Entrance fees / Donations|xxx",
+        "To Sale of old equipment|xxx",
+        "To Interest received|xxx"
+       ],
+       "cr": [
+        "By Salaries (cash paid)|xxx",
+        "By Electricity (cash paid)|xxx",
+        "By Purchase of equipment|xxx",
+        "By Investments purchased|xxx",
+        "By Balance c/d (cash and bank)|xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "It is a summary of the CASH BOOK: only actual cash/bank receipts and payments, both capital and revenue, of any year.",
+      "Starts with opening cash/bank balance and ends with closing balance. No outstanding, prepaid or depreciation.",
+      "From the I&E figure: cash paid = expense + opening outstanding − closing outstanding + closing prepaid − opening prepaid."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q3(a)",
+      "SM Ch 8"
+     ]
+    },
+    {
+     "name": "Income and Expenditure Account",
+     "when": "Prepare I&E A/c from the R&P A/c.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Income and Expenditure Account of … for the year ended 31st March, 20XX",
+       "sub": null,
+       "dr": [
+        "To Salaries  xx  Add: Outstanding (closing)  xx  Less: Outstanding (opening)  (xx)|xxx",
+        "To Depreciation on equipment|xxx",
+        "To Loss on sale of asset|xxx",
+        "To Surplus (excess of income over expenditure)|xxx"
+       ],
+       "cr": [
+        "By Subscriptions (this year only)|xxx",
+        "By Entrance fees (if revenue)|xxx",
+        "By Interest  xx  Add: Accrued  xx|xxx",
+        "By Deficit (excess of expenditure over income)|"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Only revenue items of THIS year (accrual basis), like a P&L. The result is Surplus or Deficit, not profit.",
+      "Specific funds (prize fund, tournament fund): their income and expenses go to the fund on the liabilities side, not to I&E.",
+      "Show a subscription working (or Subscription A/c)."
+     ],
+     "refs": [
+      "PYQ May 2025 Q3(a)",
+      "PYQ Sep 2025 Q4(b)",
+      "SM Ch 8"
+     ]
+    },
+    {
+     "name": "Balance Sheet with Capital Fund (and opening Balance Sheet)",
+     "when": "Balance Sheet at the end; opening Capital Fund.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Balance Sheet of … as at 31st March, 20XX",
+       "sub": null,
+       "dr": [
+        "Capital Fund (opening, from opening Balance Sheet)  xxx",
+        "  Add: Surplus / Less: Deficit  xx|xxx",
+        "Specific funds (e.g. Tournament Fund)|xxx",
+        "Subscriptions received in advance|xxx",
+        "Outstanding salaries / audit fees|xxx",
+        "Bank loan|xxx"
+       ],
+       "cr": [
+        "Sports ground / Building|xxx",
+        "Equipment  xx  Add: Additions  xx  Less: Depreciation  (xx)|xxx",
+        "Investments|xxx",
+        "Subscriptions outstanding|xxx",
+        "Prepaid expenses|xxx",
+        "Cash in hand / at bank|xxx"
+       ],
+       "tot": "xxx"
+      },
+      {
+       "t": "S",
+       "head": "Subscription working",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Subscription as per I&E A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "Add: Outstanding at start (received now)",
+         "xx",
+         ""
+        ],
+        [
+         "     Advance at end (received now)",
+         "xx",
+         "xx"
+        ],
+        [
+         "Less: Outstanding at end",
+         "xx",
+         ""
+        ],
+        [
+         "      Advance at start",
+         "xx",
+         "(xx)"
+        ],
+        [
+         "Subscription received (R&P A/c)",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Opening Capital Fund = opening assets − opening liabilities: prepare the opening Balance Sheet as Working Note 1.",
+      "Legacies and entrance fees: follow the question (capitalised or revenue)."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q3(a) (opening Balance Sheet WN 1)",
+      "SM Ch 8"
+     ]
+    }
+   ],
+   "mistakes": [
+    "Could not calculate the opening Capital Fund or prepare the opening Balance Sheet (Jan 26).",
+    "Confused the salary and electricity amounts to be shown in the R&P A/c (Jan 26)."
+   ]
+  },
+  {
+   "no": 9,
+   "chapter": "Accounts from Incomplete Records",
+   "formats": [
+    {
+     "name": "Statement of Affairs",
+     "when": "Opening/closing capital (net worth method).",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Statement of Affairs as on …",
+       "sub": null,
+       "dr": [
+        "Capital (balancing figure)|xx",
+        "Loans, Bank overdraft|xx",
+        "Sundry creditors|xx",
+        "Bills payable|xx",
+        "Outstanding expenses|xx"
+       ],
+       "cr": [
+        "Building, Machinery, Furniture (WDV)|xx",
+        "Inventory|xx",
+        "Sundry debtors|xx",
+        "Bills receivable|xx",
+        "Cash in hand / at bank|xx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Looks like a Balance Sheet but capital is the balancing figure. Prepare it for both the opening and the closing date."
+     ],
+     "refs": [
+      "SM Ch 9 (design of statement of affairs)"
+     ]
+    },
+    {
+     "name": "Statement of Profit or Loss (capital comparison)",
+     "when": "Find profit without a P&L account.",
+     "blocks": [
+      {
+       "t": "S",
+       "head": "Statement of Profit or Loss for the year ended …",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Capital at the end (closing Statement of Affairs)",
+         "",
+         "xxx"
+        ],
+        [
+         "Add: Drawings during the year",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "",
+         "xxx"
+        ],
+        [
+         "Less: Additional capital introduced",
+         "",
+         "(xxx)"
+        ],
+        [
+         "Adjusted closing capital",
+         "",
+         "xxx"
+        ],
+        [
+         "Less: Capital at the beginning",
+         "",
+         "(xxx)"
+        ],
+        [
+         "Profit (or Loss) for the year",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Profit = closing capital + drawings − fresh capital − opening capital."
+     ],
+     "refs": [
+      "SM Ch 9"
+     ]
+    },
+    {
+     "name": "Total Debtors / Total Creditors A/c and Memorandum Trading A/c",
+     "when": "Find missing credit sales, purchases, closing stock.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Total Debtors Account",
+       "sub": null,
+       "dr": [
+        "To Balance b/d|xx",
+        "To Credit sales (bal. fig.)|xx",
+        "To Bills receivable dishonoured|xx"
+       ],
+       "cr": [
+        "By Cash / Bank received|xx",
+        "By Discount allowed|xx",
+        "By Returns inward|xx",
+        "By Bad debts|xx",
+        "By Bills receivable received|xx",
+        "By Balance c/d|xx"
+       ],
+       "tot": "xxx"
+      },
+      {
+       "t": "T",
+       "head": "Total Creditors Account",
+       "sub": null,
+       "dr": [
+        "To Cash / Bank paid|xx",
+        "To Discount received|xx",
+        "To Returns outward|xx",
+        "To Bills payable accepted|xx",
+        "To Balance c/d|xx"
+       ],
+       "cr": [
+        "By Balance b/d|xx",
+        "By Credit purchases (bal. fig.)|xx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Total sales = cash sales + credit sales (from Total Debtors A/c). Use the GP ratio in a Memorandum Trading A/c to find missing stock.",
+      "Then prepare the Trading and P&L A/c and Balance Sheet as in Chapter 7."
+     ],
+     "refs": [
+      "SM Ch 9 (proforma of Total Debtors and Creditors A/c)"
+     ]
+    }
+   ],
+   "mistakes": [
+    "No specific mistakes flagged by ICAI in the May 25–Jan 26 reports."
+   ]
+  },
+  {
+   "no": 10,
+   "chapter": "Partnership and LLP Accounts",
+   "formats": [
+    {
+     "name": "Profit & Loss Appropriation Account",
+     "when": "Distribution of profit; past adjustments.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Profit and Loss Appropriation Account for the year ended …",
+       "sub": null,
+       "dr": [
+        "To Interest on capital: A xx, B xx|xxx",
+        "To Salary / Commission to partner|xxx",
+        "To Transfer to reserve|xxx",
+        "To Profit transferred to: A xx, B xx (in PSR)|xxx"
+       ],
+       "cr": [
+        "By Net profit b/d (from P&L A/c)|xxx",
+        "By Interest on drawings: A xx, B xx|xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Interest on capital, partner’s salary/commission and interest on drawings go here, NOT in the P&L A/c. Interest on a partner’s LOAN goes to the P&L A/c.",
+      "Past adjustments: a single adjusting entry through Capital accounts, with a table (amount to be credited, amount wrongly credited, net)."
+     ],
+     "refs": [
+      "SM Ch 10 Unit 1"
+     ]
+    },
+    {
+     "name": "Partners’ Capital Accounts (columnar)",
+     "when": "Every admission/retirement/death question.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Partners’ Capital Accounts",
+       "sub": null,
+       "dr": [
+        "Particulars | A | B | C",
+        "To Revaluation A/c (loss)",
+        "To Goodwill adjustment (gaining partner)",
+        "To Drawings",
+        "To Bank (paid) / To A’s Loan A/c",
+        "To Balance c/d"
+       ],
+       "cr": [
+        "Particulars | A | B | C",
+        "By Balance b/d",
+        "By General Reserve (old ratio)",
+        "By Revaluation A/c (profit, old ratio)",
+        "By Premium for goodwill / gaining partner’s Capital A/c",
+        "By Bank (capital brought in)"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "One columnar account for all partners; every line names the other account (‘By Revaluation A/c’, ‘To A’s Loan A/c’).",
+      "Fixed capital method: Capital A/c holds only capital; interest, salary, share of profit and drawings go to a separate Current A/c."
+     ],
+     "refs": [
+      "PYQ May 2025 Q3(b), Q4(a)",
+      "PYQ Jan 2026 Q4(a)",
+      "SM Ch 10 Unit 3–4"
+     ]
+    },
+    {
+     "name": "Revaluation Account",
+     "when": "Admission, retirement, death.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Revaluation Account",
+       "sub": null,
+       "dr": [
+        "To Stock (decrease)|xx",
+        "To Provision for doubtful debts|xx",
+        "To Furniture (depreciation)|xx",
+        "To Profit on revaluation: A xx, B xx, C xx (OLD ratio)|xx"
+       ],
+       "cr": [
+        "By Land & Building (increase)|xx",
+        "By Creditors written back|xx",
+        "By Loss on revaluation (old ratio, if loss)|xx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Decreases in assets / increases in liabilities on the debit side; increases in assets / decreases in liabilities on the credit side.",
+      "Profit or loss is shared by the OLD partners in the OLD ratio (unless the ratio was changed with retrospective effect)."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q3(b), Q4(a)",
+      "SM Ch 10 Unit 3"
+     ]
+    },
+    {
+     "name": "Memorandum Revaluation Account",
+     "when": "When assets and liabilities are to remain at book values.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Memorandum Revaluation Account",
+       "sub": null,
+       "dr": [
+        "Part I: To decreases (provision, stock, furniture)|xx",
+        "To Profit: P xx, Q xx (OLD ratio)|xx",
+        "Part II: To reversal of Part I increases|xx"
+       ],
+       "cr": [
+        "Part I: By increases (building, plant, creditors written back)|xx",
+        "Part II: By reversal of Part I decreases|xx",
+        "By Loss: P xx, Q xx, R xx (NEW ratio)|xx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Part I credits the profit to OLD partners in the OLD ratio; Part II reverses it and debits ALL partners (including the new one) in the NEW ratio.",
+      "The Balance Sheet keeps the old book values."
+     ],
+     "refs": [
+      "PYQ Sep 2025 Q4(a)",
+      "SM Ch 10 Unit 3"
+     ]
+    },
+    {
+     "name": "Ratios and goodwill working",
+     "when": "Before the accounts, in every admission/retirement question.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Working: ratios and goodwill",
+       "cols": [
+        "Partner",
+        "Old share",
+        "New share",
+        "Sacrifice (old − new)",
+        "Gain (new − old)",
+        "Goodwill credit/debit"
+       ],
+       "rows": [
+        [
+         "A",
+         "3/6",
+         "—",
+         "retires",
+         "—",
+         "credit A’s share"
+        ],
+        [
+         "B",
+         "2/6",
+         "1/2",
+         "—",
+         "1/6",
+         "debit 1/6 × goodwill"
+        ],
+        [
+         "C",
+         "1/6",
+         "1/2",
+         "—",
+         "2/6",
+         "debit 2/6 × goodwill"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Admission: goodwill brought by the new partner goes to old partners in the SACRIFICING ratio. Retirement/death: the retiring partner’s share is debited to the remaining partners in the GAINING ratio.",
+      "Hidden goodwill: (new partner’s capital × reciprocal of share) − total capital of all partners (after reserves and revaluation)."
+     ],
+     "refs": [
+      "PYQ May 2025 Q3(b), Q4(a)",
+      "PYQ Sep 2025 Q4(a)",
+      "PYQ Jan 2026 Q4(a)",
+      "SM Ch 10 Unit 2"
+     ]
+    },
+    {
+     "name": "Balance Sheet after admission/retirement, Bank A/c, Loan A/c",
+     "when": "Final part of admission/retirement questions.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Bank Account",
+       "sub": null,
+       "dr": [
+        "To Balance b/d|xx",
+        "To Revaluation A/c (JLP surrendered)|xx",
+        "To B’s Capital A/c (brought in)|xx",
+        "To C’s Capital A/c (brought in)|xx"
+       ],
+       "cr": [
+        "By A’s Capital A/c (paid, e.g. 75%)|xx",
+        "By Balance c/d|xx"
+       ],
+       "tot": "xxx"
+      },
+      {
+       "t": "T",
+       "head": "Executor’s / Retiring partner’s Loan Account",
+       "sub": null,
+       "dr": [
+        "To Bank (instalment + interest)|xx",
+        "To Balance c/d|xx"
+       ],
+       "cr": [
+        "By A’s Capital A/c (amount due)|xx",
+        "By Interest on loan|xx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Prepare only what is asked (e.g. Jan 2026 asked Revaluation, Capital and Bank A/cs, not the Balance Sheet).",
+      "Death: amount due to the deceased (capital + share of profit to date of death + goodwill + reserves) goes to the Executor’s A/c."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q4(a)",
+      "SM Ch 10 Unit 4–5"
+     ]
+    },
+    {
+     "name": "Realisation Account (dissolution)",
+     "when": "Dissolution of a firm.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Realisation Account",
+       "sub": null,
+       "dr": [
+        "To Sundry assets (book value, except cash)|xx",
+        "To Bank (liabilities paid)|xx",
+        "To Bank (realisation expenses)|xx",
+        "To Profit on realisation (partners, PSR)|xx"
+       ],
+       "cr": [
+        "By Sundry liabilities (book value)|xx",
+        "By Bank (assets realised)|xx",
+        "By Partner’s Capital (asset taken over)|xx",
+        "By Loss on realisation (partners, PSR)|xx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Then Partners’ Capital A/cs and Bank A/c close to nil."
+     ],
+     "refs": [
+      "SM Ch 10 Unit 6 (specimen of Realisation A/c)"
+     ]
+    }
+   ],
+   "mistakes": [
+    "Wrong sacrificing ratio on admission; wrong closing capitals (May 25, Jan 26).",
+    "Wrong gaining ratio on retirement; goodwill allocated wrongly (May 25, Jan 26).",
+    "Prepared a Revaluation A/c where a Memorandum Revaluation A/c was required; loss not shared in the new ratio (Sep 25).",
+    "Hidden goodwill not calculated correctly (Sep 25).",
+    "Goodwill brought in cash not credited; outstanding liability paid by a partner treated wrongly (May 25).",
+    "Wrong account heads in the Partners’ Capital A/c; Bank A/c not prepared; Balance Sheet prepared when not asked (May 25, Jan 26)."
+   ]
+  },
+  {
+   "no": 11,
+   "chapter": "Company Accounts",
+   "formats": [
+    {
+     "name": "Journal entries with narrations (share issue)",
+     "when": "Issue, forfeiture, re-issue; bonus; redemption.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Journal of X Ltd.",
+       "cols": [
+        "Date",
+        "Particulars",
+        "Dr. (₹)",
+        "Cr. (₹)"
+       ],
+       "rows": [
+        [
+         "",
+         "Bank A/c                               Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "      To Equity Share Application A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "(Being application money received on … shares @ ₹…)",
+         "",
+         ""
+        ],
+        [
+         "",
+         "Equity Share Capital A/c (called up)     Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "Securities Premium A/c (if not received)  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "      To Forfeited Shares A/c (amount received)",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "      To Calls in Arrears / Allotment / Call A/c (unpaid)",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "(Being … shares forfeited for non-payment of …)",
+         "",
+         ""
+        ],
+        [
+         "",
+         "Forfeited Shares A/c                    Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "",
+         "      To Capital Reserve A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "",
+         "(Being profit on re-issue transferred)",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Narrations are required (‘with narrations’ is often written in the question).",
+      "Answer only the entries asked (e.g. only forfeiture and re-issue).",
+      "Show working notes: pro-rata table, calls in arrears, amount forfeited, Capital Reserve."
+     ],
+     "refs": [
+      "PYQ May 2025 Q6(a)",
+      "PYQ Sep 2025 Q6(a)",
+      "PYQ Jan 2026 Q5(c)",
+      "SM Ch 11 Unit 2"
+     ]
+    },
+    {
+     "name": "Balance Sheet extract (Schedule III) and Notes to Accounts",
+     "when": "‘Prepare the extract of the Balance Sheet and Notes to accounts’.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Balance Sheet of X Ltd. as at … (extract)",
+       "cols": [
+        "Particulars",
+        "Note No.",
+        "₹"
+       ],
+       "rows": [
+        [
+         "I. EQUITY AND LIABILITIES",
+         "",
+         ""
+        ],
+        [
+         "(1) Shareholders’ funds",
+         "",
+         ""
+        ],
+        [
+         "    (a) Share capital",
+         "1",
+         "xxx"
+        ],
+        [
+         "    (b) Reserves and surplus",
+         "2",
+         "xxx"
+        ],
+        [
+         "(2) Non-current liabilities",
+         "",
+         ""
+        ],
+        [
+         "    (a) Long-term borrowings (debentures)",
+         "3",
+         "xxx"
+        ],
+        [
+         "II. ASSETS",
+         "",
+         ""
+        ],
+        [
+         "(1) Current assets",
+         "",
+         ""
+        ],
+        [
+         "    Cash and cash equivalents",
+         "4",
+         "xxx"
+        ],
+        [
+         "Total",
+         "",
+         "xxx"
+        ]
+       ]
+      },
+      {
+       "t": "S",
+       "head": "Note 1: Share Capital",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Authorised: … Equity shares of ₹10 each",
+         "",
+         "xxx"
+        ],
+        [
+         "Issued: … Equity shares of ₹10 each",
+         "",
+         "xxx"
+        ],
+        [
+         "Subscribed and fully paid: … shares of ₹10 each",
+         "xxx",
+         ""
+        ],
+        [
+         "Subscribed but not fully paid: … shares of ₹10, ₹8 called up",
+         "xxx",
+         ""
+        ],
+        [
+         "  Less: Calls in arrears",
+         "(xx)",
+         ""
+        ],
+        [
+         "  Add: Forfeited shares (amount paid on shares not re-issued)",
+         "xx",
+         "xxx"
+        ]
+       ]
+      },
+      {
+       "t": "S",
+       "head": "Note 2: Reserves and Surplus",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Securities Premium",
+         "",
+         "xxx"
+        ],
+        [
+         "Capital Reserve (profit on re-issue)",
+         "",
+         "xxx"
+        ],
+        [
+         "Capital Redemption Reserve",
+         "",
+         "xxx"
+        ],
+        [
+         "General Reserve / Surplus (P&L)",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Only paid-up capital is counted; authorised and issued capital are shown in the note for information.",
+      "Calls in arrears are deducted in the note; forfeited shares not yet re-issued are added to share capital.",
+      "Securities premium, capital reserve and CRR go to Reserves and Surplus (Note 2)."
+     ],
+     "refs": [
+      "PYQ Jan 2026 Q5(c)",
+      "SM Ch 11 Unit 1 (Schedule III)",
+      "SM Ch 11 Unit 2 (Notes to accounts)"
+     ]
+    },
+    {
+     "name": "Cash Book (bank column) for a share issue",
+     "when": "Some questions ask for the cash book instead of bank entries.",
+     "blocks": [
+      {
+       "t": "T",
+       "head": "Cash Book (Bank column)",
+       "sub": null,
+       "dr": [
+        "To Equity Share Application A/c|xxx",
+        "To Equity Share Allotment A/c|xxx",
+        "To Equity Share First & Final Call A/c|xxx"
+       ],
+       "cr": [
+        "By Equity Share Application A/c (refund)|xxx",
+        "By Balance c/d|xxx"
+       ],
+       "tot": "xxx"
+      }
+     ],
+     "rules": [
+      "Then pass the journal entries for non-cash items only (transfer of application, allotment due, forfeiture)."
+     ],
+     "refs": [
+      "PYQ Sep 2025 Q6(a)",
+      "SM Ch 11 Unit 2"
+     ]
+    },
+    {
+     "name": "Redemption of preference shares: working and entries",
+     "when": "Redemption with a fresh issue / sale of investments.",
+     "blocks": [
+      {
+       "t": "S",
+       "head": "Working: amount to be transferred to CRR",
+       "cols": [
+        "₹",
+        "₹"
+       ],
+       "lines": [
+        [
+         "Nominal value of preference shares redeemed",
+         "",
+         "xxx"
+        ],
+        [
+         "Less: Proceeds of fresh issue (face value only, excluding premium)",
+         "",
+         "(xxx)"
+        ],
+        [
+         "Transfer to CRR from General Reserve / P&L",
+         "",
+         "xxx"
+        ]
+       ]
+      },
+      {
+       "t": "C",
+       "head": "Key entries",
+       "cols": [
+        "Particulars",
+        "Dr.",
+        "Cr."
+       ],
+       "rows": [
+        [
+         "Preference Share Capital A/c  Dr. / Premium on Redemption A/c  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "      To Preference Shareholders A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "General Reserve (or P&L) A/c  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "      To Capital Redemption Reserve A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "Bank A/c  Dr. / P&L A/c (loss)  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "      To Investments A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "Preference Shareholders A/c  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "      To Bank A/c",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Write off the premium on redemption (from General Reserve / P&L, or Securities Premium as ICAI’s Jan 2026 answer allows).",
+      "Transfer forfeited preference shares to Capital Reserve.",
+      "Only divisible profits can go to CRR; securities premium and capital reserve cannot."
+     ],
+     "refs": [
+      "PYQ Sep 2025 Q5(c)",
+      "PYQ Jan 2026 Q6(a)",
+      "SM Ch 11 Unit 5"
+     ]
+    },
+    {
+     "name": "Debentures: issue and redemption",
+     "when": "Issue at discount/premium, redemption, conversion, sinking fund.",
+     "blocks": [
+      {
+       "t": "C",
+       "head": "Key entries",
+       "cols": [
+        "Particulars",
+        "Dr.",
+        "Cr."
+       ],
+       "rows": [
+        [
+         "Bank A/c  Dr. / Loss on Issue of Debentures A/c  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "      To __% Debentures A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "      To Premium on Redemption of Debentures A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "Surplus (P&L) A/c  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "      To Debenture Redemption Reserve A/c",
+         "",
+         "xxx"
+        ],
+        [
+         "__% Debentures A/c  Dr. / Premium on Redemption A/c  Dr.",
+         "xxx",
+         ""
+        ],
+        [
+         "      To Debentureholders A/c",
+         "",
+         "xxx"
+        ]
+       ]
+      }
+     ],
+     "rules": [
+      "Debentures appear under Long-term borrowings in the Balance Sheet (note), with the interest rate and redemption terms.",
+      "Show the DRR and investment working where required."
+     ],
+     "refs": [
+      "PYQ Jan 2025 Q5(c)",
+      "PYQ Sep 2024 Q5(c)",
+      "SM Ch 11 Units 3 and 6"
+     ]
+    }
+   ],
+   "mistakes": [
+    "Wrong calls in arrears, wrong amount forfeited, wrong transfer to Capital Reserve (May 25, Sep 25, Jan 26).",
+    "Wrong entries for utilisation of application money (May 25).",
+    "Passed share-issue entries when only forfeiture and re-issue were asked (Jan 26).",
+    "Wrong CRR amount; General Reserve not transferred for the part not covered by the fresh issue (Sep 25, Jan 26).",
+    "Premium on redemption not written off; forfeited amount not transferred to Capital Reserve (Jan 26).",
+    "Wrong entries for sale of investments (Sep 25). Workings not shown (May 25)."
+   ]
+  }
+ ]
+}

@@ -64,7 +64,7 @@
       },
       {
        "text": "Purchase Book: drew a ledger-style Purchases Account (Dr./Cr. sides) instead of the Purchase Book.",
-       "fix": "The Purchase Book is a register with columns: Date, Name of supplier, Invoice no., L.F., Amount. Only credit purchases of goods are entered in it.",
+       "fix": "The Purchase Book is a register with columns Date | Particulars (supplier’s name, items, quantity and rate) | Details | Amount, with Input GST columns where GST applies. Only credit purchases of goods are entered in it.",
        "attempts": [
         "2025-09"
        ]
