@@ -469,6 +469,9 @@ GENERAL = [
 
 out = {"title": "CA Foundation Accounting: standard answer formats, chapter-wise",
        "source": "ICAI Study Material (May 2027 edition), ICAI suggested answers (May 2024 – Sep 2026), RTPs/MTPs, and ICAI Examiners’ Comments (May 2025, Sep 2025, Jan 2026)",
-       "general": GENERAL, "chapters": CH}
+       "general": GENERAL, "chapters": CH,
+       "end_link": {"text": "See how a student who scored 81 marks presented the answers: certified copy analysis",
+                    "label": "Watch the video: certified copy analysis of the student who scored 81 marks",
+                    "url": "https://youtu.be/gwOvV1dPc8E"}}
 json.dump(out, open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
 print("chapters", len(CH), "formats", sum(len(c["formats"]) for c in CH))

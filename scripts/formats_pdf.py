@@ -93,6 +93,11 @@ def main():
             continue
         body += (f'<section><h2>Chapter {c["no"]}: {e(c["chapter"])}</h2>{cards}'
                  f'<div class="mis"><h5>Where marks were cut (ICAI Examiners’ Comments)</h5><ul>{mis}</ul></div></section>')
+    end = ""
+    if spec.get("end_link"):
+        l = spec["end_link"]
+        end = (f'<div class="endlink"><p class="t">{e(l["text"])}</p>'
+               f'<p><a href="{e(l["url"])}">▶ {e(l["label"])}</a></p><p class="u">{e(l["url"])}</p></div>')
     gen = "".join(f"<li>{e(g)}</li>" for g in spec["general"])
     doc = f'''<html><head><meta charset="utf-8"><title>{e(spec["title"])}</title><style>
 @page {{ size: A4; margin: 11mm 10mm 12mm; }}
@@ -124,6 +129,10 @@ td.amt, th.amt {{ text-align: right; white-space: nowrap; width: 46pt; }}
 .mis {{ border: .8pt solid #E3B7B2; background: #FDF3F2; border-radius: 4pt; padding: 3pt 8pt 4pt; page-break-inside: avoid; }}
 .mis h5 {{ margin: 0 0 2pt; color: #A93226; font-size: 9.6pt; }}
 .mis ul {{ margin: 0; padding-left: 13pt; color: #7B241C; }}
+.endlink {{ margin-top: 14pt; border: 1.5pt solid #C0392B; border-radius: 6pt; padding: 10pt 12pt; text-align: center; page-break-inside: avoid; }}
+.endlink .t {{ font-size: 12pt; font-weight: bold; color: #203864; margin: 0 0 6pt; }}
+.endlink a {{ display: inline-block; background: #C0392B; color: #fff; text-decoration: none; font-weight: bold; font-size: 11pt; padding: 5pt 14pt; border-radius: 5pt; }}
+.endlink .u {{ color: #55636E; font-size: 8.5pt; margin: 5pt 0 0; }}
 .gen {{ border: 1pt solid #203864; border-radius: 4pt; padding: 4pt 9pt; }}
 .gen h3 {{ margin: 0 0 3pt; color: #203864; font-size: 11pt; }}
 .lede {{ color: #3F4D57; }}
@@ -133,7 +142,7 @@ small {{ color: #6A7882; }}
 {"<p class='lede'>Formats as used in ICAI’s study material and suggested answers. Figures shown as xxx.</p>" if short else f"<p class='lede'>Based on {e(spec['source'])}. Each format shows the layout ICAI uses in its suggested answers and study material, the rules to follow, and where ICAI’s examiners cut marks. Figures shown as xxx; sample figures are from the ICAI question cited.</p>"}
 <div class="gen"><h3>Format rules for every chapter</h3><ul>{gen}</ul></div>
 {"" if short else f"<ul>{toc}</ul>"}
-{body}</body></html>'''
+{body}{end}</body></html>'''
     html_path = out.with_suffix(".html")
     html_path.write_text(doc)
     js = (f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage();"
