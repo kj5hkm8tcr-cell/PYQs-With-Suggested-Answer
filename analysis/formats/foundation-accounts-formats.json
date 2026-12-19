@@ -22,10 +22,7 @@
       {
        "t": "S",
        "head": "Answer layout",
-       "cols": [
-        "",
-        ""
-       ],
+       "cols": [],
        "lines": [
         [
          "(i) False: <rule in one line>. <why the statement is wrong / example>.",
@@ -59,10 +56,7 @@
       {
        "t": "S",
        "head": "Answer layout",
-       "cols": [
-        "",
-        ""
-       ],
+       "cols": [],
        "lines": [
         [
          "Meaning: <ICAI definition in 1–2 lines>",

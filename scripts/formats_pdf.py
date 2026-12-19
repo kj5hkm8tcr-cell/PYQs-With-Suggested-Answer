@@ -62,7 +62,8 @@ def block(b):
         for l in b["lines"]:
             l = l + [""] * (1 + len(cols) - len(l))
             rows += "<tr>" + f"<td>{cell(l[0])}</td>" + "".join(f'<td class="amt">{cell(c)}</td>' for c in l[1:1 + len(cols)]) + "</tr>"
-        return f'<table class="stmt"><caption>{e(b["head"])}</caption><tr><th>Particulars</th>{head}</tr>{rows}</table>'
+        th = f"<tr><th>Particulars</th>{head}</tr>" if cols else ""
+        return f'<table class="stmt{"" if cols else " plain"}"><caption>{e(b["head"])}</caption>{th}{rows}</table>'
     cols = b["cols"]
     rows = ""
     for r in b["rows"]:
@@ -74,6 +75,7 @@ def block(b):
 def main():
     spec = json.loads(Path(sys.argv[1]).read_text())
     out = Path(sys.argv[2])
+    short = "--short" in sys.argv
     toc = "".join(f'<li>Ch {c["no"]}. {e(c["chapter"])} <small>· {len(c["formats"])} formats</small></li>' for c in spec["chapters"])
     body = ""
     for c in spec["chapters"]:
@@ -81,10 +83,14 @@ def main():
         for k, f in enumerate(c["formats"], 1):
             blocks = "".join(f'<div class="blk">{block(b)}</div>' for b in f["blocks"])
             rules = "".join(f"<li>{e(r)}</li>" for r in f["rules"])
+            when = "" if short else f'<p class="when">Used for: {e(f["when"])}</p>'
+            refs = "" if short else f'<p class="refs">See: {e(" · ".join(f["refs"]))}</p>'
             cards += (f'<div class="card"><h4><span class="n">{c["no"]}.{k}</span>{e(f["name"])}</h4>'
-                      f'<p class="when">Used for: {e(f["when"])}</p>{blocks}<ul class="rules">{rules}</ul>'
-                      f'<p class="refs">See: {e(" · ".join(f["refs"]))}</p></div>')
+                      f'{when}{blocks}<ul class="rules">{rules}</ul>{refs}</div>')
         mis = "".join(f"<li>{e(m)}</li>" for m in c["mistakes"])
+        if short:
+            body += f'<section class="s"><h2>Chapter {c["no"]}: {e(c["chapter"])}</h2>{cards}</section>'
+            continue
         body += (f'<section><h2>Chapter {c["no"]}: {e(c["chapter"])}</h2>{cards}'
                  f'<div class="mis"><h5>Where marks were cut (ICAI Examiners’ Comments)</h5><ul>{mis}</ul></div></section>')
     gen = "".join(f"<li>{e(g)}</li>" for g in spec["general"])
@@ -94,6 +100,8 @@ body {{ font: 9.2pt/1.35 Arial, "Liberation Sans", sans-serif; color: #17222E; }
 h1 {{ font-size: 18pt; margin: 0 0 4pt; color: #203864; }}
 h2 {{ font-size: 13.5pt; color: #203864; border-bottom: 1.5pt solid #203864; padding-bottom: 2pt; margin: 0 0 5pt; }}
 section {{ page-break-before: always; }}
+section.s {{ page-break-before: auto; margin-top: 8pt; }}
+h2 {{ page-break-after: avoid; }}
 .card {{ border: .8pt solid #C8D0D6; border-radius: 4pt; padding: 4pt 8pt 5pt; margin: 0 0 6pt; page-break-inside: avoid; }}
 h4 {{ font-size: 10.5pt; margin: 0 0 1pt; }}
 .n {{ color: #fff; background: #203864; border-radius: 6pt; font-size: 7.5pt; padding: 0 5pt; margin-right: 5pt; }}
@@ -109,6 +117,7 @@ caption {{ font-weight: bold; text-align: center; padding: 1pt 0 2pt; color: #20
 .acc tr.hdr td, th {{ background: #EEF2F6; font-weight: bold; }}
 td.amt, th.amt {{ text-align: right; white-space: nowrap; width: 46pt; }}
 .stmt td:first-child {{ width: 70%; }}
+.stmt.plain td:first-child {{ width: auto; }}
 .rules {{ margin: 3pt 0 2pt; padding-left: 13pt; }}
 .rules li {{ margin: 1pt 0; }}
 .refs {{ color: #6A7882; font-size: 7.8pt; margin: 2pt 0 0; }}
@@ -121,10 +130,9 @@ td.amt, th.amt {{ text-align: right; white-space: nowrap; width: 46pt; }}
 small {{ color: #6A7882; }}
 </style></head><body>
 <h1>{e(spec["title"])}</h1>
-<p class="lede">Based on {e(spec["source"])}. Each format shows the layout ICAI uses in its suggested answers and study material,
-the rules to follow, and where ICAI’s examiners cut marks. Figures shown as xxx; sample figures are from the ICAI question cited.</p>
+{"<p class='lede'>Formats as used in ICAI’s study material and suggested answers. Figures shown as xxx.</p>" if short else f"<p class='lede'>Based on {e(spec['source'])}. Each format shows the layout ICAI uses in its suggested answers and study material, the rules to follow, and where ICAI’s examiners cut marks. Figures shown as xxx; sample figures are from the ICAI question cited.</p>"}
 <div class="gen"><h3>Format rules for every chapter</h3><ul>{gen}</ul></div>
-<ul>{toc}</ul>
+{"" if short else f"<ul>{toc}</ul>"}
 {body}</body></html>'''
     html_path = out.with_suffix(".html")
     html_path.write_text(doc)

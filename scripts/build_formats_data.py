@@ -19,7 +19,7 @@ CH = []
 CH.append({"no": 1, "chapter": "Theoretical Framework", "formats": [
   F("True / False answer", "Q1(a) every attempt: 6 statements, 2 marks each.",
     [S("Answer layout", ["(i) False: <rule in one line>. <why the statement is wrong / example>.||",
-                         "(ii) True: <rule in one line>. <one-line example>.||"], cols=("", ""))],
+                         "(ii) True: <rule in one line>. <one-line example>.||"], cols=())],
     ["Write True or False first, then the reason in the same line.",
      "The reason must name the concept/standard (e.g. ‘As per Money Measurement concept…’, ‘As per AS 2…’) and say why.",
      "Two or three lines are enough. Marks are for the reason, not for True/False."],
@@ -27,7 +27,7 @@ CH.append({"no": 1, "chapter": "Theoretical Framework", "formats": [
   F("Theory answer (definition, features, advantages, limitations)", "Q1(b) / Q6(b): 4–5 marks.",
     [S("Answer layout", ["Meaning: <ICAI definition in 1–2 lines>||",
                          "Points (with headings): 1. <keyword>: <one line> 2. <keyword>: <one line> …||",
-                         "Example / conclusion: <one line>||"], cols=("", ""))],
+                         "Example / conclusion: <one line>||"], cols=())],
     ["Start with the ICAI definition, then give as many headed points as the marks (about 1 point per mark).",
      "Use the exact ICAI words for lists: three elements of measurement, four valuation principles (historical cost, current cost, realisable value, present value), objectives of Accounting Standards.",
      "Answer only what is asked (e.g. objectives, not advantages)."],
